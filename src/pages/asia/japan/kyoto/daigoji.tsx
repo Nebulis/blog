@@ -18,6 +18,7 @@ import {
   ImageAsLandscapeOnTheLeft,
   ImageAsLandscapeOnTheRight,
   ImageAsPortrait,
+  R2Image,
   TwoImagesSameSizeOrToGroup,
 } from "../../../../components/images/layout"
 import { Conclusion } from "../../../../components/core/conclusion"
@@ -28,6 +29,10 @@ import i18n from "i18next"
 import translationFr from "../../../../locales/fr/asia/japan/kyoto/daigoji.json"
 import translationEn from "../../../../locales/en/asia/japan/kyoto/daigoji.json"
 import HomeImgUrl from "../../../../images/asia/japan/kyoto/daigoji/daigoji-main.jpg"
+import cardFr1 from "../../../../images/asia/japan/kyoto/daigoji/card-fr1.jpg"
+import cardFr2 from "../../../../images/asia/japan/kyoto/daigoji/card-fr2.jpg"
+import cardEn1 from "../../../../images/asia/japan/kyoto/daigoji/card-en1.jpg"
+import cardEn2 from "../../../../images/asia/japan/kyoto/daigoji/card-en2.jpg"
 import { useCustomTranslation } from "../../../../i18n-hook"
 import { Quote } from "../../../../components/core/quote"
 import { Divider } from "../../../../components/core/divider"
@@ -36,7 +41,6 @@ import { ApplicationContext } from "../../../../components/application"
 import { Comments } from "../../../../components/core/comments"
 import DaigojiMap from "../../../../images/asia/japan/kyoto/daigoji/daigoji-map.jpg"
 import { BookingGygCardContainer, MapContainer } from "../../../../components/layout/layout"
-import { DaigojiImages } from "../../../../components/images/asia/japan/kyoto/daigoji"
 import { BookingCard, BookingWarning } from "../../../../components/core/booking"
 import daiwaRoynetHotel from "../../../../images/asia/japan/kyoto/daigoji/daiwa-roynet-hotel.jpg"
 import keihanHotel from "../../../../images/asia/japan/kyoto/daigoji/keihan-hotel.jpg"
@@ -155,10 +159,10 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit1.part1")}</p>
               <GroupOfImages>
                 <ImageAsPortrait>
-                  <DaigojiImages image="samboin" />
+                  <R2Image namespace={namespace} name="daigo-ji-cherry-blossoms" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
                 <ImageAsLandscape>
-                  <DaigojiImages image="samboin2" />
+                  <R2Image namespace={namespace} name="daigo-ji-sambo-in-pathway-cherry-blossoms" aspectRatio={4 / 3} />
                 </ImageAsLandscape>
               </GroupOfImages>
               <p>{t("visit1.part2")}</p>
@@ -167,59 +171,59 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit1.part5")}</p>
               <p>{t("visit1.part6")}</p>
               <ImageAsLandscape>
-                <DaigojiImages image="samboin3" />
+                <R2Image namespace={namespace} name="daigo-ji-sambo-in-historic-hall" aspectRatio={4 / 3} />
               </ImageAsLandscape>
               <p>{t("visit1.part7")}</p>
               <p>{t("visit1.part8")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <DaigojiImages image="samboin4" />
-                  <DaigojiImages image="samboin5" />
+                  <R2Image namespace={namespace} name="daigo-ji-zen-garden" aspectRatio={0.76} />
+                  <R2Image namespace={namespace} name="daigoji-zen-garden-courtyard" aspectRatio={0.72} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <DaigojiImages image="samboin6" />
+                  <R2Image namespace={namespace} name="daigo-ji-sambo-in-zen-garden" aspectRatio={1.38} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DaigojiImages image="samboin7" />
+                  <R2Image namespace={namespace} name="daigo-ji-sambo-in-landscape-pond" aspectRatio={1.41} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DaigojiImages image="samboin8" />
+                  <R2Image namespace={namespace} name="daigo-ji-sambo-in-ornate-gate" aspectRatio={1.36} />
                 </ImageAsLandscape>
               </GroupOfImages>
               <p>{t("visit1.part9")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <DaigojiImages image="samboin9" />
-                  <DaigojiImages image="samboin10" />
+                  <R2Image namespace={namespace} name="daigo-ji-monk-walkway" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="daigo-ji-weeping-cherry" aspectRatio={0.8} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <DaigojiImages image="samboin11" />
+                  <R2Image namespace={namespace} name="daigo-ji-cherry-canopy" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
-                <TwoImagesSameSizeOrToGroup>
-                  <DaigojiImages image="samboin12" />
-                  <DaigojiImages image="samboin13" />
+                <TwoImagesSameSizeOrToGroup orientation={"landscape"}>
+                  <R2Image namespace={namespace} name="daigo-ji-cherry-tree-blossoms" aspectRatio={4 / 3} />
+                  <R2Image namespace={namespace} name="daigo-ji-weeping-cherry-branches" aspectRatio={3 / 2} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <DaigojiImages image="samboin14" />
+                  <R2Image namespace={namespace} name="daigo-ji-sakura-tree-sky" aspectRatio={3 / 2} />
                 </ImageAsLandscape>
                 <ImageAsPortrait>
-                  <DaigojiImages image="samboin15" />
+                  <R2Image namespace={namespace} name="daigo-ji-cherry-blossom-buds" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit1.part10")}</p>
               <p>{t("visit1.part11")}</p>
               <ImageAsLandscape>
-                <DaigojiImages image="samboin16" />
+                <R2Image namespace={namespace} name="daigo-ji-sambo-in-gate" aspectRatio={1.38} />
               </ImageAsLandscape>
               <p>{t("visit1.part12")}</p>
               <p>{t("visit1.part13")}</p>
               <p>{t("visit1.part14")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <DaigojiImages image="samboin17" />
+                  <R2Image namespace={namespace} name="daigo-ji-temple-gate-blossoms" aspectRatio={4 / 3} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DaigojiImages image="samboin18" />
+                  <R2Image namespace={namespace} name="daigo-ji-gate-cherry-flowers" aspectRatio={1.44} />
                 </ImageAsLandscape>
               </GroupOfImages>
             </SectionContent>
@@ -233,24 +237,24 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit2.part2")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <DaigojiImages image="shimoDaiho" />
-                  <DaigojiImages image="shimoDaiho2" />
+                  <R2Image namespace={namespace} name="daigo-ji-pagoda-architecture" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="daigo-ji-pagoda-blossoms" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <DaigojiImages image="shimoDaiho3" />
+                  <R2Image namespace={namespace} name="daigo-ji-pagoda-brackets" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit2.part3")}</p>
               <p>{t("visit2.part4")}</p>
               <GroupOfImages>
                 <ImageAsPortrait>
-                  <DaigojiImages image="shimoDaiho4" />
+                  <R2Image namespace={namespace} name="daigo-ji-hall-blossoms" aspectRatio={1.06} />
                 </ImageAsPortrait>
                 <ImageAsLandscape>
-                  <DaigojiImages image="shimoDaiho5" />
+                  <R2Image namespace={namespace} name="daigo-ji-shimo-daiho-monks-hall" aspectRatio={3 / 2} />
                 </ImageAsLandscape>
                 <ImageAsPortrait>
-                  <DaigojiImages image="shimoDaiho6" />
+                  <R2Image namespace={namespace} name="daigo-ji-shimo-daiho-monk-walkway" aspectRatio={3 / 2} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit2.part5")}</p>
@@ -258,20 +262,20 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit2.part7")}</p>
               <GroupOfImages>
                 <ImageAsLandscapeOnTheLeft>
-                  <DaigojiImages image="shimoDaiho7" />
+                  <R2Image namespace={namespace} name="daigo-ji-bentendo-hall-pond" aspectRatio={1.38} />
                 </ImageAsLandscapeOnTheLeft>
                 <ImageAsLandscapeOnTheRight>
-                  <DaigojiImages image="shimoDaiho8" />
+                  <R2Image namespace={namespace} name="daigo-ji-temple-pond-cherry" aspectRatio={1.35} />
                 </ImageAsLandscapeOnTheRight>
                 <ImageAsLandscape>
-                  <DaigojiImages image="shimoDaiho9" />
+                  <R2Image namespace={namespace} name="daigo-ji-bentendo-pagoda-blossoms" aspectRatio={1.48} />
                 </ImageAsLandscape>
                 <TwoImagesSameSizeOrToGroup>
-                  <DaigojiImages image="shimoDaiho10" />
-                  <DaigojiImages image="shimoDaiho11" />
+                  <R2Image namespace={namespace} name="daigo-ji-bentendo-hall-pond-2" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="daigo-ji-bentendo-cherry-blossoms" aspectRatio={0.77} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <DaigojiImages image="shimoDaiho12" />
+                  <R2Image namespace={namespace} name="daigo-ji-pond-koi-fish" aspectRatio={4 / 3} />
                 </ImageAsLandscape>
               </GroupOfImages>
             </SectionContent>
@@ -287,15 +291,15 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part4")}</p>
               <GroupOfImages>
                 <ImageAsPortrait>
-                  <DaigojiImages image="kamiDaigo2" />
+                  <R2Image namespace={namespace} name="daigo-ji-kami-daigo-mossy-stream" aspectRatio={0.77} />
                 </ImageAsPortrait>
                 <TwoImagesSameSizeOrToGroup>
-                  <DaigojiImages image="kamiDaigo3" />
-                  <DaigojiImages image="kamiDaigo4" />
+                  <R2Image namespace={namespace} name="daigo-ji-temple-roof" aspectRatio={0.71} />
+                  <R2Image namespace={namespace} name="daigo-ji-stone-bridge" aspectRatio={0.77} />
                 </TwoImagesSameSizeOrToGroup>
                 <TwoImagesSameSizeOrToGroup>
-                  <DaigojiImages image="kamiDaigo5" />
-                  <DaigojiImages image="kamiDaigo6" />
+                  <R2Image namespace={namespace} name="daigo-ji-forest-waterfall" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="daigoji-stream-rocks-moss" aspectRatio={0.79} />
                 </TwoImagesSameSizeOrToGroup>
               </GroupOfImages>
             </SectionContent>
@@ -319,8 +323,14 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             description: t("pinterest"),
             nodes:
               i18n.languageCode === "fr"
-                ? [<DaigojiImages image="cardFr1" key="cardFr1" />, <DaigojiImages image="cardFr2" key="cardFr1" />]
-                : [<DaigojiImages image="cardEn1" key="cardEn1" />, <DaigojiImages image="cardEn2" key="cardEn1" />],
+                ? [
+                    <img src={cardFr1} key="cardFr1" alt="Carte Pinterest : Les temples d'Angkor" />,
+                    <img src={cardFr2} key="cardFr2" alt="Carte Pinterest : Angkor Wat au lever du soleil" />,
+                  ]
+                : [
+                    <img src={cardEn1} key="cardEn1" alt="Pinterest Card: Angkor Temples" />,
+                    <img src={cardEn2} key="cardEn2" alt="Pinterest Card: Angkor Wat Sunrise" />,
+                  ],
           }}
         />
       </JapanBlogLayout>
