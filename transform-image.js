@@ -157,7 +157,7 @@ function deduplicateSlugs(results, existingManifest = []) {
 const MODELS = [
   // 'gemini-3.8-flash',
   'gemini-3.6-flash',
-  'gemini-3.5-flash-lite',
+  // 'gemini-3.5-flash-lite',
 ];
 
 // Gemini response schema
