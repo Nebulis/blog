@@ -26,17 +26,20 @@ import {
   GroupOfImages,
   ImageAsLandscapeOnTheLeft,
   ImageAsLandscapeOnTheRight,
-  TwoImagesSameSizeOrToGroup,
+  TwoImagesSameSizeOrToGroup, R2Image,
 } from "../../../components/images/layout"
 import { SharedCardCambodiaImages } from "../../../components/images/asia/cambodia/shared-card-cambodia-images"
 import { Quote } from "../../../components/core/quote"
 import { Divider } from "../../../components/core/divider"
 import { ArticleCardContainer, MapContainer } from "../../../components/layout/layout"
 import { Comments } from "../../../components/core/comments"
-import { DiscoverCambodiaImages } from "../../../components/images/asia/cambodia/discover-cambodia-images"
 import { getLink } from "../../../components/core/links/links.utils"
 import { ApplicationContext } from "../../../components/application"
 import CambodiaItinerary from "../../../images/asia/cambodia/discover-cambodia/cambodia-itinerary.png"
+import cardFr1 from "../../../images/asia/cambodia/discover-cambodia/card-fr1.jpg"
+import cardFr2 from "../../../images/asia/cambodia/discover-cambodia/card-fr2.jpg"
+import cardEn1 from "../../../images/asia/cambodia/discover-cambodia/card-en1.jpg"
+import cardEn2 from "../../../images/asia/cambodia/discover-cambodia/card-en2.jpg"
 import { AngkorWatCard, KampongPhlukCard, TuolSlengCard } from "../../../components/core/asia/cambodia/cambodia.cards"
 
 const namespace = "asia/cambodia/discover-cambodia"
@@ -118,7 +121,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <Where title={t("itinerary.title")}>
           <p>{t("itinerary.part1")}</p>
           <ImageAsPortrait>
-            <DiscoverCambodiaImages image="elephantStatue" />
+            <R2Image namespace={namespace} name="siem-reap-elephant-statue-rider" aspectRatio={0.66} />
           </ImageAsPortrait>
           <p>{t("itinerary.part2")}</p>
           <p>{t("itinerary.part3")}</p>
@@ -137,7 +140,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             <p>{t("visit.part1")}</p>
             <p>{t("visit.part2")}</p>
             <ImageAsPortrait>
-              <DiscoverCambodiaImages image="buddhaStatue" />
+              <R2Image namespace={namespace} name="siem-reap-buddha-statue-marigolds" aspectRatio={3/4} />
             </ImageAsPortrait>
             <p>{t("visit.part3")}</p>
           </SectionContent>
@@ -148,39 +151,39 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit1.part2")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="pubStreet1" />
+                  <R2Image namespace={namespace} name="siem-reap-pub-street-neon" aspectRatio={16/9} />
                 </ImageAsLandscape>
                 <ImageAsLandscapeOnTheLeft>
-                  <DiscoverCambodiaImages image="pubStreet2" />
+                  <R2Image namespace={namespace} name="siem-reap-pub-street-neon-2" aspectRatio={3/2} />
                 </ImageAsLandscapeOnTheLeft>
                 <ImageAsLandscapeOnTheRight>
-                  <DiscoverCambodiaImages image="pubStreet3" />
+                  <R2Image namespace={namespace} name="siem-reap-pub-street-nightlife" aspectRatio={3/2} />
                 </ImageAsLandscapeOnTheRight>
                 <ImageAsPortrait>
-                  <DiscoverCambodiaImages image="pubStreet4" />
+                  <R2Image namespace={namespace} name="siem-reap-night-market-souvenir-stalls" aspectRatio={3/4} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit1.part3")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <DiscoverCambodiaImages image="pubStreet5" />
-                <DiscoverCambodiaImages image="pubStreet6" />
+                <R2Image namespace={namespace} name="siem-reap-street-food-wok-chef" aspectRatio={9/16} />
+                <R2Image namespace={namespace} name="siem-reap-night-market-food-stall" aspectRatio={9/16} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit1.part4")}</p>
               <p>{t("visit1.part5")}</p>
               <ImageAsPortrait>
-                <DiscoverCambodiaImages image="redCurry" />
+                <R2Image namespace={namespace} name="cambodia-khmer-red-curry-bowl" aspectRatio={0.77} />
               </ImageAsPortrait>
               <p>{t("visit1.part6")}</p>
               <ImageAsPortrait>
-                <DiscoverCambodiaImages image="lokLak" />
+                <R2Image namespace={namespace} name="cambodian-beef-lok-lak-rice" aspectRatio={1.39} />
               </ImageAsPortrait>
               <p>{t("visit1.part7")}</p>
               <ImageAsPortrait>
-                <DiscoverCambodiaImages image="amokTrei" />
+                <R2Image namespace={namespace} name="cambodian-fish-amok-banana-leaf" aspectRatio={1.63} />
               </ImageAsPortrait>
               <p>{t("visit1.part8")}</p>
               <ImageAsLandscape>
-                <DiscoverCambodiaImages image="pubStreet7" />
+                <R2Image namespace={namespace} name="siem-reap-fish-massage-tanks" aspectRatio={1.16} />
               </ImageAsLandscape>
               <p>{t("visit1.part9")}</p>
             </SectionContent>
@@ -222,17 +225,17 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part10")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <DiscoverCambodiaImages image="kampongPhluk1" />
-                  <DiscoverCambodiaImages image="kampongPhluk2" />
+                  <R2Image namespace={namespace} name="tonle-sap-dirt-road-palms" aspectRatio={9/16} />
+                  <R2Image namespace={namespace} name="tonle-sap-countryside-road-trees" aspectRatio={9/16} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <DiscoverCambodiaImages image="kampongPhluk3" />
+                  <R2Image namespace={namespace} name="tonle-sap-roadside-fruit-stand" aspectRatio={3/4} />
                 </ImageAsPortrait>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="kampongPhluk4" />
+                  <R2Image namespace={namespace} name="tonle-sap-ducks-dirt-road" aspectRatio={4/3} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="kampongPhluk5" />
+                  <R2Image namespace={namespace} name="tonle-sap-flock-ducks-crossing" aspectRatio={4/3} />
                 </ImageAsLandscape>
               </GroupOfImages>
               <p>{t("visit3.part11")}</p>
@@ -260,33 +263,33 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit5.part5")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="royalPalace1" />
+                  <R2Image namespace={namespace} name="phnom-penh-palace-golden-spire" aspectRatio={4/3} />
                 </ImageAsLandscape>
                 <TwoImagesSameSizeOrToGroup>
-                  <DiscoverCambodiaImages image="royalPalace2" />
-                  <DiscoverCambodiaImages image="royalPalace3" />
+                  <R2Image namespace={namespace} name="phnom-penh-royal-palace-throne-hall" aspectRatio={9/16} />
+                  <R2Image namespace={namespace} name="phnom-penh-royal-palace-gardens" aspectRatio={9/16} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="royalPalace4" />
+                  <R2Image namespace={namespace} name="phnom-penh-palace-gardens-driveway" aspectRatio={1.89} />
                 </ImageAsLandscape>
                 <TwoImagesSameSizeOrToGroup>
-                  <DiscoverCambodiaImages image="royalPalace5" />
-                  <DiscoverCambodiaImages image="royalPalace6" />
+                  <R2Image namespace={namespace} name="phnom-penh-royal-palace-wall" aspectRatio={9/16} />
+                  <R2Image namespace={namespace} name="phnom-penh-royal-palace-gate" aspectRatio={9/16} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="royalPalace7" />
+                  <R2Image namespace={namespace} name="phnom-penh-palace-throne-hall" aspectRatio={4/3} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="royalPalace8" />
+                  <R2Image namespace={namespace} name="phnom-penh-palace-statue-pavilion" aspectRatio={1.51} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="royalPalace9" />
+                  <R2Image namespace={namespace} name="phnom-penh-palace-stupa-courtyard" aspectRatio={3/2} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="royalPalace10" />
+                  <R2Image namespace={namespace} name="phnom-penh-palace-silver-pagoda" aspectRatio={3/2} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="royalPalace11" />
+                  <R2Image namespace={namespace} name="phnom-penh-palace-mural-corridor" aspectRatio={3/2} />
                 </ImageAsLandscape>
               </GroupOfImages>
             </SectionContent>
@@ -302,17 +305,17 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit6.part5")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="nationalMuseum1" />
+                  <R2Image namespace={namespace} name="phnom-penh-museum-khmer-building" aspectRatio={1.38} />
                 </ImageAsLandscape>
                 <TwoImagesSameSizeOrToGroup>
-                  <DiscoverCambodiaImages image="nationalMuseum2" />
-                  <DiscoverCambodiaImages image="nationalMuseum3" />
+                  <R2Image namespace={namespace} name="phnom-penh-museum-apsara-carvings" aspectRatio={9/16} />
+                  <R2Image namespace={namespace} name="phnom-penh-museum-guardian-statue" aspectRatio={9/16} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="nationalMuseum4" />
+                  <R2Image namespace={namespace} name="phnom-penh-museum-courtyard-pond" aspectRatio={3/2} />
                 </ImageAsLandscape>
                 <ImageAsLandscape>
-                  <DiscoverCambodiaImages image="nationalMuseum5" />
+                  <R2Image namespace={namespace} name="phnom-penh-museum-monkey-statue" aspectRatio={3/2} />
                 </ImageAsLandscape>
               </GroupOfImages>
             </SectionContent>
@@ -339,7 +342,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <p>{t("bonus.part3")}</p>
           <p>{t("bonus.part4")}</p>
           <ImageAsLandscape>
-            <DiscoverCambodiaImages image="mondulkiri" />
+            <R2Image namespace={namespace} name="mondulkiri-bousra-waterfall-jungle-canopy" aspectRatio={7/4} />
           </ImageAsLandscape>
         </Bonus>
         <Divider />
@@ -361,13 +364,13 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             nodes:
               i18n.languageCode === "fr"
                 ? [
-                    <DiscoverCambodiaImages image="cardFr1" key="cardFr1" />,
-                    <DiscoverCambodiaImages image="cardFr2" key="cardFr2" />,
-                  ]
+                  <img src={cardFr1} key="cardFr1" alt="Carte Pinterest : Découverte du Cambodge" />,
+                  <img src={cardFr2} key="cardFr2" alt="Carte Pinterest : Découverte du Cambodge" />,
+                ]
                 : [
-                    <DiscoverCambodiaImages image="cardEn1" key="cardEn1" />,
-                    <DiscoverCambodiaImages image="cardEn2" key="cardEn2" />,
-                  ],
+                  <img src={cardEn1} key="cardEn1" alt="Pinterest Card: Discover Cambodia" />,
+                  <img src={cardEn2} key="cardEn2" alt="Pinterest Card: Discover Cambodia" />,
+                ],
           }}
         />
       </CambodiaBlogLayout>
