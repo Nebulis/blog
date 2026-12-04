@@ -53,8 +53,8 @@ const expectPanoramaBreakpoints = (srcSet: string) => {
   expect(srcSet).toContain("600w")
 }
 
-describe("CURRENT STATE: rendered img srcSet breakpoints for each layout component", () => {
-  it("ImageAsLandscape - renders img with landscape breakpoints [1800, 1200, 600]", () => {
+describe("rendered img srcSet breakpoints for each layout component", () => {
+  it("imageAsLandscape - renders img with landscape breakpoints [1800, 1200, 600]", () => {
     const tree = renderer
       .create(
         <ImageAsLandscape>
@@ -67,7 +67,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     expectLandscapeBreakpoints(srcSets[0])
   })
 
-  it("ImageAsPortrait - renders img with portrait breakpoints [1200, 600]", () => {
+  it("imageAsPortrait - renders img with portrait breakpoints [1200, 600]", () => {
     const tree = renderer
       .create(
         <ImageAsPortrait>
@@ -80,7 +80,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     expectPortraitBreakpoints(srcSets[0])
   })
 
-  it("ImageAsLandscapeOnTheLeft - renders img with landscape breakpoints", () => {
+  it("imageAsLandscapeOnTheLeft - renders img with landscape breakpoints", () => {
     const tree = renderer
       .create(
         <ImageAsLandscapeOnTheLeft>
@@ -93,7 +93,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     expectLandscapeBreakpoints(srcSets[0])
   })
 
-  it("ImageAsLandscapeOnTheRight - renders img with landscape breakpoints", () => {
+  it("imageAsLandscapeOnTheRight - renders img with landscape breakpoints", () => {
     const tree = renderer
       .create(
         <ImageAsLandscapeOnTheRight>
@@ -106,7 +106,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     expectLandscapeBreakpoints(srcSets[0])
   })
 
-  it("ImageAsPortraitOnTheLeft - renders img with portrait breakpoints", () => {
+  it("imageAsPortraitOnTheLeft - renders img with portrait breakpoints", () => {
     const tree = renderer
       .create(
         <ImageAsPortraitOnTheLeft>
@@ -119,7 +119,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     expectPortraitBreakpoints(srcSets[0])
   })
 
-  it("ImageAsPortraitOnTheRight - renders img with portrait breakpoints", () => {
+  it("imageAsPortraitOnTheRight - renders img with portrait breakpoints", () => {
     const tree = renderer
       .create(
         <ImageAsPortraitOnTheRight>
@@ -132,7 +132,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     expectPortraitBreakpoints(srcSets[0])
   })
 
-  it("Panorama - renders img with panorama breakpoints [2400, 1800, 1200, 600]", () => {
+  it("panorama - renders img with panorama breakpoints [2400, 1800, 1200, 600]", () => {
     const tree = renderer
       .create(
         <Panorama>
@@ -145,7 +145,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     expectPanoramaBreakpoints(srcSets[0])
   })
 
-  it("TwoImagesSameSizeOrToGroup - renders two imgs with portrait breakpoints", () => {
+  it("twoImagesSameSizeOrToGroup - renders two imgs with portrait breakpoints", () => {
     const tree = renderer
       .create(
         <TwoImagesSameSizeOrToGroup>
@@ -159,7 +159,7 @@ describe("CURRENT STATE: rendered img srcSet breakpoints for each layout compone
     srcSets.forEach(expectPortraitBreakpoints)
   })
 
-  it("ImageAsTwoLandscapeLeftAndOnePortraitRight - renders three imgs", () => {
+  it("imageAsTwoLandscapeLeftAndOnePortraitRight - renders three imgs", () => {
     const tree = renderer
       .create(
         <ImageAsTwoLandscapeLeftAndOnePortraitRight>

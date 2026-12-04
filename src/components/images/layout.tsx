@@ -9,9 +9,7 @@ import { buildCurrentSharedUrl, buildPinterestUrl, buildSharedUrl } from "../../
 import { PageProps } from "gatsby"
 import { ApplicationContext } from "../application"
 import { useCustomTranslation } from "../../i18n-hook"
-
-// R2 public base URL - configure via env or constant
-const R2_PUBLIC_BASE = process.env.GATSBY_R2_PUBLIC_BASE || "https://img.magicoftravels.com"
+import { buildR2SrcSet, buildR2ImagePath, buildR2Path, buildR2ImageUrl, buildR2SrcSetFromPath } from "./r2-image"
 
 type Orientation = "landscape" | "portrait" | "panorama"
 
@@ -20,8 +18,6 @@ const BREAKPOINTS: Record<Orientation, number[]> = {
   portrait: [1200, 600],
   panorama: [2400, 1800, 1200, 600],
 }
-
-const BREAKPOINT_SUFFIXES: Record<number, string> = { 2400: "xxl", 1800: "xl", 1200: "lg", 600: "md" }
 
 const DEFAULT_RATIOS: Record<Orientation, number> = {
   landscape: 1.5, // 3:2
@@ -35,10 +31,6 @@ const DEFAULT_SIZES: Record<Orientation, string> = {
   landscape: "(max-width: 1800px) 100vw, 1800px",
   portrait: "(max-width: 800px) 100vw, 800px",
   panorama: "100vw",
-}
-
-function buildSrcSet(basePath: string, breakpoints: number[]): string {
-  return breakpoints.map((w) => `${R2_PUBLIC_BASE}/${basePath}-${BREAKPOINT_SUFFIXES[w]}.webp ${w}w`).join(",\n")
 }
 
 // Shared helper: inject orientation into R2Image children
@@ -93,7 +85,7 @@ export const R2Image: FunctionComponent<R2ImageProps> = ({
   ...imgProps
 }) => {
   // Build image path from namespace + name, or use legacy image prop
-  const imagePath = image ?? (namespace && name ? `${namespace}/${name}` : "")
+  const imagePath = image ?? (namespace && name ? buildR2Path(namespace, name) : "")
   if (!imagePath) {
     throw new Error("R2Image requires either `image` prop or both `namespace` and `name` props")
   }
@@ -107,11 +99,15 @@ export const R2Image: FunctionComponent<R2ImageProps> = ({
   const effectiveBreakpoints = breakpoints ?? BREAKPOINTS[orientation]
   const effectiveSizes = sizes ?? DEFAULT_SIZES[orientation]
   const effectiveRatio = aspectRatio ?? DEFAULT_RATIOS[orientation]
-  const srcSet = buildSrcSet(imagePath, effectiveBreakpoints)
+  const srcSet =
+    namespace && name
+      ? buildR2SrcSet(namespace, name, effectiveBreakpoints)
+      : buildR2SrcSetFromPath(imagePath, effectiveBreakpoints)
 
   // Dynamic fallback: prefer 1200w (-lg) if available, else largest breakpoint
   const fallbackWidth = effectiveBreakpoints.includes(1200) ? 1200 : Math.max(...effectiveBreakpoints)
-  const fallbackSrc = `${R2_PUBLIC_BASE}/${imagePath}-${BREAKPOINT_SUFFIXES[fallbackWidth]}.webp`
+  const fallbackSrc =
+    namespace && name ? buildR2ImageUrl(namespace, name, fallbackWidth) : buildR2ImagePath(imagePath, fallbackWidth)
 
   // Width/height for crawlers & early layout (match fallbackSrc dimensions)
   const fallbackHeight = Math.round(fallbackWidth / effectiveRatio)
@@ -653,6 +649,15 @@ export const ImageAsLandscapeOnTheRight = styled(ImageAsLandscapeOnTheLeft)`
   }
 `
 
+const imageAsPortraitOnTheLeft = css`
+  .gatsby-image-wrapper,
+  .r2-image-wrapper {
+    max-height: calc(100vh - 40px);
+  }
+  max-width: 65%;
+  ${creditStyle}
+`
+
 export const ImageAsPortraitOnTheLeft: FunctionComponent<
   HTMLAttributes<any> & { credit?: React.ReactNode; titlePosition?: TitlePosition }
 > = ({ children, className, title, credit, titlePosition = "bottom" }) => {
@@ -671,7 +676,7 @@ export const ImageAsPortraitOnTheLeft: FunctionComponent<
   }, [instagramInAppBrowser])
 
   return (
-    <div className={`image-layout ${className}`} css={[imageAsLandscapeOnTheLeft, style]}>
+    <div className={`image-layout ${className}`} css={[imageAsPortraitOnTheLeft, style]}>
       {title && titlePosition === "top" && <ImageTitle>{title}</ImageTitle>}
       <div className="flex relative image-layout-image-container">
         {injectOrientation(children, "portrait")}

@@ -1,9 +1,9 @@
 {
-  "full-title": "The Temples of Angkor: Temples Buried in the Jungle",
+  "full-title": "The Temples of Angkor: Temples Buried in the Jungle | Travel Guide",
   "quote": "Cambodia is a destination whose fame is linked to an unmissable site: Angkor. Renowned for its majestic temples, this emblematic place attracts visitors from all over the world, seduced by the beauty of its monuments. A magical place steeped in history, making this site one of the treasures of Southeast Asia.",
   "introduction": "Below you will find a complete guide to our visit of the Angkor temples. Which temples to visit and how to organize your stay?",
-  "google-description": "From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and reserves its share of discoveries. We take you with us to explore the Angkor temples. Our travel story with photos, tips and tricks.",
-  "social-network-description": "From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and reserves its share of discoveries.",
+  "google-description": "From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and holds its own share of discoveries. We take you with us to explore the Angkor temples. Our travelogue with photos, tips, and advice.",
+  "social-network-description": "From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and holds its own share of discoveries.",
   "where": {
     "title": "Where?",
     "part1": "Angkor is located in northwestern Cambodia about #5 to 6 km north of Siem Reap city center#, and about 315 km from Phnom Penh."
@@ -15,7 +15,7 @@
   },
   "how": {
     "title": "How to get there and how to get around on site?",
-    "part1": "Given the size of the site, it is essential to plan a means of transport to explore its many temples but also to get there. Several options are available to you, depending on your budget, your desires and your way of traveling:",
+    "part1": "Given the size of the site, it is essential to plan a means of transport to explore its many temples but also to get there. Several options are available to you, depending on your budget, your preferences, and your style of travel:",
     "part2": "#Bicycle#: shop in Siem Reap - about $5 per day for a basic bike, about $10 for a mountain bike, about $25 for an electric bike.",
     "part3": "#Tuk-tuk#: rental directly on site or via your hotel - about $25 per day depending on the route.",
     "part4": "#Car with driver#: to be booked in advance online - about $50 per day.",
@@ -27,9 +27,9 @@
   "how-long": {
     "title": "How long?",
     "part1": "This is the first question you should ask yourself before planning your visit of the site as it will allow you to best organize your visit.",
-    "part2": "Several pass formulas are offered: #1, 3 or 7 days#, depending on your desires and the time you have available.",
-    "part3": "#The 1-day pass# is the one we advise against the most, it will limit you greatly and you will only be able to visit the closest temples, therefore inevitably the most visited ones.",
-    "part4": "#The 3-day pass# is particularly interesting since it is valid for a period of one week from its purchase date, the visit days do not necessarily have to be consecutive. Three days is, in our opinion, the best compromise to explore the must-see temples, but also take the time to discover less frequented sites without getting too bored.",
+    "part2": "Several pass options are available: #1, 3 or 7 days#, depending on your desires and the time you have available.",
+    "part3": "#The 1-day pass# is the one we recommend the least, it will limit you greatly and you will only be able to visit the closest temples, therefore inevitably the most visited ones.",
+    "part4": "#The 3-day pass# is particularly interesting since it is valid for a period of one week from its purchase date, the visit days do not necessarily have to be consecutive. Three days is, in our opinion, the best compromise to explore the must-see temples, but also take the time to discover less frequented sites without feeling rushed.",
     "part5": "#The 7-day pass#, for its part, is valid for 30 days from its purchase date, which leaves a huge amount of time to organize and alternate temple visits and other discoveries. However, from our point of view, 7 days to visit the temples risks being a bit excessive and is really not necessary to visit all the temples."
   },
   "what-time-of-year": {
@@ -38,7 +38,7 @@
     "part2": "The climate in Cambodia is marked by the monsoon. The year is therefore divided into a dry season and a rainy season.",
     "part3": "#From November to March#, it's the dry season, warm but not excessive temperature, very little rain and low humidity. However, lots of people.",
     "part4": "#From April to October#, it's the rainy season, it doesn't necessarily rain every day but there are more risks of heavy showers, it's much more muggy and there is also more humidity.",
-    "part5": "On our side, we went in April."
+    "part5": "As for us, we visited in April."
   },
   "how-much": {
     "title": "Price",
@@ -53,7 +53,7 @@
     "title": "Where to stay?",
     "part1": "There is no accommodation inside the site, so you will necessarily need to find somewhere to sleep mainly in #Siem Reap#.",
     "part2": "Youth hostels, guesthouses and hotels, you will find everything and at all prices.",
-    "part3": "We advise you to take a hotel not too far from the city center to enjoy and go out in the evening. A fairly comfortable hotel with a restaurant not too far away if possible too because after days of temple visits I guarantee you will be tired!",
+    "part3": "We recommend choosing a hotel not too far from the city center to enjoy and go out in the evening. A fairly comfortable hotel with a restaurant not too far away if possible too because after days of temple visits we guarantee you will be tired!",
     "part4": "Prices vary enormously depending on the seasons.",
     "part5": "You can compare offers yourself on [Booking](booking-search:Siem Reap)."
   },
@@ -82,12 +82,12 @@
     "title4": "Bayon Temple",
     "title5": "Thommanon",
     "title6": "Ta Keo",
-    "title7": "Ta Phrom"
+    "title7": "Ta Prohm"
   },
   "menu1": {
     "title1": "#DAY 2# - Grand Tour",
     "title2": "Preah Khan",
-    "title3": "Neak Poan",
+    "title3": "Neak Pean",
     "title4": "Ta Som",
     "title5": "Eastern Mebon",
     "title6": "Pre Rup",
@@ -108,12 +108,12 @@
   },
   "visit1": {
     "title": "ANGKOR WAT, THE KINGDOM OF THE GODS",
-    "part1": "When one evokes the temples of Angkor, a name immediately comes to mind: #Angkor Wat or Angkor Vat#. And if the name doesn't ring a bell, its silhouette certainly will. #True emblem and pride of Cambodia#, it is the main image used to illustrate the country on postcards or guides. It even figures at the center of their national flag.",
+    "part1": "When you think of the temples of Angkor, a name immediately comes to mind: #Angkor Wat or Angkor Vat#. And if the name doesn't ring a bell, its silhouette certainly will. #True emblem and pride of Cambodia#, it is the main image used to illustrate the country on postcards or guides. It even figures at the center of their national flag.",
     "part2": "#Angkor Wat is the largest temple of the Angkor site#. It is surrounded by immense moats and to access it, one takes a long avenue leading to the heart of the temple.",
     "part3": "From afar it amazes with its five majestic towers, up close it impresses with its superb sculptures representing gods, men, animals and scenes from Khmer mythology.",
     "part4": "Unlike many other temples of the site, it is remarkably well preserved. According to researchers, nearly #300,000 workers and 6,000 elephants# would have been mobilized for its construction.",
     "part5": "#The sunrise over Angkor Wat# is undoubtedly one of the most magical moments of the visit. From the first glimmers of dawn, the five towers of the temple outline themselves in the sky and reflect in the moats and basins located in front of the monument.",
-    "part6": "A grandiose spectacle, become one of the emblematic images of Cambodia."
+    "part6": "A breathtaking spectacle that has become one of Cambodia's most iconic images."
   },
   "visit2": {
     "title": "ANGKOR THOM, THE GATE OF THE CITY",
@@ -131,7 +131,7 @@
   },
   "visit4": {
     "title": "THOMMANON AND CHAU SAY TEVODA",
-    "part1": "Thommanon and Chau Say Tevoda are two small Khmer temples. Facing each other, they are often nicknamed the \"#twin temples#\" of Angkor.",
+    "part1": "Thommanon and Chau Say Tevoda are two small Khmer temples. Standing opposite each other, they are often nicknamed the \"#twin temples#\" of Angkor.",
     "part2": "The Thommanon temple is remarkably well preserved, while Chau Say Tevoda has undergone significant restoration work."
   },
   "visit5": {
@@ -141,9 +141,9 @@
     "part3": "At the summit stands a central tower, surrounded by four smaller towers."
   },
   "visit6": {
-    "title": "TA PHROM, ENTWINED BY NATURE",
+    "title": "TA PROHM, ENTWINED BY NATURE",
     "part1": "#Ta Prohm is one of the most emblematic temples of Angkor#.",
-    "part2": "World-famous for its emblematic image, where vegetation, over the centuries, has progressively reclaimed its rights.",
+    "part2": "World-famous for its emblematic image, where vegetation, over the centuries, has progressively reclaimed the space.",
     "part3": "Immense trees grow in the middle of the ruins, while #their giant roots wrap around the walls#, cover the roofs and intertwine with the stones. This spectacular encounter between nature and ancient vestiges gives the temple a #mysterious and almost unreal atmosphere#, as if the jungle had gradually engulfed the monument.",
     "part4": "Ta Prohm acquired international fame thanks to the #film Tomb Raider# (2001), with Angelina Jolie, several scenes of which were shot in the temple. Since then, it is often nicknamed the \"Tomb Raider temple\".",
     "part5": "To prevent the collapse of certain parts of the temple, metal structures have been installed to consolidate the most fragile areas. These developments allow the monument to be preserved while maintaining its wild appearance, which today makes all its charm.",
@@ -151,12 +151,12 @@
   },
   "visit7": {
     "title": "PREAH KHAN, THE TEMPLE OF A THOUSAND CORRIDORS",
-    "part1": "The name Preah Khan would translate as \"#sacred sword#\". According to legend, a sacred sword was once kept in this place. Today, a replica of this sword is displayed at the Royal Palace of [Phnom Penh](todo).",
+    "part1": "The name Preah Khan would translate as \"#sacred sword#\". According to legend, a sacred sword was once kept in this place. Today, a replica of this sword is displayed at the Royal Palace of [Phnom Penh](phnom-penh).",
     "part2": "Preah Khan is distinguished by its maze of interior courtyards and corridors. Between its colossal columns and #its thousand corridors#, the temple seems immense.",
-    "part3": "Here too nature has somewhat reclaimed its rights, which gives the temple magnificent landscapes."
+    "part3": "Here too nature has somewhat reclaimed the space, which gives the temple magnificent landscapes."
   },
   "visit8": {
-    "title": "NEAK POAN, THE TEMPLE OF WATER",
+    "title": "NEAK PEAN, THE TEMPLE OF WATER",
     "part1": "Access to Neak Pean, nicknamed the \"#temple of water#\", is via a long walkway of several hundred meters crossing a vast basin dotted with lotus flowers.",
     "part2": "The temple itself may seem quite modest but its path through the water gives it a peaceful moment thanks to the natural setting surrounding it."
   },
@@ -174,11 +174,11 @@
   "visit11": {
     "title": "PRE RUP, THE KINGDOM OF RED STONE",
     "part1": "Pre Rup is characterized by #its imposing brick pyramid#, which rises on several levels, with five sanctuaries at its summit. From its summit, the panoramic view offers a magnificent viewpoint.",
-    "part2": "In late afternoon, #the sunlight sublimates the red/orange colored bricks# and gives the site a very particular charm."
+    "part2": "In late afternoon, #the sunlight enhances the red/orange colored bricks# and gives the site a very particular charm."
   },
   "visit12": {
     "title": "BANTEAY KDEI",
-    "part1": "Banteay Kdei seduces with its mysterious atmosphere, #sublimated by the presence of majestic century-old trees# whose imposing roots seem to embrace the temple's vestiges.",
+    "part1": "Banteay Kdei seduces with its mysterious atmosphere, #enhanced by the presence of majestic century-old trees# whose imposing roots seem to embrace the temple's vestiges.",
     "part2": "The current state of degradation of Banteay Kdei is explained in large part by the materials used during its construction and by the impressive roots of the trees."
   },
   "visit13": {
@@ -194,14 +194,14 @@
     "part3": "Like most temples, statues of lions and elephants guard the entrances and steps.",
     "part4": "We added it to our circuit because it was on the way to see [the floating village Kampong Phluk](kampong-phluk).",
     "part5": "Some temples do not require a long visit, for some even half an hour is enough but the visit is no less interesting. This also allows varying the pace of the visit day and it feels good too.",
-    "part6": "Whatever your route, you cannot help but be seduced by these majestic vestiges, gradually reconquered by nature.",
+    "part6": "Whatever your route, you cannot help but be captivated by these majestic ruins, gradually reconquered by nature.",
     "part7": "Each temple has its own identity, its architecture and its particularities."
   },
   "conclusion": "Angkor is a place that is not limited to a few must-see temples: it is discovered, explored and savored over the visits. A true journey through time, whose memory is kept for a long time and which inevitably makes you want to return.",
   "question1": "And you, have you already explored the Angkor temples? What was your favorite among these Khmer wonders?",
   "question2": "Don't hesitate to share your impressions and discoveries in the comments.",
   "love": "♡ See you soon for new adventures ♡",
-  "pinterest": "🌏 Set off to discover the fabulous Angkor temples, a superb site in the heart of the Cambodian jungle. In this article, we answer all your questions: How to get there? How long and at what period? All with our travel story, our tips and our photos. Click on the image for the complete guide … 🌏",
+  "pinterest": "🌏 Set off to discover the fabulous Angkor temples, a superb site in the heart of the Cambodian jungle. In this article, we answer all your questions: How to get there? How long and at what period? All accompanied by our travelogue, tips, and photos. Click on the image for the full guide... 🌏",
   "facebook": {
     "part1": "♡ Hello travelers! ♡",
     "part2": "We take you with us to explore the Angkor temples. Some impress with their grandeur, others seduce with their tranquility, their natural environment or their architectural details. But each will amaze you in their own way."
@@ -266,7 +266,7 @@
     "prasat-kravan-brick-towers-platform": "Red brick towers of Prasat Kravan temple stand on a raised platform surrounded by forest in Angkor, Cambodia.",
     "prasat-kravan-brick-towers-terrace": "Five reddish brick sanctuary towers of Prasat Kravan stand aligned on a low terrace.",
     "prasat-kravan-female-deity-wall-carving": "Carved brick wall displaying a female deity flanked by kneeling worshippers inside Prasat Kravan.",
-    "prasat-kravan-red-brick-towers": "Red brick sanctuary towers stand on a stone platform at Prasat Kravan in Angkor Cambodia.",
+    "prasat-kravan-red-brick-towers": "Red brick sanctuary towers stand on a stone platform at Prasat Kravan in Angkor, Cambodia.",
     "prasat-kravan-stone-carved-lintel": "Detailed stone lintel carvings sit above a brick doorway at Prasat Kravan temple.",
     "pre-rup-brick-tower-courtyard": "Weathered brick sanctuary towers of Pre Rup temple overlook a stone courtyard with a visitor in Cambodia.",
     "pre-rup-brick-tower-stone-doorway": "A central stone doorway carved into a towering ancient brick structure at Pre Rup temple.",

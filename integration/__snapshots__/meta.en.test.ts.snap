@@ -36,23 +36,29 @@ exports[`english pages exports meta for public/en/articles/index.html correctly:
 
 exports[`english pages exports meta for public/en/articles/index.html correctly: title 1`] = `"All our articles | Travel Guide"`;
 
-exports[`english pages exports meta for public/en/asia/cambodia/angkor-wat/index.html correctly: meta-description 1`] = `"From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and reserves its share of discoveries. We take you with us to explore the Angkor temples. Our travel story with photos, tips and tricks."`;
+exports[`english pages exports meta for public/en/asia/cambodia/angkor-wat/index.html correctly: meta-description 1`] = `"From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and holds its own share of discoveries. We take you with us to explore the Angkor temples. Our travelogue with photos, tips, and advice."`;
 
-exports[`english pages exports meta for public/en/asia/cambodia/angkor-wat/index.html correctly: social-network 1`] = `"From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and reserves its share of discoveries."`;
+exports[`english pages exports meta for public/en/asia/cambodia/angkor-wat/index.html correctly: social-network 1`] = `"From the majestic Angkor Wat to the mysterious Ta Prohm, via the impressive faces of the Bayon and the more confidential temples, each site has its own atmosphere and holds its own share of discoveries."`;
 
-exports[`english pages exports meta for public/en/asia/cambodia/angkor-wat/index.html correctly: title 1`] = `"The Temples of Angkor: Temples Buried in the Jungle"`;
+exports[`english pages exports meta for public/en/asia/cambodia/angkor-wat/index.html correctly: title 1`] = `"The Temples of Angkor: Temples Buried in the Jungle | Travel Guide"`;
 
 exports[`english pages exports meta for public/en/asia/cambodia/discover-cambodia/index.html correctly: meta-description 1`] = `"Want to discover Cambodia? From the majestic temples of Angkor Wat to the iconic landscapes of floating villages on Tonle Sap Lake. Between cultural heritage, nature and relaxation, Cambodia has something to charm all travelers. Come with us for a little discovery of Cambodia. Our travelogue with photos, tips and advice."`;
 
 exports[`english pages exports meta for public/en/asia/cambodia/discover-cambodia/index.html correctly: social-network 1`] = `"Cambodia is a country full of surprises. Between the discovery of the impressive ruins of Angkor Wat, the visit to the genocide museum in Phnom Penh and a cruise on the Mekong to discover floating villages, Cambodia offers a great diversity of experiences and discoveries."`;
 
-exports[`english pages exports meta for public/en/asia/cambodia/discover-cambodia/index.html correctly: title 1`] = `"Discovering Cambodia: A Journey Rich in Emotions"`;
+exports[`english pages exports meta for public/en/asia/cambodia/discover-cambodia/index.html correctly: title 1`] = `"Discovering Cambodia: A Journey Rich in Emotions | Travel Guide"`;
 
 exports[`english pages exports meta for public/en/asia/cambodia/index.html correctly: meta-description 1`] = `"Famous for Siem Reap and the ruins of Angkor Wat, you can also sail on Tonle Sap Lake and observe the life of floating villages. In Phnom Penh, visit the royal palace and the former prison from the Khmer Rouge regime, a moving story that will make you discover Cambodia differently. Follow our city-to-city guide to discover our selection of must-see places. Our travelogue with photos, tips, and advice."`;
 
 exports[`english pages exports meta for public/en/asia/cambodia/index.html correctly: social-network 1`] = `"Famous for Siem Reap and the ruins of Angkor Wat, you can also sail on Tonle Sap Lake and observe the life of floating villages. In Phnom Penh, visit the royal palace and the former prison from the Khmer Rouge regime, a moving story that will make you discover Cambodia differently."`;
 
 exports[`english pages exports meta for public/en/asia/cambodia/index.html correctly: title 1`] = `"Cambodia | Travel Guide"`;
+
+exports[`english pages exports meta for public/en/asia/cambodia/kampong-phluk/index.html correctly: meta-description 1`] = `"In the heart of Cambodia, on the vast waters of Lake Tonle Sap, lie villages like no other. We take you with us to discover Kampong Phluk, a floating village, and dive into the fascinating daily life of its inhabitants. Our travelogue with photos, tips, and advice."`;
+
+exports[`english pages exports meta for public/en/asia/cambodia/kampong-phluk/index.html correctly: social-network 1`] = `"Set off to discover Kampong Phluk, a floating village on Lake Tonle Sap, and dive into the fascinating daily life of its inhabitants."`;
+
+exports[`english pages exports meta for public/en/asia/cambodia/kampong-phluk/index.html correctly: title 1`] = `"A Life on Water: A Floating Village in Cambodia | Travel Guide"`;
 
 exports[`english pages exports meta for public/en/asia/cambodia/phnom-penh/index.html correctly: meta-description 1`] = `"Phnom Penh is a modern city with many cultural monuments. Its sumptuous royal palace, its sublime national museum, and so many more. Besides, discover the overwhelming history of Cambodia with its former prison from the Khmer Rouge regime. Through our articles, discover different places to visit. Our travelogue with photos, tips, and advice."`;
 

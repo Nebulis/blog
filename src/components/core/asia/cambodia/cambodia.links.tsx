@@ -1,7 +1,7 @@
 import { CountryLink } from "../../links/links.types"
 import commonFr from "../../../../locales/fr/common.json"
 import commonEn from "../../../../locales/en/common.json"
-import { DiscoverCambodiaCard } from "./cambodia.cards"
+import { AngkorWatCard, DiscoverCambodiaCard, KampongPhlukCard } from "./cambodia.cards"
 
 export const cambodiaLinks: CountryLink = {
   id: "cambodia",
@@ -69,7 +69,8 @@ export const cambodiaLinks: CountryLink = {
         en: commonEn.country.cambodia.card["kampong-phluk"],
         fr: commonFr.country.cambodia.card["kampong-phluk"],
       },
-      published: false,
+      published: new Date("2027-01-30T17:00:00.000+07:00"),
+      card: KampongPhlukCard,
     },
     {
       id: "angkor-wat",
@@ -78,6 +79,7 @@ export const cambodiaLinks: CountryLink = {
         fr: commonFr.country.cambodia.card["angkor-wat"],
       },
       published: new Date("2027-01-16T17:00:00.000+07:00"),
+      card: AngkorWatCard,
     },
     {
       id: "khmer-red-curry",
