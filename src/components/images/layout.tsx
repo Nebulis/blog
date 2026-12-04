@@ -43,7 +43,7 @@ function buildSrcSet(basePath: string, breakpoints: number[]): string {
 
 // Shared helper: inject orientation into R2Image children
 // Only injects if orientation not already explicitly set on the child
-function injectOrientation(children: React.ReactNode, orientation: Orientation) {
+export function injectOrientation(children: React.ReactNode, orientation: Orientation) {
   return React.Children.map(children, (child) => {
     if (React.isValidElement(child) && child.type === R2Image) {
       // Only inject if orientation not already explicitly set
