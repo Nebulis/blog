@@ -54,6 +54,12 @@ exports[`french pages exports meta for public/asia/cambodia/index.html correctly
 
 exports[`french pages exports meta for public/asia/cambodia/index.html correctly: title 1`] = `"Cambodge | Guide de Voyage"`;
 
+exports[`french pages exports meta for public/asia/cambodia/kampong-phluk/index.html correctly: meta-description 1`] = `"Au cœur du Cambodge, sur les eaux immenses du lac Tonlé Sap, se cachent des villages pas comme les autres. On vous embarque avec nous à la découverte de Kampong Phluk, un village flottant et plongez dans le quotidien fascinant de leurs habitants. Notre récit de voyage avec photos, conseils et astuces."`;
+
+exports[`french pages exports meta for public/asia/cambodia/kampong-phluk/index.html correctly: social-network 1`] = `"Partez à la découverte de Kampong Phluk, un village flottant sur le lac Tonlé Sap et plongez dans le quotidien fascinant de leurs habitants."`;
+
+exports[`french pages exports meta for public/asia/cambodia/kampong-phluk/index.html correctly: title 1`] = `"Une vie sur l'eau : Un village flottant au Cambodge"`;
+
 exports[`french pages exports meta for public/asia/cambodia/phnom-penh/index.html correctly: meta-description 1`] = `"Phnom Penh est une ville moderne qui regorge de multiples monuments culturelles. Son somptueux palais royal, son sublime musée national et tant d’autres. Découvrez également l'histoire bouleversante du Cambodge avec son ancienne prison de la période des Khmers rouges, qui vous fera découvrir le pays autrement. À travers nos articles on vous fait découvrir différents endroits à visiter. Notre carnet de voyage avec photos, conseils et astuces."`;
 
 exports[`french pages exports meta for public/asia/cambodia/phnom-penh/index.html correctly: social-network 1`] = `"Phnom Penh est une ville moderne qui regorge de multiples monuments culturelles. Son somptueux palais royal, son sublime musée national et tant d’autres. Découvrez également l'histoire bouleversante du Cambodge avec son ancienne prison de la période des Khmers rouges, qui vous fera découvrir le pays autrement."`;

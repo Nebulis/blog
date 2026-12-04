@@ -17,6 +17,7 @@ import { useCustomTranslation } from "../../i18n-hook"
 import DefaultImgUrl from "../../images/SocialNetworkDefault.jpg"
 import { getHostname, getPathForEnglish, getPathForFrench } from "../../utils"
 import { ApplicationContext } from "../application"
+import { buildR2ImageUrl } from "../../components/images/r2-image"
 
 interface SEOProps {
   socialNetworkDescription?: string
@@ -25,6 +26,8 @@ interface SEOProps {
   meta?: any
   title?: string
   image?: string
+  r2ImageName?: string
+  namespace?: string
   fullTitle?: string
   location: PageProps["location"]
 }
@@ -35,6 +38,8 @@ const SEO: FunctionComponent<SEOProps> = ({
   meta = [],
   title,
   image,
+  r2ImageName,
+  namespace,
   location,
   fullTitle,
 }) => {
@@ -56,7 +61,12 @@ const SEO: FunctionComponent<SEOProps> = ({
   const metaSocialNetworkDescription = socialNetworkDescription || t("description")
   const metaDescription = googleDescription || metaSocialNetworkDescription
   const metaTitle = title || site.siteMetadata.title
-  const metaImage = `${getHostname(location)}${image || DefaultImgUrl}`
+
+  // Use 1800w (xl) breakpoint for SEO/social sharing images (high quality for social cards)
+  const metaImage =
+    namespace && r2ImageName
+      ? buildR2ImageUrl(namespace, r2ImageName, 1800)
+      : `${getHostname(location)}${image || DefaultImgUrl}`
   const metaLang = lang || i18n.languageCode
   return (
     // eslint-disable-next-line @typescript-eslint/ban-ts-comment
