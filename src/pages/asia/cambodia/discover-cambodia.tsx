@@ -35,12 +35,8 @@ import { ArticleCardContainer, MapContainer } from "../../../components/layout/l
 import { Comments } from "../../../components/core/comments"
 import { getLink } from "../../../components/core/links/links.utils"
 import { ApplicationContext } from "../../../components/application"
-import CambodiaItinerary from "../../../images/asia/cambodia/discover-cambodia/cambodia-itinerary.png"
-import cardFr1 from "../../../images/asia/cambodia/discover-cambodia/card-fr1.jpg"
-import cardFr2 from "../../../images/asia/cambodia/discover-cambodia/card-fr2.jpg"
-import cardEn1 from "../../../images/asia/cambodia/discover-cambodia/card-en1.jpg"
-import cardEn2 from "../../../images/asia/cambodia/discover-cambodia/card-en2.jpg"
 import { AngkorWatCard, KampongPhlukCard, TuolSlengCard } from "../../../components/core/asia/cambodia/cambodia.cards"
+import { buildR2ImageUrl } from "../../../components/images/r2-image"
 
 const namespace = "asia/cambodia/discover-cambodia"
 const id = "discover-cambodia"
@@ -131,7 +127,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <p>{t("itinerary.part5")}</p>
           <SectionContent>
             <MapContainer>
-              <img src={CambodiaItinerary} alt="Discover Cambodia Map" />
+              <img src={buildR2ImageUrl(namespace, "cambodia-itinerary")} alt="Discover Cambodia Map" />
             </MapContainer>
           </SectionContent>
         </Where>
@@ -366,12 +362,28 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             nodes:
               i18n.languageCode === "fr"
                 ? [
-                    <img src={cardFr1} key="cardFr1" alt="Carte Pinterest : Découverte du Cambodge" />,
-                    <img src={cardFr2} key="cardFr2" alt="Carte Pinterest : Découverte du Cambodge" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Découverte du Cambodge"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Découverte du Cambodge"
+                    />,
                   ]
                 : [
-                    <img src={cardEn1} key="cardEn1" alt="Pinterest Card: Discover Cambodia" />,
-                    <img src={cardEn2} key="cardEn2" alt="Pinterest Card: Discover Cambodia" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: Discover Cambodia"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: Discover Cambodia"
+                    />,
                   ],
           }}
         />

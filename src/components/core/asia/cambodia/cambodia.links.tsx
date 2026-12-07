@@ -8,7 +8,10 @@ export const cambodiaLinks: CountryLink = {
   label: { en: commonEn.country.cambodia.title, fr: commonFr.country.cambodia.title },
   pointOfInterest: ["monument", "nature"],
   imageProps: {
-    image: "homeCambodia",
+    r2: {
+      image: "main",
+      namespace: "asia/cambodia",
+    },
     imgStyle: {
       objectPosition: "center -14px",
     },
@@ -16,24 +19,12 @@ export const cambodiaLinks: CountryLink = {
   cities: [
     {
       id: "siem-reap",
-      imageProps: {
-        image: "siemReap",
-        imgStyle: {
-          objectPosition: "-83px -10px",
-        },
-      },
       label: { en: "Siem Reap", fr: "Siem Reap" },
       pointOfInterest: ["monument", "nature"],
       highlights: [],
     },
     {
       id: "phnom-penh",
-      imageProps: {
-        image: "phnomPenh",
-        imgStyle: {
-          objectPosition: "center -14px",
-        },
-      },
       label: { en: "Phnom Penh", fr: "Phnom Penh" },
       pointOfInterest: ["monument", "city"],
       highlights: [],

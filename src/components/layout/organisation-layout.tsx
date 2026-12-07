@@ -12,12 +12,15 @@ import {
   mediumStartSize,
   smallEnd,
 } from "../core/variables"
-import { ExtraImageLinkProps } from "../../types/shared"
 import { useWindowSize } from "../hooks/useWindowSize"
 import { ApplicationLink } from "../core/links/link"
-import React, { ComponentType } from "react"
+import React from "react"
 import { css, jsx } from "@emotion/react"
 import styled from "@emotion/styled"
+import { getSharedImages, getImageProps } from "../core/discovery"
+import { useCustomTranslation } from "../../i18n-hook"
+import { R2Image } from "../images/layout"
+import { CachedLinksMap } from "../core/links/links.types"
 
 const margin = 20
 const style = css`
@@ -77,12 +80,14 @@ const style = css`
   }
 `
 export const CountryContainer: React.FunctionComponent<{
-  title: string
-  image: ComponentType<ExtraImageLinkProps>
-  imageProps?: ExtraImageLinkProps
-  to: string
-  // use a default value otherwise typescript not happy :)
-}> = ({ title, image: Image, to, imageProps = { image: "" } }) => {
+  country: CachedLinksMap
+  namespace: string
+}> = ({ country, namespace }) => {
+  const { i18n } = useCustomTranslation([namespace, "common"])
+  const title = country.label[i18n.languageCode]
+  const Image = getSharedImages(country.tags)
+  const to = country.id
+
   const { windowWidth } = useWindowSize()
   const maxAllowedWidth = 300
   // margin * 3 (and others) is not completely correct, we should multiply by the number of images displayed, but it's ok
@@ -95,21 +100,35 @@ export const CountryContainer: React.FunctionComponent<{
       ? (maxWidthMediumContainer - margin) / 2
       : windowWidth
   const width = computedWidth > maxAllowedWidth ? `${maxAllowedWidth}px` : `${computedWidth}px`
-  const { css: customCss, ...restImageProps } = imageProps
+
+  // Merge country.imageProps with getImageProps for special cases (e.g., philippines)
+  const imageProps = { ...country.imageProps, ...getImageProps(country.id) }
+  const customCss = imageProps?.css
+
   return (
     <ApplicationLink to={to} css={style} className="custom-link mb3">
       <div className="title">{title}</div>
       <div className="overlay" />
-      {jsx(Image, {
-        fluidObject: { aspectRatio: 4 / 3 },
-        // eslint-disable-next-line @typescript-eslint/ban-ts-comment
-        // @ts-ignore looks like the value is transformed to something different :)
-        css: css`
-          ${customCss}
-          width: ${width};
-        `,
-        ...restImageProps,
-      })}
+      {country.imageProps?.r2 ? (
+        <R2Image
+          namespace={country.imageProps.r2.namespace}
+          name={country.imageProps.r2.image}
+          aspectRatio={4 / 3}
+          css={css`
+            ${customCss}
+            width: ${width};
+          `}
+        />
+      ) : (
+        jsx(Image as React.ComponentType<any>, {
+          fluidObject: { aspectRatio: 4 / 3 },
+          css: css`
+            ${customCss}
+            width: ${width};
+          `,
+          ...imageProps,
+        })
+      )}
     </ApplicationLink>
   )
 }

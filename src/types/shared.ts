@@ -27,7 +27,11 @@ export type ExtraImageProps = {
 }
 
 export type ExtraImageLinkProps = ExtraImageProps & {
-  image: any
+  image?: any
+  r2?: {
+    namespace: string
+    image: string
+  }
 }
 
 export type OrganisationCard = {
