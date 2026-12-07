@@ -69,7 +69,7 @@ export const cambodiaLinks: CountryLink = {
         en: commonEn.country.cambodia.card["kampong-phluk"],
         fr: commonFr.country.cambodia.card["kampong-phluk"],
       },
-      published: new Date("2027-01-30T17:00:00.000+07:00"),
+      published: new Date("2027-02-13T17:00:00.000+07:00"),
       card: KampongPhlukCard,
     },
     {
