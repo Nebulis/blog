@@ -8,12 +8,12 @@ export const capitalize = (s: string) => {
 export const defaultHostname = "https://magicoftravels.com"
 export const getHostname = (location: PageProps["location"]) => location.origin || defaultHostname
 export const isEnglishPage = ({ pathname }: { pathname: string }) => pathname.startsWith("/en/") || pathname === "/en"
-export const getPathForFrench = ({ pathname, search = "" }: { pathname: string, search?:string }) => {
+export const getPathForFrench = ({ pathname, search = "" }: { pathname: string; search?: string }) => {
   if (pathname === "/en" || pathname === "/en/") return "/"
   return pathname.replace(/^\/en\//, "/") + search
 }
 
-export const getPathForEnglish = ({ pathname, search = "" }: { pathname: string, search?:string }) => {
+export const getPathForEnglish = ({ pathname, search = "" }: { pathname: string; search?: string }) => {
   return (isEnglishPage({ pathname }) ? pathname : `/en${pathname}`) + search
 }
 export const twitter = "_magicoftravels"

@@ -60,18 +60,6 @@ exports[`french pages exports meta for public/asia/cambodia/kampong-phluk/index.
 
 exports[`french pages exports meta for public/asia/cambodia/kampong-phluk/index.html correctly: title 1`] = `"Une vie sur l'eau : Un village flottant au Cambodge"`;
 
-exports[`french pages exports meta for public/asia/cambodia/phnom-penh/index.html correctly: meta-description 1`] = `"Phnom Penh est une ville moderne qui regorge de multiples monuments culturelles. Son somptueux palais royal, son sublime musée national et tant d’autres. Découvrez également l'histoire bouleversante du Cambodge avec son ancienne prison de la période des Khmers rouges, qui vous fera découvrir le pays autrement. À travers nos articles on vous fait découvrir différents endroits à visiter. Notre carnet de voyage avec photos, conseils et astuces."`;
-
-exports[`french pages exports meta for public/asia/cambodia/phnom-penh/index.html correctly: social-network 1`] = `"Phnom Penh est une ville moderne qui regorge de multiples monuments culturelles. Son somptueux palais royal, son sublime musée national et tant d’autres. Découvrez également l'histoire bouleversante du Cambodge avec son ancienne prison de la période des Khmers rouges, qui vous fera découvrir le pays autrement."`;
-
-exports[`french pages exports meta for public/asia/cambodia/phnom-penh/index.html correctly: title 1`] = `"Phnom Penh | Guide de Voyage"`;
-
-exports[`french pages exports meta for public/asia/cambodia/siem-reap/index.html correctly: meta-description 1`] = `"La ville de Siem Reap est surtout connue pour ses multiples ruines d’Angkor Vat qui font à eux seuls une raison de venir au Cambodge, mais vous pouvez aussi naviguer sur le lac Tonlé Sap et observer la vie des villages flottants ou encore vous promener dans les marchés la nuit. Découvrez ces incontournables avec nous. À travers nos articles on vous fait découvrir différents endroits à visiter. Notre carnet de voyage avec photos, conseils et astuces."`;
-
-exports[`french pages exports meta for public/asia/cambodia/siem-reap/index.html correctly: social-network 1`] = `"La ville de Siem Reap est surtout connue pour ses multiples ruines d’Angkor Vat qui font à eux seuls une raison de venir au Cambodge, mais vous pouvez aussi naviguer sur le lac Tonlé Sap et observer la vie des villages flottants ou encore vous promener dans les marchés la nuit. Découvrez ces incontournables avec nous."`;
-
-exports[`french pages exports meta for public/asia/cambodia/siem-reap/index.html correctly: title 1`] = `"Siem Reap | Guide de Voyage"`;
-
 exports[`french pages exports meta for public/asia/index.html correctly: meta-description 1`] = `"L’Asie nous offre tant de pays qui incitent à l’évasion et font rêver. Plages paradisiaques, temples traditionnels, treks dans la jungle... Retrouvez dans notre blog les plus belles perles de ce continent pour vos vacances de rêve. Nos récits de voyage, avec photos, conseils et astuces."`;
 
 exports[`french pages exports meta for public/asia/index.html correctly: social-network 1`] = `"L’Asie nous offre tant de pays qui incitent à l’évasion et font rêver. Plages paradisiaques, temples traditionnels, treks dans la jungle... Retrouvez dans notre blog les plus belles perles de ce continent pour vos vacances de rêve. Nos récits de voyage, avec photos, conseils et astuces."`;

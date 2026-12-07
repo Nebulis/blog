@@ -102,7 +102,7 @@ export const CountryContainer: React.FunctionComponent<{
   const width = computedWidth > maxAllowedWidth ? `${maxAllowedWidth}px` : `${computedWidth}px`
 
   // Merge country.imageProps with getImageProps for special cases (e.g., philippines)
-  const imageProps = { ...country.imageProps, ...getImageProps(country.id) }
+  const imageProps = { image: country.imageProps.image, ...getImageProps(country.id) }
   const customCss = imageProps?.css
 
   return (
