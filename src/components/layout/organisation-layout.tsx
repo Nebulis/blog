@@ -102,8 +102,7 @@ export const CountryContainer: React.FunctionComponent<{
   const width = computedWidth > maxAllowedWidth ? `${maxAllowedWidth}px` : `${computedWidth}px`
 
   // Merge country.imageProps with getImageProps for special cases (e.g., philippines)
-  const imageProps = { image: country.imageProps.image, ...getImageProps(country.id) }
-  const customCss = imageProps?.css
+  const imageProps = { image: country.imageProps?.image, ...getImageProps(country.id) }
 
   return (
     <ApplicationLink to={to} css={style} className="custom-link mb3">
@@ -115,7 +114,6 @@ export const CountryContainer: React.FunctionComponent<{
           name={country.imageProps.r2.image}
           aspectRatio={4 / 3}
           css={css`
-            ${customCss}
             width: ${width};
           `}
         />
@@ -123,7 +121,6 @@ export const CountryContainer: React.FunctionComponent<{
         jsx(Image as React.ComponentType<any>, {
           fluidObject: { aspectRatio: 4 / 3 },
           css: css`
-            ${customCss}
             width: ${width};
           `,
           ...imageProps,
