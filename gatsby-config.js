@@ -88,14 +88,14 @@ module.exports = {
               ...pages("/oceania/australia/northern-territory/"),
             ],
           },
-          // {
-          //   userAgent: "twitterbot",
-          //   allow: [...pages("/asia/singapore/")],
-          // },
-          // {
-          //   userAgent: "facebookexternalhit",
-          //   allow: [...pages("/asia/singapore/")],
-          // },
+          {
+            userAgent: "twitterbot",
+            allow: [...pages("/asia/cambodia/")],
+          },
+          {
+            userAgent: "facebookexternalhit",
+            allow: [...pages("/asia/cambodia/")],
+          },
         ],
       },
     },
