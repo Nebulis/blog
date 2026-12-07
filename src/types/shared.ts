@@ -8,6 +8,7 @@ export type Status = "INITIAL" | "LOADING" | "SUCCESS" | "ERROR"
 
 export interface ExtraCardProps {
   fluidObject?: Partial<FluidObject>
+  aspectRatio?: number
   card?: {
     showTags?: boolean
     showPublished?: boolean

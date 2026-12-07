@@ -547,7 +547,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               limit: 3,
               filter: (cachedLink) => cachedLink.id !== lastArticle.id,
             }).map(({ card: Card }, index) =>
-              Card ? <Card key={index} fluidObject={{ aspectRatio: 4 / 3 }} /> : null
+              Card ? <Card key={index} fluidObject={{ aspectRatio: 4 / 3 }} aspectRatio={4 / 3} /> : null
             )}
           </ArticlesContainer>
           <div className="tc mt3">

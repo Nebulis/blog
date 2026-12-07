@@ -25,7 +25,6 @@ import { Anchor } from "../../../components/images/layout"
 import { Conclusion } from "../../../components/core/conclusion"
 import { Divider } from "../../../components/core/divider"
 import { Quote } from "../../../components/core/quote"
-import HomeImgUrl from "../../../images/asia/cambodia/home-cambodia.jpg"
 import leVertAngkorHotelUrl from "../../../images/asia/cambodia/angkor-wat/le-vert-angkor-hotel.jpg"
 import angkorItinerary from "../../../images/asia/cambodia/angkor-wat/angkor-itinerary.jpg"
 import cardFr1 from "../../../images/asia/cambodia/angkor-wat/card-fr1.jpg"
@@ -40,7 +39,6 @@ import {
   Panorama,
   R2Image,
 } from "../../../components/images/layout"
-import { SharedCardCambodiaImages } from "../../../components/images/asia/cambodia/shared-card-cambodia-images"
 import { BookingCard, BookingWarning } from "../../../components/core/booking"
 import { BookingGygCardContainer, MapContainer } from "../../../components/layout/layout"
 
@@ -60,13 +58,14 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         fullTitle={t("full-title")}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
-        image={HomeImgUrl}
+        namespace={namespace}
+        r2ImageName="angkor-thom-south-gate-statues"
         location={location}
       />
       <CambodiaBlogLayout page={id} location={location}>
         <CambodiaTitle title={title} linkId={id} />
         <ImageAsLandscape>
-          <SharedCardCambodiaImages image="angkorWat" loading="eager" />
+          <R2Image namespace={namespace} name="angkor-thom-south-gate-statues" aspectRatio={16 / 9} loading="eager" />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />
@@ -275,7 +274,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit2.part3")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <SharedCardCambodiaImages image="angkorWat" />
+                  <R2Image namespace={namespace} name="angkor-thom-south-gate-statues" aspectRatio={16 / 9} />
                 </ImageAsLandscape>
                 <ImageAsPortrait>
                   <R2Image namespace={namespace} name="angkor-thom-stone-face-gate" aspectRatio={3 / 4} />

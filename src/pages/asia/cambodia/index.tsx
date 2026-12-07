@@ -27,7 +27,6 @@ import {
 } from "../../../components/layout/layout"
 import { ButtonLink } from "../../../components/core/links/link"
 import { css } from "@emotion/react"
-import CambodiaImage from "../../../images/asia/cambodia/home-cambodia.jpg"
 import { WeatherForHomePage } from "../../../components/core/weather"
 import { MouseToolTip, TooltipContent } from "../../../components/core/tooltipPortal"
 import { PointOfInterestSection } from "../../../components/core/point-of-interest"
@@ -62,7 +61,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         title={country}
         fullTitle={t("full-title")}
         location={location}
-        image={CambodiaImage}
+        namespace={namespace}
+        r2ImageName="angkor-wat-temple-reflection-pond"
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
       />
@@ -84,7 +84,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <Divider />
         <CityHomeSection>{t("section2")}</CityHomeSection>
         <MainCardContainer>
-          <DiscoverCambodiaCard fluidObject={{ aspectRatio: 4 / 3 }} />
+          <DiscoverCambodiaCard aspectRatio={4 / 3} />
         </MainCardContainer>
         {highlights.length > 0 && (
           <>

@@ -7,6 +7,7 @@ import { useCustomTranslation } from "../../../../i18n-hook"
 import { SharedCardCambodiaImages } from "../../../images/asia/cambodia/shared-card-cambodia-images"
 import commonFr from "../../../../locales/fr/common.json"
 import commonEn from "../../../../locales/en/common.json"
+import { R2Image } from "../../../images/layout"
 
 export const CambodiaCard = styled(Card)`
   .tags a {
@@ -20,32 +21,40 @@ export const CambodiaCard = styled(Card)`
   }
 `
 
-export const DiscoverCambodiaCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const DiscoverCambodiaCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio = 4 / 3, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <CambodiaCard title={common.country.cambodia.card["discover-cambodia"]} to="discover-cambodia" {...card}>
-      <SharedCardCambodiaImages image="discoverCambodia" fluidObject={fluidObject} />
+      <R2Image
+        namespace={"asia/cambodia/discover-cambodia"}
+        name="angkor-wat-temple-reflection-pond"
+        aspectRatio={aspectRatio}
+      />
     </CambodiaCard>
   )
 }
 
-export const AngkorWatCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const AngkorWatCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio = 4 / 3, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <CambodiaCard title={common.country.cambodia.card["angkor-wat"]} to="angkor-wat" {...card}>
-      <SharedCardCambodiaImages image="angkorWat" fluidObject={fluidObject} />
+      <R2Image namespace={"asia/cambodia/angkor-wat"} name="angkor-thom-south-gate-statues" aspectRatio={aspectRatio} />
     </CambodiaCard>
   )
 }
 
-export const KampongPhlukCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const KampongPhlukCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio = 4 / 3, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <CambodiaCard title={common.country.cambodia.card["kampong-phluk"]} to="kampong-phluk" {...card}>
-      <SharedCardCambodiaImages image="kampongPhluk" fluidObject={fluidObject} />
+      <R2Image
+        namespace={"asia/cambodia/kampong-phluk"}
+        name="kampong-phluk-stilt-houses-boats"
+        aspectRatio={aspectRatio}
+      />
     </CambodiaCard>
   )
 }

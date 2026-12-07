@@ -29,7 +29,6 @@ import {
   TwoImagesSameSizeOrToGroup,
   R2Image,
 } from "../../../components/images/layout"
-import { SharedCardCambodiaImages } from "../../../components/images/asia/cambodia/shared-card-cambodia-images"
 import { Quote } from "../../../components/core/quote"
 import { Divider } from "../../../components/core/divider"
 import { ArticleCardContainer, MapContainer } from "../../../components/layout/layout"
@@ -60,12 +59,14 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         fullTitle={t("full-title")}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
+        namespace={namespace}
+        r2ImageName="angkor-wat-temple-reflection-pond"
         location={location}
       />
       <CambodiaBlogLayout page={id} location={location}>
         <CambodiaTitle title={title} linkId={id} />
         <ImageAsLandscape>
-          <SharedCardCambodiaImages image="discoverCambodia" />
+          <R2Image namespace={namespace} name="angkor-wat-temple-reflection-pond" aspectRatio={3 / 2} loading="eager" />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />

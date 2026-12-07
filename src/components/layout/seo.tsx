@@ -15,7 +15,7 @@ import RobotoFont from "../../fonts/Roboto.woff2"
 import RobotoFontBolder from "../../fonts/RobotoBolder.woff2"
 import { useCustomTranslation } from "../../i18n-hook"
 import DefaultImgUrl from "../../images/SocialNetworkDefault.jpg"
-import { getHostname, getPathForEnglish, getPathForFrench } from "../../utils"
+import { buildCurrentSharedUrl, getHostname, getPathForEnglish, getPathForFrench } from "../../utils"
 import { ApplicationContext } from "../application"
 import { buildR2ImageUrl } from "../../components/images/r2-image"
 
@@ -61,6 +61,7 @@ const SEO: FunctionComponent<SEOProps> = ({
   const metaSocialNetworkDescription = socialNetworkDescription || t("description")
   const metaDescription = googleDescription || metaSocialNetworkDescription
   const metaTitle = title || site.siteMetadata.title
+  const canonicalUrl = buildCurrentSharedUrl(location)
 
   // Use 1800w (xl) breakpoint for SEO/social sharing images (high quality for social cards)
   const metaImage =
@@ -77,6 +78,10 @@ const SEO: FunctionComponent<SEOProps> = ({
         lang: metaLang,
       }}
       link={[
+        {
+          rel: "canonical",
+          href: canonicalUrl,
+        },
         {
           rel: "alternate",
           href: `${getHostname(location)}${getPathForFrench(location)}`,
@@ -146,6 +151,10 @@ const SEO: FunctionComponent<SEOProps> = ({
           content: `website`,
         },
         { property: "og:image", content: `${metaImage}` },
+        {
+          property: `og:url`,
+          content: canonicalUrl,
+        },
         {
           name: `twitter:creator`,
           content: site.siteMetadata.author,
