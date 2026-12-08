@@ -352,16 +352,18 @@ const shuffleArray = (array: Array<any>) => {
   }
   return array
 }
-type CarouselElementType =  {
-  kind: "image"
-  image: string
-  to: string
-} | {
-  kind: "r2-image"
-  namespace: string
-  image: string
-  to: string
-}
+type CarouselElementType =
+  | {
+      kind: "image"
+      image: string
+      to: string
+    }
+  | {
+      kind: "r2-image"
+      namespace: string
+      image: string
+      to: string
+    }
 
 const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
   const { development } = useContext(ApplicationContext)
@@ -374,104 +376,104 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
   const [carouselElement] = useState<CarouselElementType[]>(() => {
     const tmp: CarouselElementType[] = [
       {
-        kind: "image",
+        kind: "image" as const,
         to: "australia",
         image: "australia1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "australia",
         image: "australia2",
       },
       {
-        kind: "r2-image",
+        kind: "r2-image" as const,
         to: "cambodia",
         namespace: "asia/cambodia",
         image: "carousel",
       },
       {
-        kind: "r2-image",
+        kind: "r2-image" as const,
         to: "cambodia",
         namespace: "asia/cambodia",
         image: "carousel2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "france",
         image: "france1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "france",
         image: "france2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "indonesia",
         image: "indonesia1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "indonesia",
         image: "indonesia2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "japan",
         image: "japan1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "japan",
         image: "japan2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "malaysia",
         image: "malaysia1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "malaysia",
         image: "malaysia2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "philippines",
         image: "philippines1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "philippines",
         image: "philippines2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "singapore",
         image: "singapore1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "singapore",
         image: "singapore2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "taiwan",
         image: "taiwan1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "taiwan",
         image: "taiwan2",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "vietnam",
         image: "vietnam1",
       },
       {
-        kind: "image",
+        kind: "image" as const,
         to: "vietnam",
         image: "vietnam2",
       },
@@ -492,7 +494,11 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           {carouselElement.map((element, index) => {
             return (
               <CarouselImage to={element.to} country={t(`common:country.${element.to}.title`)} key={index}>
-                { element.kind === "image" ?<CarouselImageQuery image={element.image} />:<R2Image namespace={element.namespace} name={element.image} />}
+                {element.kind === "image" ? (
+                  <CarouselImageQuery image={element.image} />
+                ) : (
+                  <R2Image namespace={element.namespace} name={element.image} />
+                )}
               </CarouselImage>
             )
           })}
