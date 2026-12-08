@@ -93,20 +93,6 @@ export const CarouselImageQuery: React.FunctionComponent<ExtraImageProps & { ima
           }
         }
       }
-      cambodia1: file(relativePath: { eq: "asia/cambodia/cambodia-carousel.jpg" }) {
-        childImageSharp {
-          fluid(maxWidth: 1800, quality: 60, srcSetBreakpoints: [1200, 1800]) {
-            ...GatsbyImageSharpFluid
-          }
-        }
-      }
-      cambodia2: file(relativePath: { eq: "asia/cambodia/cambodia-carousel2.jpg" }) {
-        childImageSharp {
-          fluid(maxWidth: 1800, quality: 60, srcSetBreakpoints: [1200, 1800]) {
-            ...GatsbyImageSharpFluid
-          }
-        }
-      }
       taiwan1: file(relativePath: { eq: "asia/taiwan/carousel-taiwan.jpg" }) {
         childImageSharp {
           fluid(maxWidth: 1800, quality: 60, srcSetBreakpoints: [1200, 1800]) {

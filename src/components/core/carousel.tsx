@@ -11,11 +11,13 @@ const overlayBorderPadding = 15
 
 const carouselStyle = css`
   position: relative;
-  .hidden .gatsby-image-wrapper {
+  .hidden .gatsby-image-wrapper,
+  .hidden .r2-image-wrapper {
     height: 0;
     opacity: 0;
   }
-  .visible .gatsby-image-wrapper {
+  .visible .gatsby-image-wrapper,
+  .visible .r2-image-wrapper {
     opacity: 1;
     transition: opacity 0.8s linear;
   }
@@ -115,7 +117,8 @@ export const Carousel: React.FunctionComponent = ({ children }) => {
     if (context.instagramInAppBrowser)
       setInstagramStyle(
         css`
-          .visible .gatsby-image-wrapper {
+          .visible .gatsby-image-wrapper,
+          .visible .r2-image-wrapper {
             height: ${window.innerHeight - window.innerHeight / 9.425}px;
           }
         `
@@ -123,7 +126,8 @@ export const Carousel: React.FunctionComponent = ({ children }) => {
   }, [context.instagramInAppBrowser])
   const { pageHeight } = useContext(MenuContext)
   const style = css`
-    .visible .gatsby-image-wrapper {
+    .visible .gatsby-image-wrapper,
+    .visible .r2-image-wrapper {
       height: ${pageHeight};
     }
   `
