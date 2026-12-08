@@ -14,7 +14,6 @@ import { getArticles, getContinentsFromCountries, sortByLabel } from "../../comp
 import { ApplicationContext } from "../../components/application"
 import { PrimaryPointOfInterestSection } from "../../components/core/point-of-interest"
 import { SelectByContinent } from "../../components/core/select"
-import { getSharedImages } from "../../components/core/discovery"
 
 const namespace = "discovery/nature"
 i18n.addResourceBundle("fr", namespace, translationFr)
@@ -55,14 +54,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           {countries
             .filter((country) => (selectedContinent ? country.tags.includes(selectedContinent) : true))
             .sort(sortByLabel(i18n.languageCode))
-            .map(({ label, imageProps, id, tags }, index) => (
-              <CountryContainer
-                title={label[i18n.languageCode]}
-                image={getSharedImages(tags)}
-                to={id}
-                key={index}
-                imageProps={{ image: imageProps?.image }}
-              />
+            .map((country, index) => (
+              <CountryContainer namespace={namespace} country={country} key={index} />
             ))}
         </CountriesContainer>
       </PrimaryBlogLayoutWithDrawer>

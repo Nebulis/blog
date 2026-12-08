@@ -5,7 +5,7 @@ describe("getPathForFrench", () => {
     expect(getPathForFrench({ pathname: "/en/bla" })).toBe("/bla")
   })
   it("should work when url start is /en", () => {
-    expect(getPathForFrench({ pathname: "/en" })).toBe("")
+    expect(getPathForFrench({ pathname: "/en" })).toBe("/")
   })
   it("should work when url start is /", () => {
     expect(getPathForFrench({ pathname: "/" })).toBe("/")

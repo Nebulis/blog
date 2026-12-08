@@ -80,7 +80,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                       title={getLinkLabel(i18n.languageCode)(city.id)}
                       className={`${city.id}-${i18n.languageCode}`}
                     >
-                      {jsx(SharedAustraliaImages, city.imageProps)}
+                      {jsx(SharedAustraliaImages, city.imageProps as any)}
                     </ImageAsMedallion>
                   </ApplicationLink>
                 ) : null

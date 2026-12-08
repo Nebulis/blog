@@ -1,5 +1,5 @@
 import React, { FunctionComponent, HTMLAttributes, useContext, useEffect, useState, ImgHTMLAttributes } from "react"
-import { css } from "@emotion/react"
+import { css, SerializedStyles } from "@emotion/react"
 import styled from "@emotion/styled"
 import { useWindowSize } from "../hooks/useWindowSize"
 import { cloneElement } from "../core/cloneElement"
@@ -68,6 +68,10 @@ interface R2ImageProps extends Omit<ImgHTMLAttributes<HTMLImageElement>, "src" |
   loading?: "lazy" | "eager"
   /** Aspect ratio for placeholder (width/height) - overrides orientation default */
   aspectRatio?: number
+  /** Css style for image */
+  imageStyle?: React.CSSProperties
+  /** Emotion css prop for wrapper styling */
+  css?: SerializedStyles
 }
 
 export const R2Image: FunctionComponent<R2ImageProps> = ({
@@ -81,7 +85,9 @@ export const R2Image: FunctionComponent<R2ImageProps> = ({
   loading = "lazy",
   aspectRatio,
   className = "",
-  style,
+  style = {},
+  imageStyle = {},
+  css,
   ...imgProps
 }) => {
   // Build image path from namespace + name, or use legacy image prop
@@ -119,10 +125,10 @@ export const R2Image: FunctionComponent<R2ImageProps> = ({
   return (
     <div
       className={`r2-image-wrapper ${className}`}
+      css={css}
       style={{
         position: "relative",
         overflow: "hidden",
-        width: "100%",
         ...style,
       }}
     >
@@ -149,6 +155,7 @@ export const R2Image: FunctionComponent<R2ImageProps> = ({
           objectPosition: "center center",
           opacity: 1,
           transition: "opacity 0.3s ease",
+          ...imageStyle,
         }}
       />
     </div>
@@ -370,7 +377,7 @@ const PinterestImageElement: FunctionComponent<PinterestImageElementProps> = ({
   const url = buildPinterestUrl({
     url: buildCurrentSharedUrl(location),
     description,
-    media: buildSharedUrl(location, path),
+    media: React.isValidElement(children) && children.props.src ? children.props.src : buildSharedUrl(location, path),
   })
   if (!React.isValidElement(children)) return null
   return (
@@ -768,6 +775,7 @@ const imageAsMedallionStyle = css`
     font-family: auto;
   }
   .gatsby-image-wrapper,
+  .r2-image-wrapper,
   img {
     width: ${medallionDimension};
     height: ${medallionDimension};

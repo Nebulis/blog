@@ -2,7 +2,7 @@ import React, { useContext } from "react"
 import SEO from "../../components/layout/seo"
 import { GoToAllArticlesContainer, MedallionContainer } from "../../components/layout/layout"
 import { ApplicationLink, ButtonLink } from "../../components/core/links/link"
-import { ImageAsMedallion } from "../../components/images/layout"
+import { ImageAsMedallion, R2Image } from "../../components/images/layout"
 import { asiaLinks } from "../../components/core/asia/asia.links"
 import { getLinkLabel, isLinkPublished, sortByLabel } from "../../components/core/links/links.utils"
 import { ApplicationContext } from "../../components/application"
@@ -50,10 +50,18 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <HomeSubSection>{t("inspire.subtitle")}</HomeSubSection>
         <MedallionContainer>
           {countries.sort(sortByLabel(i18n.languageCode)).map((country) =>
-            country.imageProps?.image ? (
+            country.imageProps?.image || country.imageProps?.r2 ? (
               <ApplicationLink to={country.id} key={country.id}>
                 <ImageAsMedallion title={getLinkLabel(i18n.languageCode)(country.id)}>
-                  {jsx(SharedAsiaImages, country.imageProps)}
+                  {country.imageProps.r2 ? (
+                    <R2Image
+                      namespace={country.imageProps.r2.namespace}
+                      name={country.imageProps.r2.image}
+                      imageStyle={country.imageProps.imgStyle}
+                    />
+                  ) : (
+                    jsx(SharedAsiaImages, country.imageProps as any)
+                  )}
                 </ImageAsMedallion>
               </ApplicationLink>
             ) : null

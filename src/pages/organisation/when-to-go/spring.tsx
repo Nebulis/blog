@@ -13,7 +13,6 @@ import { PrimaryBlogLayoutWithDrawer } from "../../../components/layout/main-lay
 import { getArticles, getContinentsFromCountries, sortByLabel } from "../../../components/core/links/links.utils"
 import { ApplicationContext } from "../../../components/application"
 import { SelectByContinent } from "../../../components/core/select"
-import { getImageProps, getSharedImages } from "../../../components/core/discovery"
 
 const namespace = "organisation/when-to-go/spring"
 i18n.addResourceBundle("fr", namespace, translationFr)
@@ -54,14 +53,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           {countries
             .filter((country) => (selectedContinent ? country.tags.includes(selectedContinent) : true))
             .sort(sortByLabel(i18n.languageCode))
-            .map(({ label, imageProps, id, tags }, index) => (
-              <CountryContainer
-                title={label[i18n.languageCode]}
-                image={getSharedImages(tags)}
-                to={id}
-                key={index}
-                imageProps={{ image: imageProps?.image, ...getImageProps(id) }}
-              />
+            .map((country, index) => (
+              <CountryContainer namespace={namespace} country={country} key={index} />
             ))}
         </CountriesContainer>
       </PrimaryBlogLayoutWithDrawer>

@@ -647,7 +647,7 @@ pre tt:after {
   margin-top: 1.3rem;
   margin-bottom: 1.3rem;
 }
-.gatsby-image-wrapper {
+.gatsby-image-wrapper, .r2-image-wrapper {
   width: 100%;
 }
 

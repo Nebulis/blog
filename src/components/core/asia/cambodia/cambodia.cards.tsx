@@ -4,7 +4,6 @@ import { cambodiaPrimaryColor, cambodiaPrimaryColorDarker } from "./cambodia.var
 import styled from "@emotion/styled"
 import { ExtraCardProps } from "../../../../types/shared"
 import { useCustomTranslation } from "../../../../i18n-hook"
-import { SharedCardCambodiaImages } from "../../../images/asia/cambodia/shared-card-cambodia-images"
 import commonFr from "../../../../locales/fr/common.json"
 import commonEn from "../../../../locales/en/common.json"
 import { R2Image } from "../../../images/layout"
@@ -59,7 +58,7 @@ export const KampongPhlukCard: FunctionComponent<ExtraCardProps> = ({ aspectRati
   )
 }
 
-export const TuolSlengCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const TuolSlengCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio = 4 / 3, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
@@ -68,7 +67,11 @@ export const TuolSlengCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, 
       to="tuol-sleng-genocide-museum"
       {...card}
     >
-      <SharedCardCambodiaImages image="tuolSleng" fluidObject={fluidObject} />
+      <R2Image
+        namespace={"asia/cambodia/tuol-sleng-genocide-museum"}
+        name="tuol-sleng-corridor-barbed-wire"
+        aspectRatio={aspectRatio}
+      />
     </CambodiaCard>
   )
 }

@@ -25,12 +25,6 @@ import { Anchor } from "../../../components/images/layout"
 import { Conclusion } from "../../../components/core/conclusion"
 import { Divider } from "../../../components/core/divider"
 import { Quote } from "../../../components/core/quote"
-import leVertAngkorHotelUrl from "../../../images/asia/cambodia/angkor-wat/le-vert-angkor-hotel.jpg"
-import angkorItinerary from "../../../images/asia/cambodia/angkor-wat/angkor-itinerary.jpg"
-import cardFr1 from "../../../images/asia/cambodia/angkor-wat/card-fr1.jpg"
-import cardFr2 from "../../../images/asia/cambodia/angkor-wat/card-fr2.jpg"
-import cardEn1 from "../../../images/asia/cambodia/angkor-wat/card-en1.jpg"
-import cardEn2 from "../../../images/asia/cambodia/angkor-wat/card-en2.jpg"
 import {
   ImageAsLandscape,
   GroupOfImages,
@@ -41,6 +35,7 @@ import {
 } from "../../../components/images/layout"
 import { BookingCard, BookingWarning } from "../../../components/core/booking"
 import { BookingGygCardContainer, MapContainer } from "../../../components/layout/layout"
+import { buildR2ImageUrl } from "../../../components/images/r2-image"
 
 const namespace = "asia/cambodia/angkor-wat"
 const id = "angkor-wat"
@@ -122,7 +117,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             <BookingCard
               hotel="kh/le-vert-angkor"
               title="Le Vert Angkor Hotel"
-              image={leVertAngkorHotelUrl}
+              image={buildR2ImageUrl(namespace, "le-vert-angkor-hotel")}
               note="9,2"
               price={30}
               people={2}
@@ -147,7 +142,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <p>{t("itinerary.part1")}</p>
           <p>{t("itinerary.part2")}</p>
           <MapContainer className="mb2 mt3">
-            <img src={angkorItinerary} alt="Angkor Wat Itinerary Map" />
+            <img src={buildR2ImageUrl(namespace, "angkor-itinerary")} alt="Angkor Wat Itinerary Map" />
           </MapContainer>
           <p>{t("itinerary.part3")}</p>
           <p>{t("itinerary.part4")}</p>
@@ -644,12 +639,28 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             nodes:
               i18n.languageCode === "fr"
                 ? [
-                    <img src={cardFr1} key="cardFr1" alt="Carte Pinterest : Les temples d'Angkor" />,
-                    <img src={cardFr2} key="cardFr2" alt="Carte Pinterest : Angkor Wat au lever du soleil" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Les temples d'Angkor"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Les temples d'Angkor"
+                    />,
                   ]
                 : [
-                    <img src={cardEn1} key="cardEn1" alt="Pinterest Card: Angkor Temples" />,
-                    <img src={cardEn2} key="cardEn2" alt="Pinterest Card: Angkor Wat Sunrise" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: Angkor Temples"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: Angkor Temples"
+                    />,
                   ],
           }}
         />
