@@ -1,7 +1,6 @@
 const pages = (page) => {
   return [page, `/en${page}`]
 }
-const { isUnpublished } = require("./src/utils/published-check")
 module.exports = {
   flags: {
     FAST_DEV: true,
@@ -55,12 +54,7 @@ module.exports = {
         allExtensions: true, // defaults to false
       },
     },
-    {
-      resolve: "gatsby-plugin-sitemap",
-      options: {
-        exclude: (pagePath) => isUnpublished(pagePath),
-      },
-    },
+    "gatsby-plugin-sitemap",
     {
       resolve: "gatsby-plugin-robots-txt",
       options: {
