@@ -19,18 +19,16 @@ import {
 } from "../../../../components/core/section"
 import { Conclusion } from "../../../../components/core/conclusion"
 import { Divider } from "../../../../components/core/divider"
-import HomeImgUrl from "../../../../images/asia/vietnam/southern-vietnam/can-tho/can-tho-main.jpg"
 import {
   GroupOfImages,
   ImageAsLandscape,
   ImageAsPortrait,
+  R2Image,
   TwoImagesLeftBigger,
   TwoImagesSameSize,
   TwoImagesSameSizeOrToGroup,
 } from "../../../../components/images/layout"
-import { SharedCardVietnamImages } from "../../../../components/images/asia/vietnam/shared-card-vietnam-images"
 import { vietnamPrimaryColorDarker } from "../../../../components/core/asia/vietnam/vietnam.colors"
-import { CanThoImages } from "../../../../components/images/asia/vietnam/southern-vietnam/can-tho"
 import styled from "@emotion/styled"
 import { Title } from "../../../../components/core/title"
 import { Quote } from "../../../../components/core/quote"
@@ -39,6 +37,7 @@ import { BookingGygCardContainer } from "../../../../components/layout/layout"
 import { BookingCard, BookingWarning } from "../../../../components/core/booking"
 import queenieHouse from "../../../../images/asia/vietnam/southern-vietnam/can-tho/queenie-house.jpg"
 import greenVillageMekong from "../../../../images/asia/vietnam/southern-vietnam/can-tho/green-village-mekong.jpg"
+import { buildR2ImageUrl } from "../../../../components/images/r2-image"
 
 const namespace = "asia/vietnam/southern-vietnam/can-tho"
 const id = "can-tho"
@@ -59,13 +58,19 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         fullTitle={t("full-title")}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
-        image={HomeImgUrl}
+        namespace={namespace}
+        r2ImageName="cairang-floating-market-pineapple-boat"
         location={location}
       />
       <VietnamBlogLayout page={id} location={location}>
         <Title title={title} linkId={id} />
         <ImageAsLandscape>
-          <SharedCardVietnamImages image="canThoMain" />
+          <R2Image
+            namespace={namespace}
+            name="cairang-floating-market-pineapple-boat"
+            aspectRatio={3 / 2}
+            loading="eager"
+          />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />
@@ -146,11 +151,11 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit1.part5")}</p>
               <GroupOfImages>
                 <ImageAsPortrait>
-                  <CanThoImages image="hotel1" />
+                  <R2Image namespace={namespace} name="can-tho-homestay-bamboo-bedroom" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
                 <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="hotel2" />
-                  <CanThoImages image="hotel3" />
+                  <R2Image namespace={namespace} name="can-tho-resort-pond-palms" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="can-tho-canal-thatched-huts" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
               </GroupOfImages>
             </SectionContent>
@@ -168,9 +173,9 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               </ul>
               <p>{t("visit2.part5")}</p>
               <p>{t("visit2.part6")}</p>
-              <TwoImagesSameSizeOrToGroup>
-                <CanThoImages image="floatingMarket1" />
-                <CanThoImages image="floatingMarket2" />
+              <TwoImagesSameSizeOrToGroup orientation="landscape">
+                <R2Image namespace={namespace} name="mekong-delta-canal-wooden-boat" aspectRatio={3 / 2} />
+                <R2Image namespace={namespace} name="mekong-riverbank-thatched-stilt-house" aspectRatio={3 / 2} />
               </TwoImagesSameSizeOrToGroup>
             </SectionContent>
             <SectionContent>
@@ -180,8 +185,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit2.part10")}</p>
               {/* adding mb2 manually cause it's not working automatically: should use child.type?.__emotion_base === "p" but it's not typed*/}
               <InsideQuote className="tc b mb2">{t("visit2.part11")}</InsideQuote>
-              <ImageAsPortrait>
-                <CanThoImages image="floatingMarket3" />
+              <ImageAsPortrait orientation="landscape">
+                <R2Image namespace={namespace} name="cantho-riverside-village-woman-steps" aspectRatio={3 / 2} />
               </ImageAsPortrait>
               <p>{t("visit2.part12")}</p>
               <p>{t("visit2.part13")}</p>
@@ -190,37 +195,42 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit2.part16")}</p>
               <p>{t("visit2.part17")}</p>
               <GroupOfImages>
-                <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="floatingMarket4" />
-                  <CanThoImages image="floatingMarket5" />
+                <TwoImagesSameSizeOrToGroup orientation="landscape">
+                  <R2Image namespace={namespace} name="cairang-floating-market-vendor-exchange" aspectRatio={3 / 2} />
+                  <R2Image namespace={namespace} name="cairang-floating-market-wooden-sampan" aspectRatio={3 / 2} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <CanThoImages image="floatingMarket6" />
+                  <R2Image namespace={namespace} name="mekong-delta-coconuts-wooden-boat" aspectRatio={3 / 2} />
                 </ImageAsLandscape>
-                <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="floatingMarket7" />
-                  <CanThoImages image="floatingMarket8" />
+                <TwoImagesSameSizeOrToGroup orientation="landscape">
+                  <R2Image namespace={namespace} name="cairang-market-wooden-trading-vessels" aspectRatio={3 / 2} />
+                  <R2Image namespace={namespace} name="cai-rang-market-shallot-boat" aspectRatio={3 / 2} />
                 </TwoImagesSameSizeOrToGroup>
-                <ImageAsPortrait>
-                  <CanThoImages image="floatingMarket9" />
+                <ImageAsPortrait orientation="landscape">
+                  <R2Image namespace={namespace} name="cai-rang-market-pineapple-boat" aspectRatio={3 / 2} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit2.part18")}</p>
               <p>{t("visit2.part19")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <CanThoImages image="floatingMarket10" />
+                  <R2Image namespace={namespace} name="cairang-market-produce-boat-mast" aspectRatio={3 / 2} />
                 </ImageAsLandscape>
                 <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="floatingMarket13" />
-                  <CanThoImages image="floatingMarket14" />
+                  <R2Image namespace={namespace} name="cai-rang-market-boats-produce" aspectRatio={0.7} />
+                  <R2Image namespace={namespace} name="cai-rang-market-sample-pole" aspectRatio={0.7} />
                 </TwoImagesSameSizeOrToGroup>
               </GroupOfImages>
               <p>{t("visit2.part20")}</p>
               <p>{t("visit2.part21")}</p>
               <TwoImagesLeftBigger>
-                <CanThoImages image="floatingMarket11" />
-                <CanThoImages image="floatingMarket12" />
+                <R2Image
+                  namespace={namespace}
+                  name="cairang-market-bread-vendor-boat"
+                  aspectRatio={3 / 2}
+                  orientation="landscape"
+                />
+                <R2Image namespace={namespace} name="cai-rang-market-noodle-vendor" aspectRatio={3 / 4} />
               </TwoImagesLeftBigger>
             </SectionContent>
           </section>
@@ -234,19 +244,24 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part3")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="market1" />
-                  <CanThoImages image="market2" />
+                  <R2Image namespace={namespace} name="can-tho-market-vendors-conical-hats" aspectRatio={2 / 3} />
+                  <R2Image namespace={namespace} name="can-tho-market-vendor-seafood-baskets" aspectRatio={2 / 3} />
                 </TwoImagesSameSizeOrToGroup>
                 <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="market3" />
-                  <CanThoImages image="market4" />
+                  <R2Image namespace={namespace} name="can-tho-market-vegetable-stall" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="can-tho-market-fresh-vegetable-bowls" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
-                <ImageAsPortrait>
-                  <CanThoImages image="market5" />
+                <ImageAsPortrait orientation="landscape">
+                  <R2Image
+                    namespace={namespace}
+                    name="can-tho-market-wax-apples"
+                    aspectRatio={1.06}
+                    orientation="landscape"
+                  />
                 </ImageAsPortrait>
                 <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="market6" />
-                  <CanThoImages image="market7" />
+                  <R2Image namespace={namespace} name="can-tho-street-vendor-mushroom-baskets" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="can-tho-vendor-carrying-bamboo-yoke" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
               </GroupOfImages>
             </SectionContent>
@@ -264,22 +279,22 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit4.part6")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <CanThoImages image="rice1" />
-                  <CanThoImages image="rice2" />
+                  <R2Image namespace={namespace} name="can-tho-rice-paper-factory-artisan" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="can-tho-rice-paper-drying-rack" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <CanThoImages image="rice3" />
+                  <R2Image namespace={namespace} name="can-tho-factory-bamboo-racks" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
                 <TwoImagesSameSize>
-                  <CanThoImages image="rice4" />
-                  <CanThoImages image="rice5" />
+                  <R2Image namespace={namespace} name="can-tho-rice-paper-drying" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="can-tho-rice-paper-drying-2" aspectRatio={3 / 4} />
                 </TwoImagesSameSize>
               </GroupOfImages>
               <p>{t("visit4.part7")}</p>
               <p>{t("visit4.part8")}</p>
               <TwoImagesSameSize>
-                <CanThoImages image="rice6" />
-                <CanThoImages image="rice7" />
+                <R2Image namespace={namespace} name="can-tho-rice-noodle-machine" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="can-tho-noodle-factory-tray" aspectRatio={3 / 4} />
               </TwoImagesSameSize>
             </SectionContent>
             <p>{t("visit4.part9")}</p>
@@ -293,8 +308,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit5.part2")}</p>
               <p>{t("visit5.part3")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <CanThoImages image="ride1" />
-                <CanThoImages image="ride2" />
+                <R2Image namespace={namespace} name="can-tho-garden-papaya-tree" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="can-tho-orchard-concrete-pathway" aspectRatio={3 / 4} />
               </TwoImagesSameSizeOrToGroup>
             </SectionContent>
           </section>
@@ -310,7 +325,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p className="b tc">{t("visit6.part5")}</p>
               <p className="mb4">{t("visit6.part6")}</p>
               <ImageAsPortrait>
-                <CanThoImages image="pineapple" />
+                <R2Image namespace={namespace} name="can-tho-market-carved-fresh-pineapple" aspectRatio={0.95} />
               </ImageAsPortrait>
             </SectionContent>
           </section>
@@ -333,8 +348,30 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             description: t("pinterest"),
             nodes:
               i18n.languageCode === "fr"
-                ? [<CanThoImages image="cardFr1" key="cardFr1" />, <CanThoImages image="cardFr2" key="cardFr1" />]
-                : [<CanThoImages image="cardEn1" key="cardEn1" />, <CanThoImages image="cardEn2" key="cardEn1" />],
+                ? [
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Marché Flottant de Can Tho"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Marché Flottant de Can Tho"
+                    />,
+                  ]
+                : [
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: Can Tho Floating Market"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: Can Tho Floating Market"
+                    />,
+                  ],
           }}
         />
       </VietnamBlogLayout>
