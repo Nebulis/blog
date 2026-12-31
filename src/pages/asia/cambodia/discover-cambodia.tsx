@@ -33,7 +33,7 @@ import { Quote } from "../../../components/core/quote"
 import { Divider } from "../../../components/core/divider"
 import { ArticleCardContainer, MapContainer } from "../../../components/layout/layout"
 import { Comments } from "../../../components/core/comments"
-import { getLink } from "../../../components/core/links/links.utils"
+import { getLink, isLinkPublished } from "../../../components/core/links/links.utils"
 import { ApplicationContext } from "../../../components/application"
 import { AngkorWatCard, KampongPhlukCard, TuolSlengCard } from "../../../components/core/asia/cambodia/cambodia.cards"
 import { buildR2ImageUrl } from "../../../components/images/r2-image"
@@ -58,6 +58,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         namespace={namespace}
         r2ImageName="angkor-wat-temple-reflection-pond"
         location={location}
+        noindex={!isLinkPublished(id)}
       />
       <CambodiaBlogLayout page={id} location={location}>
         <CambodiaTitle title={title} linkId={id} />

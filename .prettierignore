@@ -1,4 +1,2 @@
-.cache
-package.json
-package-lock.json
-public
+# Console draw files - ASCII art, don't format
+src/components/**/console-draw-*.ts

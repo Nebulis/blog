@@ -6,11 +6,11 @@ Three scripts for processing, uploading, and managing travel blog images.
 
 ## Scripts Overview
 
-| Script | Purpose | Input | Output |
-|--------|---------|-------|--------|
+| Script               | Purpose                    | Input                                    | Output                      |
+| -------------------- | -------------------------- | ---------------------------------------- | --------------------------- |
 | `transform-image.js` | Convert, resize, AI-naming | `Photos/w/`, `Photos/h/`, `Photos/pano/` | `Photos/upload/` + manifest |
-| `upload-r2.js` | Upload to Cloudflare R2 | `Photos/upload/` | R2 bucket |
-| `clean-upload.js` | Clean upload directory | — | Empties `Photos/upload/` |
+| `upload-r2.js`       | Upload to Cloudflare R2    | `Photos/upload/`                         | R2 bucket                   |
+| `clean-upload.js`    | Clean upload directory     | —                                        | Empties `Photos/upload/`    |
 
 ---
 
@@ -19,6 +19,7 @@ Three scripts for processing, uploading, and managing travel blog images.
 Convert source images to WebP at multiple breakpoints, generate SEO slugs and alt texts via Gemini AI.
 
 ### Prerequisites
+
 ```bash
 # .env file with:
 GEMINI_API_KEY=your-gemini-key          # Optional: enables AI naming
@@ -41,30 +42,30 @@ node transform-image.js --retry-failed
 
 ### Arguments
 
-| Argument | Required | Description |
-|----------|----------|-------------|
-| `"Location context"` | Yes* | Context for Gemini (e.g., "Angkor Wat, Cambodia") |
-| `--locale-path=` | Yes* | Path for locale files: `asia/cambodia/angkor-wat` |
-| `--retry-failed` | No | Retry only images that failed in previous run |
+| Argument             | Required | Description                                       |
+| -------------------- | -------- | ------------------------------------------------- |
+| `"Location context"` | Yes\*    | Context for Gemini (e.g., "Angkor Wat, Cambodia") |
+| `--locale-path=`     | Yes\*    | Path for locale files: `asia/cambodia/angkor-wat` |
+| `--retry-failed`     | No       | Retry only images that failed in previous run     |
 
-*Not required with `--retry-failed`
+\*Not required with `--retry-failed`
 
 ### Source Folders
 
-| Folder | Orientation | Breakpoints | Suffixes |
-|--------|-------------|-------------|----------|
-| `Photos/w/` | Landscape | 1800, 1200, 600 | xl, lg, md |
-| `Photos/h/` | Portrait | 1200, 600 | lg, md |
-| `Photos/pano/` | Panorama | 2400, 1800, 1200, 600 | xxl, xl, lg, md |
+| Folder         | Orientation | Breakpoints           | Suffixes        |
+| -------------- | ----------- | --------------------- | --------------- |
+| `Photos/w/`    | Landscape   | 1800, 1200, 600       | xl, lg, md      |
+| `Photos/h/`    | Portrait    | 1200, 600             | lg, md          |
+| `Photos/pano/` | Panorama    | 2400, 1800, 1200, 600 | xxl, xl, lg, md |
 
 ### Outputs (to `Photos/upload/`)
 
-| File | Description |
-|------|-------------|
-| `manifest.json` | All processed images with metadata |
-| `snippets.txt` | Ready-to-paste `<R2Image />` components |
-| `failed.json` | Images that failed (for `--retry-failed`) |
-| `*.webp` | WebP variants at each breakpoint |
+| File            | Description                               |
+| --------------- | ----------------------------------------- |
+| `manifest.json` | All processed images with metadata        |
+| `snippets.txt`  | Ready-to-paste `<R2Image />` components   |
+| `failed.json`   | Images that failed (for `--retry-failed`) |
+| `*.webp`        | WebP variants at each breakpoint          |
 
 ### Smart Features
 
@@ -82,6 +83,7 @@ node transform-image.js --retry-failed
 Upload `Photos/upload/` to Cloudflare R2.
 
 ### Prerequisites
+
 ```bash
 # .env file with:
 R2_ACCOUNT_ID=your-account-id
@@ -183,14 +185,14 @@ import { R2Image } from "components/images/layout";
 
 ## Environment Variables Summary
 
-| Variable | Script | Required |
-|----------|--------|----------|
-| `GEMINI_API_KEY` | transform-image.js | No (fallback to filenames) |
+| Variable                | Script             | Required                                     |
+| ----------------------- | ------------------ | -------------------------------------------- |
+| `GEMINI_API_KEY`        | transform-image.js | No (fallback to filenames)                   |
 | `GATSBY_R2_PUBLIC_BASE` | transform-image.js | No (default: https://img.magicoftravels.com) |
-| `R2_ACCOUNT_ID` | upload-r2.js | Yes |
-| `R2_ACCESS_KEY_ID` | upload-r2.js | Yes |
-| `R2_SECRET_ACCESS_KEY` | upload-r2.js | Yes |
-| `R2_BUCKET` | upload-r2.js | Yes |
+| `R2_ACCOUNT_ID`         | upload-r2.js       | Yes                                          |
+| `R2_ACCESS_KEY_ID`      | upload-r2.js       | Yes                                          |
+| `R2_SECRET_ACCESS_KEY`  | upload-r2.js       | Yes                                          |
+| `R2_BUCKET`             | upload-r2.js       | Yes                                          |
 
 ---
 
@@ -219,10 +221,10 @@ Photos/
 
 ## Troubleshooting
 
-| Issue | Solution |
-|-------|----------|
-| Gemini timeout | Reduce `BATCH_SIZE` in script, or use `--retry-failed` |
-| "Model not found" | Update `MODELS` array in script to available models |
-| Upload skips files | Use `--force` to overwrite |
-| Missing alt texts | Check `failed.json`, run `--retry-failed` |
-| Duplicate slugs | Script auto-deduplicates; check `manifest.json` |
+| Issue              | Solution                                               |
+| ------------------ | ------------------------------------------------------ |
+| Gemini timeout     | Reduce `BATCH_SIZE` in script, or use `--retry-failed` |
+| "Model not found"  | Update `MODELS` array in script to available models    |
+| Upload skips files | Use `--force` to overwrite                             |
+| Missing alt texts  | Check `failed.json`, run `--retry-failed`              |
+| Duplicate slugs    | Script auto-deduplicates; check `manifest.json`        |

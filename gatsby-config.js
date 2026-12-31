@@ -55,48 +55,17 @@ module.exports = {
       },
     },
     "gatsby-plugin-sitemap",
-    // could this be done automatically ?
-    // idea for fb / twitter : allow one week before the release
     {
       resolve: "gatsby-plugin-robots-txt",
       options: {
         policy: [
           {
             userAgent: "*",
-            allow: [
-              ...pages("/index.html"),
-              ...pages("/organisation/"),
-              ...pages("/discovery/"),
-              ...pages("/about/"),
-              ...pages("/asia/japan/"),
-              ...pages("/asia/malaysia/"),
-              ...pages("/asia/philippines/"),
-              ...pages("/asia/vietnam/index.html"),
-              ...pages("/asia/vietnam/southern-vietnam/"),
-              ...pages("/asia/singapore/"),
-              ...pages("/oceania/australia/index.html"),
-              ...pages("/oceania/australia/queensland/"),
-            ],
-            disallow: [
-              ...pages("/asia/vietnam/northern-vietnam/"),
-              ...pages("/asia/vietnam/central-vietnam/"),
-              ...pages("/asia/cambodia/"),
-              ...pages("/asia/indonesia/"),
-              ...pages("/asia/taiwan/"),
-              ...pages("/europe/"),
-              ...pages("/oceania/australia/outback/"),
-              ...pages("/oceania/australia/northern-territory/"),
-            ],
-          },
-          {
-            userAgent: "twitterbot",
-            allow: [...pages("/asia/cambodia/")],
-          },
-          {
-            userAgent: "facebookexternalhit",
-            allow: [...pages("/asia/cambodia/")],
+            allow: ["/"],
+            disallow: [],
           },
         ],
+        sitemap: "https://magicoftravels.com/sitemap/sitemap-index.xml",
       },
     },
   ],
