@@ -622,8 +622,12 @@ const imageAsLandscapeOnTheLeft = css`
   ${creditStyle}
 `
 export const ImageAsLandscapeOnTheLeft: FunctionComponent<
-  HTMLAttributes<any> & { credit?: React.ReactNode; titlePosition?: TitlePosition }
-> = ({ children, className, title, credit, titlePosition = "bottom" }) => {
+  HTMLAttributes<any> & {
+    credit?: React.ReactNode
+    titlePosition?: TitlePosition
+    orientation?: "portrait" | "landscape" | "panorama"
+  }
+> = ({ children, className, title, credit, titlePosition = "bottom", orientation = "landscape" }) => {
   const { instagramInAppBrowser } = useContext(ApplicationContext)
   const [style, setStyle] = useState(css``)
   useEffect(() => {
@@ -644,7 +648,7 @@ export const ImageAsLandscapeOnTheLeft: FunctionComponent<
       <div className="flex relative image-layout-image-container">
         {React.Children.map(children, (child) => {
           if (React.isValidElement(child) && child.type === R2Image) {
-            return React.cloneElement(child, { orientation: "landscape" })
+            return React.cloneElement(child, { orientation })
           }
           return child
         })}
@@ -670,8 +674,12 @@ const imageAsPortraitOnTheLeft = css`
 `
 
 export const ImageAsPortraitOnTheLeft: FunctionComponent<
-  HTMLAttributes<any> & { credit?: React.ReactNode; titlePosition?: TitlePosition }
-> = ({ children, className, title, credit, titlePosition = "bottom" }) => {
+  HTMLAttributes<any> & {
+    credit?: React.ReactNode
+    titlePosition?: TitlePosition
+    orientation?: "portrait" | "landscape" | "panorama"
+  }
+> = ({ children, className, title, credit, titlePosition = "bottom", orientation = "portrait" }) => {
   const { instagramInAppBrowser } = useContext(ApplicationContext)
   const [style, setStyle] = useState(css``)
   useEffect(() => {
@@ -690,7 +698,12 @@ export const ImageAsPortraitOnTheLeft: FunctionComponent<
     <div className={`image-layout ${className}`} css={[imageAsPortraitOnTheLeft, style]}>
       {title && titlePosition === "top" && <ImageTitle>{title}</ImageTitle>}
       <div className="flex relative image-layout-image-container">
-        {injectOrientation(children, "portrait")}
+        {React.Children.map(children, (child) => {
+          if (React.isValidElement(child) && child.type === R2Image) {
+            return React.cloneElement(child, { orientation })
+          }
+          return child
+        })}
         {credit && <div className="credit">{credit}</div>}
       </div>
       {title && titlePosition === "bottom" && <ImageTitle>{title}</ImageTitle>}

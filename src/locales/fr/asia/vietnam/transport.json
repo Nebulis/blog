@@ -291,9 +291,30 @@
   "conclusion": "Une multitude de moyen de transport pour une expérience unique à chaque fois.",
   "question1": "Quel est votre moyen de transport préféré au Vietnam ?",
   "question2": "Avez-vous utilisé des moyens de transport originaux non listés ?",
-  "pinterest": "\uD83C\uDF0F Vous trouverez dans cet article nos informations et conseils qui vous permettront de bien choisir votre moyen de transport en fonction de vos besoins. Prix ? Où réserver ? On vous dit tout en vous donnant notre avis.. Cliquez sur l'image pour le guide complet sur les transports au Vietnam ... \uD83C\uDF0F",
+  "pinterest": "🌏 Vous trouverez dans cet article nos informations et conseils qui vous permettront de bien choisir votre moyen de transport en fonction de vos besoins. Prix ? Où réserver ? On vous dit tout en vous donnant notre avis.. Cliquez sur l'image pour le guide complet sur les transports au Vietnam ... 🌏",
   "facebook": {
     "part1": "♡ Coucou les voyageurs ! ♡",
     "part2": "On vous aide à choisir le moyen de transport qui vous convient le plus en fonction de vos besoins et de vos envies."
+  },
+  "photos": {
+    "grab-ride-hailing-app-interface": "L'interface de l'application mobile Grab affichant les options de transport et de réservation de courses au Viêt Nam.",
+    "halong-bay-cruise-ship-dragons": "Un grand bateau de croisière orné de têtes de dragon navigue sur les eaux de la baie d'Halong.",
+    "halong-bay-kayaks-floating-dock": "Des kayaks jaunes amarrés à un ponton en bois devant les imposants karsts de la baie d'Halong.",
+    "hanoi-train-street-red-locomotive": "Un imposant train rouge traverse la célèbre ruelle étroite de Train Street à Hanoï, frôlant les habitations.",
+    "hoi-an-cyclo-rickshaw-tourists": "Des touristes coiffés de chapeaux coniques attendent dans une file de cyclo-pousses dans les rues de Hội An.",
+    "mekong-delta-tourist-boat-river": "Une grande barque touristique motorisée navigue sur les eaux limoneuses du delta du Mékong au Viêt Nam.",
+    "tam-coc-rowboats-harbor-river": "De nombreuses barques à rames amarrées à l'embarcadère de Tam Cốc pour les excursions à Ninh Bình.",
+    "vietnam-airlines-airplane-airport-runway": "Un avion de ligne bleu et or de la compagnie Vietnam Airlines roule sur la piste d'atterrissage.",
+    "vietnam-bicycle-vendor-fruit-flowers": "À bicyclette dans les rues du Vietnam, un vendeur transporte de volumineux paniers de fleurs et de fruits frais.",
+    "vietnam-cyclist-rice-field-paddy": "Une personne coiffée d'un chapeau conique roule à bicyclette au milieu des rizières verdoyantes au Viêt Nam.",
+    "vietnam-motorbike-scenic-mountains-paddy": "Un voyageur à moto contemple les rizières verdoyantes et les impressionnants pitons karstiques de la campagne vietnamienne.",
+    "vietnam-night-sleeper-bus-interior": "Allée centrale d'un bus couchette moderne au Vietnam doté de cabines individuelles avec écrans et lumières.",
+    "vietnam-seater-bus-interior-seats": "Vue de l'allée centrale à l'intérieur d'un bus de transport vietnamien alignant des sièges inclinables roses.",
+    "vietnam-seater-sleeper-bus-interior": "Intérieur d'un bus semi-couchette au Vietnam équipé de sièges ergonomiques bicolores dotés de repose-jambes ajustables.",
+    "vietnam-sleeper-bus-interior-berths": "Intérieur d'un bus de nuit longue distance au Vietnam présentant des couchettes superposées en cuir pourpre.",
+    "vietnam-train-hard-seat-carriage": "Intérieur bondé d'une voiture à places assises dures d'un train vietnamien avec des banquettes en bois.",
+    "vietnam-train-hard-sleeper-cabin": "Compartiment de train vietnamien à couchettes dures comprenant trois niveaux de lits alignés avec draps blancs.",
+    "vietnam-train-soft-seat-carriage": "Voiture de train spacieuse et lumineuse au Vietnam aménagée avec des fauteuils bleus disposés autour de tables.",
+    "vietnam-train-soft-sleeper-compartment": "Compartiment couchette souple et chaleureux à bord d'un train au Vietnam avec parois en bois et quatre lits."
   }
 }

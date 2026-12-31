@@ -226,4 +226,56 @@ describe("rendered img srcSet breakpoints for each layout component", () => {
     expect(srcSets).toHaveLength(1)
     expectPortraitBreakpoints(srcSets[0])
   })
+
+  it("imageAsLandscapeOnTheLeft with orientation='portrait' prop - renders img with portrait breakpoints", () => {
+    const tree = renderer
+      .create(
+        <ImageAsLandscapeOnTheLeft orientation="portrait">
+          <R2Image namespace="test" name="test" />
+        </ImageAsLandscapeOnTheLeft>
+      )
+      .toJSON()
+    const srcSets = findImgSrcSets(tree)
+    expect(srcSets).toHaveLength(1)
+    expectPortraitBreakpoints(srcSets[0])
+  })
+
+  it("imageAsLandscapeOnTheRight with orientation='portrait' prop - renders img with portrait breakpoints", () => {
+    const tree = renderer
+      .create(
+        <ImageAsLandscapeOnTheRight orientation="portrait">
+          <R2Image namespace="test" name="test" />
+        </ImageAsLandscapeOnTheRight>
+      )
+      .toJSON()
+    const srcSets = findImgSrcSets(tree)
+    expect(srcSets).toHaveLength(1)
+    expectPortraitBreakpoints(srcSets[0])
+  })
+
+  it("imageAsPortraitOnTheLeft with orientation='landscape' prop - renders img with landscape breakpoints", () => {
+    const tree = renderer
+      .create(
+        <ImageAsPortraitOnTheLeft orientation="landscape">
+          <R2Image namespace="test" name="test" />
+        </ImageAsPortraitOnTheLeft>
+      )
+      .toJSON()
+    const srcSets = findImgSrcSets(tree)
+    expect(srcSets).toHaveLength(1)
+    expectLandscapeBreakpoints(srcSets[0])
+  })
+
+  it("imageAsPortraitOnTheRight with orientation='landscape' prop - renders img with landscape breakpoints", () => {
+    const tree = renderer
+      .create(
+        <ImageAsPortraitOnTheRight orientation="landscape">
+          <R2Image namespace="test" name="test" />
+        </ImageAsPortraitOnTheRight>
+      )
+      .toJSON()
+    const srcSets = findImgSrcSets(tree)
+    expect(srcSets).toHaveLength(1)
+    expectLandscapeBreakpoints(srcSets[0])
+  })
 })
