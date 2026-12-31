@@ -8,7 +8,6 @@ export const alt = {
   cuChiTunnelsMain: "Cu Chi Tunnels",
   warMuseumMain: "War Remnants Museum Tank",
   prepareMain: "Prepare Travel Vietnam",
-  transportMain: "Vietnam Transport",
   foodMain: "Vietnam Food",
 }
 export const SharedCardVietnamImages: React.FunctionComponent<ExtraImageProps & { image: keyof typeof alt }> = ({
@@ -49,13 +48,6 @@ export const SharedCardVietnamImages: React.FunctionComponent<ExtraImageProps & 
       prepareMain: file(relativePath: { eq: "asia/vietnam/prepare/prepare-vietnam-main.jpg" }) {
         childImageSharp {
           fluid(maxWidth: 1200, quality: 70, srcSetBreakpoints: [600]) {
-            ...GatsbyImageSharpFluid_withWebp
-          }
-        }
-      }
-      transportMain: file(relativePath: { eq: "asia/vietnam/transport/transport-vietnam-main.jpg" }) {
-        childImageSharp {
-          fluid(maxWidth: 1200, quality: 80, srcSetBreakpoints: [400, 600]) {
             ...GatsbyImageSharpFluid_withWebp
           }
         }

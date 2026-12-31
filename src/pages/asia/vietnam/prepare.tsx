@@ -6,7 +6,7 @@ import translationFr from "../../../locales/fr/asia/vietnam/prepare.json"
 import translationEn from "../../../locales/en/asia/vietnam/prepare.json"
 import i18n from "i18next"
 import { useCustomTranslation } from "../../../i18n-hook"
-import { ImageAsLandscape, ImageAsPortrait } from "../../../components/images/layout"
+import { ImageAsLandscape, ImageAsPortrait, R2Image } from "../../../components/images/layout"
 import { FaBriefcaseMedical, FaLaptop, FaShoppingBag, FaTshirt } from "react-icons/fa"
 import {
   Baggage,
@@ -869,7 +869,11 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <Divider />
         <How title={t("section6.title")} id="transports">
           <ImageAsLandscape>
-            <SharedCardVietnamImages image="transportMain" />
+            <R2Image
+              namespace="asia/vietnam/transport"
+              name="vietnam-motorbike-scenic-mountains-paddy"
+              aspectRatio={1.49}
+            />
           </ImageAsLandscape>
           <p>{t("section6.part1")}</p>
           <p>{t("section6.part2")}</p>

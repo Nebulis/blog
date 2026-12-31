@@ -5,7 +5,6 @@ import i18n from "i18next"
 import translationFr from "../../../locales/fr/asia/vietnam/transport.json"
 import translationEn from "../../../locales/en/asia/vietnam/transport.json"
 import { useCustomTranslation } from "../../../i18n-hook"
-import HomeImgUrl from "../../../images/asia/vietnam/transport/transport-vietnam-main.jpg"
 import {
   VietnamBlogLayout,
   vietnamCities,
@@ -21,8 +20,8 @@ import {
   ImageAsLandscapeOnTheLeft,
   ImageAsLandscapeOnTheRight,
   ImageAsPortrait,
+  R2Image,
 } from "../../../components/images/layout"
-import { SharedCardVietnamImages } from "../../../components/images/asia/vietnam/shared-card-vietnam-images"
 import { Quote } from "../../../components/core/quote"
 import { Divider } from "../../../components/core/divider"
 import {
@@ -36,7 +35,6 @@ import {
   SectionContent,
   SubTitleTransport,
 } from "../../../components/core/section"
-import { TransportVietnamImages } from "../../../components/images/asia/vietnam/transport-vietnam-images"
 import { ExternalLinkNotUnderlined } from "../../../components/core/links/link"
 import { css } from "@emotion/react"
 import { buildBaolauUrl, convertTime } from "../../../utils"
@@ -58,6 +56,7 @@ import { PlaneSchedule } from "../../../components/core/asia/vietnam/plane-sched
 import { reverseSchedules, Schedule, Schedules, SearchItinerary, Step } from "../../../components/core/search-itinerary"
 import { BookingWarning } from "../../../components/core/booking"
 import { MapAndTableContainer } from "../../../components/layout/transports-layout"
+import { buildR2ImageUrl } from "../../../components/images/r2-image"
 
 const Sitting: React.FunctionComponent = () => (
   <svg viewBox="0 0 512 512" width="20px" height="20px">
@@ -332,12 +331,18 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
         location={location}
-        image={HomeImgUrl}
+        namespace={namespace}
+        r2ImageName="vietnam-motorbike-scenic-mountains-paddy"
       />
       <VietnamBlogLayout page="transport-vietnam" location={location}>
         <Title title={title} linkId="transport-vietnam" />
         <ImageAsLandscape>
-          <SharedCardVietnamImages image="transportMain" />
+          <R2Image
+            namespace={namespace}
+            name="vietnam-motorbike-scenic-mountains-paddy"
+            aspectRatio={1.49}
+            loading="eager"
+          />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />
@@ -378,7 +383,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <VietnamHeadline>{buildTitle(t("common:section:plane"))}</VietnamHeadline>
           <Divider />
           <ImageAsLandscape>
-            <TransportVietnamImages image="plane" />
+            <R2Image namespace={namespace} name="vietnam-airlines-airplane-airport-runway" aspectRatio={3 / 2} />
           </ImageAsLandscape>
           <Information title={t("information")}>
             <p>{t("section1.information.part1")}</p>
@@ -414,7 +419,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <VietnamHeadline>{buildTitle(t("common:section:boat"))}</VietnamHeadline>
           <Divider />
           <ImageAsLandscape>
-            <TransportVietnamImages image="boat" />
+            <R2Image namespace={namespace} name="mekong-delta-tourist-boat-river" aspectRatio={4 / 3} />
           </ImageAsLandscape>
           <Information title={t("information")}>
             <p>{t("section2.information.part1")}</p>
@@ -431,13 +436,13 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           </Opinion>
           <GroupOfImages>
             <ImageAsLandscapeOnTheRight>
-              <TransportVietnamImages image="boat2" />
+              <R2Image namespace={namespace} name="halong-bay-cruise-ship-dragons" aspectRatio={3 / 2} />
             </ImageAsLandscapeOnTheRight>
             <ImageAsLandscapeOnTheLeft>
-              <TransportVietnamImages image="boat4" />
+              <R2Image namespace={namespace} name="tam-coc-rowboats-harbor-river" aspectRatio={4 / 3} />
             </ImageAsLandscapeOnTheLeft>
             <ImageAsLandscapeOnTheRight>
-              <TransportVietnamImages image="boat3" />
+              <R2Image namespace={namespace} name="halong-bay-kayaks-floating-dock" aspectRatio={4 / 3} />
             </ImageAsLandscapeOnTheRight>
           </GroupOfImages>
         </section>
@@ -508,8 +513,9 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                     thesinhtourist
                   </ExternalLinkNotUnderlined>
                 }
+                orientation="portrait"
               >
-                <TransportVietnamImages image="seaterBus" />
+                <R2Image namespace={namespace} name="vietnam-seater-bus-interior-seats" aspectRatio={4 / 3} />
               </ImageAsLandscapeOnTheLeft>
               <ImageAsLandscapeOnTheRight
                 title="Seater Sleeper Bus"
@@ -518,8 +524,9 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                     thesinhtourist
                   </ExternalLinkNotUnderlined>
                 }
+                orientation="portrait"
               >
-                <TransportVietnamImages image="seaterSleeperBus" />
+                <R2Image namespace={namespace} name="vietnam-seater-sleeper-bus-interior" aspectRatio={4 / 3} />
               </ImageAsLandscapeOnTheRight>
               <ImageAsLandscapeOnTheLeft
                 title="Berths Seater Bus"
@@ -528,8 +535,9 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                     thesinhtourist
                   </ExternalLinkNotUnderlined>
                 }
+                orientation="portrait"
               >
-                <TransportVietnamImages image="berthsSleeperBus" />
+                <R2Image namespace={namespace} name="vietnam-sleeper-bus-interior-berths" aspectRatio={4 / 3} />
               </ImageAsLandscapeOnTheLeft>
               <ImageAsLandscapeOnTheRight
                 title="Night Sleeper Bus"
@@ -538,8 +546,9 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                     klook
                   </ExternalLinkNotUnderlined>
                 }
+                orientation="portrait"
               >
-                <TransportVietnamImages image="nightSleeperBus" />
+                <R2Image namespace={namespace} name="vietnam-night-sleeper-bus-interior" aspectRatio={3 / 2} />
               </ImageAsLandscapeOnTheRight>
             </GroupOfImages>
             <p>{t("section3.car.information.part7")}</p>
@@ -742,7 +751,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <VietnamHeadline>{buildTitle(t("section4.title"))}</VietnamHeadline>
           <Divider />
           <ImageAsLandscape>
-            <TransportVietnamImages image="rickshaw" />
+            <R2Image namespace={namespace} name="hoi-an-cyclo-rickshaw-tourists" aspectRatio={4 / 3} />
           </ImageAsLandscape>
           <p className="tc i mb3">{t("section4.image-title")}</p>
           <Information title={t("information")}>
@@ -766,7 +775,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <VietnamHeadline>{buildTitle(t("section5.title"))}</VietnamHeadline>
           <Divider />
           <ImageAsLandscape>
-            <TransportVietnamImages image="moto" />
+            <R2Image namespace={namespace} name="vietnam-bicycle-vendor-fruit-flowers" aspectRatio={1.56} />
           </ImageAsLandscape>
           <Information title={t("information")}>
             <p>{t("section5.information.part1")}</p>
@@ -820,7 +829,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <Booking title={t("booking")}>
             <p>{t("section6.booking.part1")}</p>
             <ImageAsPortrait>
-              <TransportVietnamImages image="grabApplication" />
+              <R2Image namespace={namespace} name="grab-ride-hailing-app-interface" aspectRatio={1.74} />
             </ImageAsPortrait>
           </Booking>
           <Company title={t("company")}>
@@ -841,7 +850,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <VietnamHeadline>{buildTitle(t("common:section.train"))}</VietnamHeadline>
           <Divider />
           <ImageAsLandscape>
-            <TransportVietnamImages image="train" />
+            <R2Image namespace={namespace} name="hanoi-train-street-red-locomotive" aspectRatio={3 / 2} />
           </ImageAsLandscape>
           <Information title={t("information")}>
             <p>{t("section7.information.part1")}</p>
@@ -862,31 +871,34 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                   </ExternalLinkNotUnderlined>
                 }
               >
-                <TransportVietnamImages image="hardSeatTrain" />
+                <R2Image namespace={namespace} name="vietnam-train-hard-seat-carriage" aspectRatio={1.41} />
               </ImageAsLandscapeOnTheLeft>
               <ImageAsLandscapeOnTheRight
                 title="Soft Seat"
                 credit={
                   <ExternalLinkNotUnderlined href={buildBaolauUrl(i18n.languageCode)}>baolau</ExternalLinkNotUnderlined>
                 }
+                orientation="portrait"
               >
-                <TransportVietnamImages image="softSeatTrain" />
+                <R2Image namespace={namespace} name="vietnam-train-soft-seat-carriage" aspectRatio={1.45} />
               </ImageAsLandscapeOnTheRight>
               <ImageAsLandscapeOnTheLeft
                 title="Hard Sleeper"
                 credit={
                   <ExternalLinkNotUnderlined href={buildBaolauUrl(i18n.languageCode)}>baolau</ExternalLinkNotUnderlined>
                 }
+                orientation="portrait"
               >
-                <TransportVietnamImages image="hardSleeperTrain" />
+                <R2Image namespace={namespace} name="vietnam-train-hard-sleeper-cabin" aspectRatio={1.45} />
               </ImageAsLandscapeOnTheLeft>
               <ImageAsLandscapeOnTheRight
                 title="Soft Sleeper"
                 credit={
                   <ExternalLinkNotUnderlined href={buildBaolauUrl(i18n.languageCode)}>baolau</ExternalLinkNotUnderlined>
                 }
+                orientation="portrait"
               >
-                <TransportVietnamImages image="softSleeperTrain" />
+                <R2Image namespace={namespace} name="vietnam-train-soft-sleeper-compartment" aspectRatio={1.45} />
               </ImageAsLandscapeOnTheRight>
             </GroupOfImages>
           </Information>
@@ -948,7 +960,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <VietnamHeadline>{buildTitle(t("common:section.bike"))}</VietnamHeadline>
           <Divider />
           <ImageAsLandscape>
-            <TransportVietnamImages image="bicycle" />
+            <R2Image namespace={namespace} name="vietnam-cyclist-rice-field-paddy" aspectRatio={3 / 2} />
           </ImageAsLandscape>
           <Information title={t("information")}>
             <p>{t("section8.information.part1")}</p>
@@ -1006,12 +1018,28 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             nodes:
               i18n.languageCode === "fr"
                 ? [
-                    <TransportVietnamImages image="cardFr1" key="cardFr1" />,
-                    <TransportVietnamImages image="cardFr2" key="cardFr2" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Les transports au Vietnam"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Les transports au Vietnam"
+                    />,
                   ]
                 : [
-                    <TransportVietnamImages image="cardEn1" key="cardEn1" />,
-                    <TransportVietnamImages image="cardEn2" key="cardEn2" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: Transports in Vietnam"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: Transports in Vietnam"
+                    />,
                   ],
           }}
         />
