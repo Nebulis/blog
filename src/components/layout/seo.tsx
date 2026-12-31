@@ -30,6 +30,7 @@ interface SEOProps {
   namespace?: string
   fullTitle?: string
   location: PageProps["location"]
+  noindex?: boolean
 }
 const SEO: FunctionComponent<SEOProps> = ({
   socialNetworkDescription,
@@ -42,6 +43,7 @@ const SEO: FunctionComponent<SEOProps> = ({
   namespace,
   location,
   fullTitle,
+  noindex = false,
 }) => {
   const { site } = useStaticQuery(
     graphql`
@@ -138,6 +140,7 @@ const SEO: FunctionComponent<SEOProps> = ({
           name: `viewport`,
           content: "width=device-width, initial-scale=1.0",
         },
+        ...(noindex ? [{ name: `robots`, content: `noindex, follow` }] : []),
         {
           property: `og:title`,
           content: fullTitle || metaTitle,

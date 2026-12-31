@@ -1,7 +1,7 @@
 import React, { useContext, useState } from "react"
 import SEO from "../../../components/layout/seo"
 import angkorWat from "../../../images/asia/cambodia/angkor-wat.svg"
-import { getArticles } from "../../../components/core/links/links.utils"
+import { getArticles, isLinkPublished } from "../../../components/core/links/links.utils"
 import { ApplicationContext } from "../../../components/application"
 import {
   CityHomeSection,
@@ -65,6 +65,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         r2ImageName="angkor-wat-temple-reflection-pond"
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
+        noindex={!isLinkPublished(currentPageId)}
       />
       <CambodiaBlogLayout page={currentPageId} location={location}>
         <MainTitleSection>

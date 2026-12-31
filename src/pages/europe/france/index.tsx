@@ -1,7 +1,7 @@
 import React, { useContext, useState } from "react"
 import SEO from "../../../components/layout/seo"
 import { ApplicationContext } from "../../../components/application"
-import { getCities, getLinkLabel, sortByLabel } from "../../../components/core/links/links.utils"
+import { getCities, getLinkLabel, sortByLabel, isLinkPublished } from "../../../components/core/links/links.utils"
 import {
   HomeSection,
   HomeSubSection,
@@ -55,6 +55,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         location={location}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("meta-description")}
+        noindex={!isLinkPublished(currentPageId)}
       />
       <FranceBlogLayout page={currentPageId} location={location}>
         <MainTitleSection>

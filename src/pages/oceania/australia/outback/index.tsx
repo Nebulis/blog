@@ -1,7 +1,7 @@
 import React, { useContext, useState } from "react"
 import SEO from "../../../../components/layout/seo"
 import { jsx } from "@emotion/react"
-import { getArticles, getCities, getLinkLabel } from "../../../../components/core/links/links.utils"
+import { getArticles, getCities, getLinkLabel, isLinkPublished } from "../../../../components/core/links/links.utils"
 import { ApplicationLink, ButtonLink } from "../../../../components/core/links/link"
 import { ApplicationContext } from "../../../../components/application"
 import {
@@ -57,6 +57,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("meta-description")}
         image={HomeImage}
+        noindex={!isLinkPublished(currentPageId)}
       />
       <AustraliaBlogLayout page={currentPageId} location={location}>
         <MainTitleSection>

@@ -36,6 +36,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         image={EuropeImage}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("meta-description")}
+        noindex={!isLinkPublished("europe")}
       />
       <PrimaryBlogLayoutWithDrawer page="europe" location={location}>
         <MainTitleSection>{t("common:continent.europe")}</MainTitleSection>

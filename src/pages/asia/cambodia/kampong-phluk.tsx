@@ -4,6 +4,7 @@ import i18n from "i18next"
 import SEO from "../../../components/layout/seo"
 import { useCustomTranslation } from "../../../i18n-hook"
 import { Comments } from "../../../components/core/comments"
+import { isLinkPublished } from "../../../components/core/links/links.utils"
 import translationFr from "../../../locales/fr/asia/cambodia/kampong-phluk.json"
 import translationEn from "../../../locales/en/asia/cambodia/kampong-phluk.json"
 import { CambodiaBlogLayout, CambodiaHeadline, CambodiaTitle } from "../../../components/core/asia/cambodia/cambodia"
@@ -50,6 +51,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         namespace={namespace}
         r2ImageName="kampong-phluk-stilt-houses-boats"
         location={location}
+        noindex={!isLinkPublished(id)}
       />
       <CambodiaBlogLayout page={id} location={location}>
         <CambodiaTitle title={title} linkId={id} />

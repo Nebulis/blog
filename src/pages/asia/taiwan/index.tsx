@@ -1,7 +1,7 @@
 import React, { useContext, useState } from "react"
 import SEO from "../../../components/layout/seo"
 import temple from "../../../images/asia/taiwan/temple.svg"
-import { getArticles } from "../../../components/core/links/links.utils"
+import { getArticles, isLinkPublished } from "../../../components/core/links/links.utils"
 import { ApplicationContext } from "../../../components/application"
 import {
   HomeSection,
@@ -49,6 +49,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         image={TaiwanImage}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
+        noindex={!isLinkPublished(currentPageId)}
       />
       <TaiwanBlogLayout page={currentPageId} location={location}>
         <MainTitleSection>

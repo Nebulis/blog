@@ -9,7 +9,13 @@ import {
   SubHomeSectionTwoLines,
   SubSubHomeSection,
 } from "../../../../components/core/section"
-import { getArticles, getCities, getLinkLabel, sortByLabel } from "../../../../components/core/links/links.utils"
+import {
+  getArticles,
+  getCities,
+  getLinkLabel,
+  sortByLabel,
+  isLinkPublished,
+} from "../../../../components/core/links/links.utils"
 import { ApplicationLink, ButtonLink } from "../../../../components/core/links/link"
 import { ApplicationContext } from "../../../../components/application"
 import { vietnamLinks } from "../../../../components/core/asia/vietnam/vietnam.links"
@@ -57,6 +63,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         image={NorthernVietnamImage}
         googleDescription={t("meta-description")}
         socialNetworkDescription={t("social-network-description")}
+        noindex={!isLinkPublished(currentPageId)}
       />
       <VietnamBlogLayout page={currentPageId} location={location}>
         <MainTitleSection>
