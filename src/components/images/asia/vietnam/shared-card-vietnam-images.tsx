@@ -6,7 +6,6 @@ import { ExtraImageProps } from "../../../../types/shared"
 export const alt = {
   discoverSouthernVietnam: "Discover Southern Vietnam",
   cuChiTunnelsMain: "Cu Chi Tunnels",
-  canThoMain: "Can Tho Floating Market",
   warMuseumMain: "War Remnants Museum Tank",
   prepareMain: "Prepare Travel Vietnam",
   transportMain: "Vietnam Transport",
@@ -34,13 +33,6 @@ export const SharedCardVietnamImages: React.FunctionComponent<ExtraImageProps & 
       ) {
         childImageSharp {
           fluid(maxWidth: 1200, quality: 60, srcSetBreakpoints: [600]) {
-            ...GatsbyImageSharpFluid_withWebp
-          }
-        }
-      }
-      canThoMain: file(relativePath: { eq: "asia/vietnam/southern-vietnam/can-tho/can-tho-main.jpg" }) {
-        childImageSharp {
-          fluid(maxWidth: 1200, quality: 75, srcSetBreakpoints: [600]) {
             ...GatsbyImageSharpFluid_withWebp
           }
         }
