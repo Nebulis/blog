@@ -87,7 +87,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             <CityHomeSection>{t("section3")}</CityHomeSection>
             <CityArticleContainer>
               {highlights.map(({ card: Card, id }) =>
-                Card ? <Card key={id} fluidObject={{ aspectRatio: 4 / 3 }} /> : null
+                Card ? <Card key={id} fluidObject={{ aspectRatio: 4 / 3 }} aspectRatio={4 / 3} /> : null
               )}
             </CityArticleContainer>
           </>
