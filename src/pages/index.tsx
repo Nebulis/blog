@@ -42,6 +42,7 @@ import { continentLinks } from "../components/core/links/links.configuration"
 import { HomeBlogLayout } from "../components/layout/main-layout"
 import { CarouselImageQuery } from "../components/images/carousel"
 import { PageQuote, Quote } from "../components/core/quote"
+import { R2Image } from "../components/images/layout"
 
 const namespace = "index"
 i18n.addResourceBundle("fr", namespace, indexFr)
@@ -351,11 +352,18 @@ const shuffleArray = (array: Array<any>) => {
   }
   return array
 }
-interface CarouselElementType {
-  component?: React.ComponentType
-  image?: string
-  to: string
-}
+type CarouselElementType =
+  | {
+      kind: "image"
+      image: string
+      to: string
+    }
+  | {
+      kind: "r2-image"
+      namespace: string
+      image: string
+      to: string
+    }
 
 const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
   const { development } = useContext(ApplicationContext)
@@ -368,82 +376,104 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
   const [carouselElement] = useState<CarouselElementType[]>(() => {
     const tmp: CarouselElementType[] = [
       {
+        kind: "image" as const,
         to: "australia",
         image: "australia1",
       },
       {
+        kind: "image" as const,
         to: "australia",
         image: "australia2",
       },
       {
+        kind: "r2-image" as const,
         to: "cambodia",
-        image: "cambodia1",
+        namespace: "asia/cambodia",
+        image: "carousel",
       },
       {
+        kind: "r2-image" as const,
         to: "cambodia",
-        image: "cambodia2",
+        namespace: "asia/cambodia",
+        image: "carousel2",
       },
       {
+        kind: "image" as const,
         to: "france",
         image: "france1",
       },
       {
+        kind: "image" as const,
         to: "france",
         image: "france2",
       },
       {
+        kind: "image" as const,
         to: "indonesia",
         image: "indonesia1",
       },
       {
+        kind: "image" as const,
         to: "indonesia",
         image: "indonesia2",
       },
       {
+        kind: "image" as const,
         to: "japan",
         image: "japan1",
       },
       {
+        kind: "image" as const,
         to: "japan",
         image: "japan2",
       },
       {
+        kind: "image" as const,
         to: "malaysia",
         image: "malaysia1",
       },
       {
+        kind: "image" as const,
         to: "malaysia",
         image: "malaysia2",
       },
       {
+        kind: "image" as const,
         to: "philippines",
         image: "philippines1",
       },
       {
+        kind: "image" as const,
         to: "philippines",
         image: "philippines2",
       },
       {
+        kind: "image" as const,
         to: "singapore",
         image: "singapore1",
       },
       {
+        kind: "image" as const,
         to: "singapore",
         image: "singapore2",
       },
       {
+        kind: "image" as const,
         to: "taiwan",
         image: "taiwan1",
       },
       {
+        kind: "image" as const,
         to: "taiwan",
         image: "taiwan2",
       },
       {
+        kind: "image" as const,
         to: "vietnam",
         image: "vietnam1",
       },
       {
+        kind: "image" as const,
         to: "vietnam",
         image: "vietnam2",
       },
@@ -461,10 +491,14 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
       <SEO location={location} socialNetworkDescription={description} />
       <HomeBlogLayout page="home" className="" location={location}>
         <Carousel>
-          {carouselElement.map(({ component: Component, to, image }, index) => {
+          {carouselElement.map((element, index) => {
             return (
-              <CarouselImage to={to} country={t(`common:country.${to}.title`)} key={index}>
-                {image ? <CarouselImageQuery image={image} /> : Component ? <Component /> : null}
+              <CarouselImage to={element.to} country={t(`common:country.${element.to}.title`)} key={index}>
+                {element.kind === "image" ? (
+                  <CarouselImageQuery image={element.image} />
+                ) : (
+                  <R2Image namespace={element.namespace} name={element.image} />
+                )}
               </CarouselImage>
             )
           })}

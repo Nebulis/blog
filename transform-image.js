@@ -58,6 +58,7 @@ const GEMINI_API_KEY = process.env.GEMINI_API_KEY;
 const args = process.argv.slice(2);
 const CLI_CONTEXT = args.find(a => !a.startsWith('--')) || '';
 const RETRY_FAILED = args.includes('--retry-failed');
+const SKIP_AI = args.includes('--skip-ai');
 
 const LOCALE_PATH_ARG = args.find(a => a.startsWith('--locale-path='));
 const rawLocalePath = LOCALE_PATH_ARG ? LOCALE_PATH_ARG.split('=')[1] : null;
@@ -70,23 +71,29 @@ if (!LOCALE_PATH && !RETRY_FAILED) {
   console.error('Usage:');
   console.error('  node transform-image.js "Location context" --locale-path=<path>');
   console.error('  node transform-image.js --retry-failed');
+  console.error('  node transform-image.js "Location context" --locale-path=<path> --skip-ai');
   console.error('');
   console.error('Arguments:');
   console.error('  "Location context"     Context for Gemini (e.g., "Angkor Wat, Cambodia")');
   console.error('  --locale-path           Path for locale files (src/locales/en/{path}.json)');
   console.error('                          Also used as R2 URL prefix for snippets.txt');
   console.error('  --retry-failed          Retry only images that failed in previous run');
+  console.error('  --skip-ai               Skip AI naming/alt text generation (use original filenames)');
   console.error('');
   console.error('Example:');
   console.error('  node transform-image.js "Angkor Wat, Cambodia" \\');
   console.error('    --locale-path=asia/cambodia/angkor-wat');
   console.error('  node transform-image.js --retry-failed');
+  console.error('  node transform-image.js "Angkor Wat, Cambodia" \\');
+  console.error('    --locale-path=asia/cambodia/angkor-wat --skip-ai');
   process.exit(1);
 }
 
-// Initialize Gemini client if API key available
+// Initialize Gemini client if API key available and not skipped
 let genai = null;
-if (GEMINI_API_KEY) {
+if (SKIP_AI) {
+  console.log('🚫 --skip-ai flag set — skipping AI naming, using original filenames');
+} else if (GEMINI_API_KEY) {
   genai = new GoogleGenAI({ apiKey: GEMINI_API_KEY });
 } else {
   console.log('⚠️  GEMINI_API_KEY not found in .env — skipping AI naming, using original filenames');
@@ -616,6 +623,7 @@ async function main() {
   if (CLI_CONTEXT) console.log(`📍 Context: ${CLI_CONTEXT}`);
   if (LOCALE_PATH) console.log(`📝 Locale path (also R2 prefix): ${LOCALE_PATH}`);
   if (RETRY_FAILED) console.log(`🔁 Retry mode: processing failed images only`);
+  if (SKIP_AI) console.log(`🚫 AI generation: disabled (--skip-ai)`);
   
   // Load existing manifest to skip already processed
   const manifestPath = path.join(UPLOAD_DIR, 'manifest.json');
