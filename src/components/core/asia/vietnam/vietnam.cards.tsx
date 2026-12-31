@@ -7,6 +7,7 @@ import { useCustomTranslation } from "../../../../i18n-hook"
 import commonFr from "../../../../locales/fr/common.json"
 import commonEn from "../../../../locales/en/common.json"
 import { SharedCardVietnamImages } from "../../../images/asia/vietnam/shared-card-vietnam-images"
+import { R2Image } from "../../../images/layout"
 
 export const VietnamCard = styled(Card)`
   .tags a {
@@ -48,12 +49,12 @@ export const CanThoCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, car
     </VietnamCard>
   )
 }
-export const MyThoCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const MyThoCard: FunctionComponent<ExtraCardProps> = ({ card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <VietnamCard title={common.country.vietnam.card["my-tho"]} to="my-tho" {...card}>
-      <SharedCardVietnamImages image="myThoMain" fluidObject={fluidObject} />
+      <R2Image namespace="asia/vietnam/southern-vietnam/my-tho" name="my-tho-conical-hat-canal" aspectRatio={4 / 3} />
     </VietnamCard>
   )
 }

@@ -18,19 +18,17 @@ import {
   WhereToStay,
 } from "../../../../components/core/section"
 import { Conclusion } from "../../../../components/core/conclusion"
-import HomeImgUrl from "../../../../images/asia/vietnam/southern-vietnam/my-tho/my-tho-main.jpg"
 import {
   GroupOfImages,
   ImageAsLandscape,
   ImageAsPortrait,
+  R2Image,
   TwoImagesRightBigger,
   TwoImagesSameSize,
   TwoImagesSameSizeOrToGroup,
 } from "../../../../components/images/layout"
-import { SharedCardVietnamImages } from "../../../../components/images/asia/vietnam/shared-card-vietnam-images"
 import { getLink } from "../../../../components/core/links/links.utils"
 import { ApplicationContext } from "../../../../components/application"
-import { MyThoImages } from "../../../../components/images/asia/vietnam/southern-vietnam/my-tho"
 import { MekongRiverMap } from "../../../../components/core/asia/vietnam/mekong-river-map"
 import { Divider } from "../../../../components/core/divider"
 import { Title } from "../../../../components/core/title"
@@ -41,6 +39,7 @@ import { BookingGygCardContainer, MapContainer } from "../../../../components/la
 import { BookingCard, BookingWarning } from "../../../../components/core/booking"
 import thachTHaoHomestay from "../../../../images/asia/vietnam/southern-vietnam/my-tho/thach-thao-homestay.jpg"
 import theIslandLodge from "../../../../images/asia/vietnam/southern-vietnam/my-tho/the-island-logde.jpg"
+import { buildR2ImageUrl } from "../../../../components/images/r2-image"
 
 const namespace = "asia/vietnam/southern-vietnam/my-tho"
 const id = "my-tho"
@@ -60,13 +59,14 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         fullTitle={t("full-title")}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
-        image={HomeImgUrl}
+        namespace={namespace}
+        r2ImageName="my-tho-conical-hat-canal"
         location={location}
       />
       <VietnamBlogLayout page={id} location={location}>
         <Title title={title} linkId={id} />
         <ImageAsLandscape>
-          <SharedCardVietnamImages image="myThoMain" />
+          <R2Image namespace={namespace} name="my-tho-conical-hat-canal" aspectRatio={4 / 3} loading="eager" />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />
@@ -175,7 +175,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             <Divider />
             <SectionContent>
               <ImageAsLandscape>
-                <MyThoImages image="vinhTrang1" />
+                <R2Image namespace={namespace} name="vinh-trang-pagoda-facade-bonsai" aspectRatio={1.32} />
               </ImageAsLandscape>
               <p>{t("visit1.part1")}</p>
               <p>{t("visit1.part2")}</p>
@@ -183,19 +183,19 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit1.part4")}</p>
               <p>{t("visit1.part5")}</p>
               <TwoImagesSameSize>
-                <MyThoImages image="vinhTrang2" />
-                <MyThoImages image="vinhTrang3" />
+                <R2Image namespace={namespace} name="vinh-trang-buddha-bonsai-tree" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="vinh-trang-pagoda-bougainvillea-planter" aspectRatio={3 / 4} />
               </TwoImagesSameSize>
               <p>{t("visit1.part6")}</p>
               <p>{t("visit1.part7")}</p>
               <p>{t("visit1.part8")}</p>
               <GroupOfImages>
-                <TwoImagesSameSizeOrToGroup>
-                  <MyThoImages image="vinhTrang4" />
-                  <MyThoImages image="vinhTrang5" />
+                <TwoImagesSameSizeOrToGroup orientation="landscape">
+                  <R2Image namespace={namespace} name="vinh-trang-laughing-buddha-statue" aspectRatio={1.23} />
+                  <R2Image namespace={namespace} name="vinh-trang-reclining-buddha-statue" aspectRatio={4 / 3} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <MyThoImages image="vinhTrang6" />
+                  <R2Image namespace={namespace} name="vinh-trang-standing-buddha-statue" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <ImageDescription>{t("visit1.part9")}</ImageDescription>
@@ -209,17 +209,17 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit2.part1")}</p>
               <p>{t("visit2.part2")}</p>
               <ImageAsLandscape>
-                <MyThoImages image="boat1" />
+                <R2Image namespace={namespace} name="tien-river-wooden-boat-eyes" aspectRatio={1.44} />
               </ImageAsLandscape>
               <p>{t("visit2.part3")}</p>
               <p>{t("visit2.part4")}</p>
               <GroupOfImages>
-                <TwoImagesSameSizeOrToGroup>
-                  <MyThoImages image="boat2" />
-                  <MyThoImages image="boat3" />
+                <TwoImagesSameSizeOrToGroup orientation="landscape">
+                  <R2Image namespace={namespace} name="tien-river-tourist-boat-pier" aspectRatio={4 / 3} />
+                  <R2Image namespace={namespace} name="tien-river-docked-boats-mudbank" aspectRatio={4 / 3} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <MyThoImages image="boat4" />
+                  <R2Image namespace={namespace} name="tien-river-timber-barge-logs" aspectRatio={3 / 2} />
                 </ImageAsLandscape>
               </GroupOfImages>
             </SectionContent>
@@ -238,19 +238,19 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part4")}</p>
               <p>{t("visit3.part5")}</p>
               <ImageAsLandscape>
-                <MyThoImages image="mekong1" />
+                <R2Image namespace={namespace} name="mekong-river-wide-waterway-landscape" aspectRatio={1.61} />
               </ImageAsLandscape>
               <p>{t("visit3.part6")}</p>
               <p>{t("visit3.part7")}</p>
               <p>{t("visit3.part8")}</p>
-              <TwoImagesSameSizeOrToGroup>
-                <MyThoImages image="mekong2" />
-                <MyThoImages image="mekong3" />
+              <TwoImagesSameSizeOrToGroup orientation="landscape">
+                <R2Image namespace={namespace} name="mekong-delta-water-coconut-shore" aspectRatio={4 / 3} />
+                <R2Image namespace={namespace} name="my-tho-fisherman-bamboo-traps" aspectRatio={3 / 2} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit3.part9")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <MyThoImages image="mekong4" />
-                <MyThoImages image="mekong5" />
+                <R2Image namespace={namespace} name="mekong-river-thatched-tower-stilts" aspectRatio={2 / 3} />
+                <R2Image namespace={namespace} name="mekong-river-lang-be-tower" aspectRatio={3 / 4} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit3.part10")}</p>
               <p>{t("visit3.part11")}</p>
@@ -258,11 +258,16 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part13")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <MyThoImages image="fruit1" />
+                  <R2Image namespace={namespace} name="ben-tre-farmer-harvesting-fruit" aspectRatio={3 / 2} />
                 </ImageAsLandscape>
                 <TwoImagesRightBigger>
-                  <MyThoImages image="fruit2" />
-                  <MyThoImages image="fruit3" />
+                  <R2Image namespace={namespace} name="mekong-orchard-green-banana-bunch" aspectRatio={2 / 3} />
+                  <R2Image
+                    namespace={namespace}
+                    name="mekong-delta-coconut-palms-sky"
+                    aspectRatio={4 / 3}
+                    orientation="landscape"
+                  />
                 </TwoImagesRightBigger>
               </GroupOfImages>
             </SectionContent>
@@ -277,17 +282,17 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit4.part3")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <MyThoImages image="coconut1" />
+                  <R2Image namespace={namespace} name="ben-tre-canal-rowboats-pier" aspectRatio={4 / 3} />
                 </ImageAsLandscape>
                 <ImageAsPortrait>
-                  <MyThoImages image="coconut2" />
+                  <R2Image namespace={namespace} name="ben-tre-canal-sampan-paddler" aspectRatio={2 / 3} />
                 </ImageAsPortrait>
                 <TwoImagesSameSize>
-                  <MyThoImages image="coconut4" />
-                  <MyThoImages image="coconut5" />
+                  <R2Image namespace={namespace} name="ben-tre-sampan-conical-hat" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="mekong-river-boat-mangrove-palms" aspectRatio={3 / 4} />
                 </TwoImagesSameSize>
-                <ImageAsPortrait>
-                  <MyThoImages image="coconut6" />
+                <ImageAsPortrait orientation="landscape">
+                  <R2Image namespace={namespace} name="ben-tre-ducks-canal-palms" aspectRatio={4 / 3} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit4.part4")}</p>
@@ -296,11 +301,11 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit4.part7")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <MyThoImages image="coconut7" />
-                  <MyThoImages image="coconut8" />
+                  <R2Image namespace={namespace} name="ben-tre-river-coconut-foliage" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="mekong-delta-boat-palm-fronds" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <MyThoImages image="coconut3" />
+                  <R2Image namespace={namespace} name="ben-tre-canal-coconut-palms" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
               </GroupOfImages>
             </SectionContent>
@@ -317,22 +322,22 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit5.part5")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <MyThoImages image="sweets1" />
-                  <MyThoImages image="sweets2" />
+                  <R2Image namespace={namespace} name="ben-tre-coconut-candy-equipment" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="ben-tre-coconut-candy-production" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <MyThoImages image="sweets4" />
+                  <R2Image namespace={namespace} name="ben-tre-coconut-candy-workshop" aspectRatio={9 / 16} />
                 </ImageAsPortrait>
-                <ImageAsPortrait>
-                  <MyThoImages image="sweets3" />
+                <ImageAsPortrait orientation="landscape">
+                  <R2Image namespace={namespace} name="ben-tre-coconut-candy-sweets" aspectRatio={4 / 3} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit5.part6")}</p>
               <p>{t("visit5.part7")}</p>
               <p>{t("visit5.part8")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <MyThoImages image="sculpture1" />
-                <MyThoImages image="sculpture2" />
+                <R2Image namespace={namespace} name="ben-tre-coconut-monkey-crafts" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="ben-tre-coconut-elephant-souvenirs" aspectRatio={3 / 4} />
               </TwoImagesSameSizeOrToGroup>
             </SectionContent>
           </section>
@@ -344,29 +349,29 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit6.part1")}</p>
               <GroupOfImages>
                 <ImageAsPortrait>
-                  <MyThoImages image="bees" />
+                  <R2Image namespace={namespace} name="ben-tre-honeybee-farm-frame" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
                 <TwoImagesSameSizeOrToGroup>
-                  <MyThoImages image="song1" />
-                  <MyThoImages image="song2" />
+                  <R2Image namespace={namespace} name="ben-tre-folk-musicians-performance" aspectRatio={9 / 16} />
+                  <R2Image namespace={namespace} name="ben-tre-singer-traditional-musicians" aspectRatio={9 / 16} />
                 </TwoImagesSameSizeOrToGroup>
               </GroupOfImages>
               <p>{t("visit6.part2")}</p>
               <p>{t("visit6.part3")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <MyThoImages image="sugarcane2" />
-                  <MyThoImages image="sugarcane3" />
+                  <R2Image namespace={namespace} name="ben-tre-sugarcane-vendor-cart" aspectRatio={9 / 16} />
+                  <R2Image namespace={namespace} name="ben-tre-sugarcane-pressing-machine" aspectRatio={9 / 16} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <MyThoImages image="sugarcane" />
+                  <R2Image namespace={namespace} name="ben-tre-sugarcane-juice-cup" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit6.part4")}</p>
               <p>{t("visit6.part5")}</p>
               <TwoImagesSameSize>
-                <MyThoImages image="fruit4" />
-                <MyThoImages image="fruit5" />
+                <R2Image namespace={namespace} name="ben-tre-orchard-pomelo-ditch" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="ben-tre-pomelo-fruit-tree" aspectRatio={3 / 4} />
               </TwoImagesSameSize>
             </SectionContent>
           </section>
@@ -389,8 +394,30 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             description: t("pinterest"),
             nodes:
               i18n.languageCode === "fr"
-                ? [<MyThoImages image="cardFr1" key="cardFr1" />, <MyThoImages image="cardFr2" key="cardFr2" />]
-                : [<MyThoImages image="cardEn1" key="cardEn1" />, <MyThoImages image="cardEn2" key="cardEn2" />],
+                ? [
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Balade sur le delta du Mekong"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Balade sur le delta du Mekong"
+                    />,
+                  ]
+                : [
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: Mekong River Cruise"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: Mekong River Cruise"
+                    />,
+                  ],
           }}
         />
       </VietnamBlogLayout>
