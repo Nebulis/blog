@@ -84,7 +84,7 @@ export const TransportVietnamCard: FunctionComponent<ExtraCardProps> = ({ aspect
   return (
     <VietnamCard title={common.country.vietnam.card.transport} to="transport-vietnam" {...card}>
       <R2Image
-        namespace={namespace}
+        namespace="asia/vietnam/transport"
         name="vietnam-motorbike-scenic-mountains-paddy"
         aspectRatio={aspectRatio || 1.49}
       />
