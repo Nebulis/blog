@@ -40,21 +40,30 @@ export const WarMuseumCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, 
     </VietnamCard>
   )
 }
-export const CanThoCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const CanThoCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <VietnamCard title={common.country.vietnam.card["can-tho"]} to="can-tho" {...card}>
-      <SharedCardVietnamImages image="canThoMain" fluidObject={fluidObject} />
+      <R2Image
+        namespace="asia/vietnam/southern-vietnam/can-tho"
+        name="cairang-floating-market-pineapple-boat"
+        aspectRatio={aspectRatio || 3 / 2}
+      />
     </VietnamCard>
   )
 }
-export const MyThoCard: FunctionComponent<ExtraCardProps> = ({ card = {} }) => {
+
+export const MyThoCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <VietnamCard title={common.country.vietnam.card["my-tho"]} to="my-tho" {...card}>
-      <R2Image namespace="asia/vietnam/southern-vietnam/my-tho" name="my-tho-conical-hat-canal" aspectRatio={4 / 3} />
+      <R2Image
+        namespace="asia/vietnam/southern-vietnam/my-tho"
+        name="my-tho-conical-hat-canal"
+        aspectRatio={aspectRatio || 4 / 3}
+      />
     </VietnamCard>
   )
 }
