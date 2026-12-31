@@ -183,8 +183,47 @@ describe("rendered img srcSet breakpoints for each layout component", () => {
       .toJSON()
     const srcSets = findImgSrcSets(tree)
     expect(srcSets).toHaveLength(1)
-    // BUG: falls back to portrait breakpoints instead of respecting explicit orientation
+    // Default behavior: falls back to portrait breakpoints
     expectPortraitBreakpoints(srcSets[0])
     expect(srcSets[0]).not.toContain("1800w")
+  })
+
+  it("imageAsPortrait with orientation='landscape' prop - renders img with landscape breakpoints", () => {
+    const tree = renderer
+      .create(
+        <ImageAsPortrait orientation="landscape">
+          <R2Image namespace="test" name="test" />
+        </ImageAsPortrait>
+      )
+      .toJSON()
+    const srcSets = findImgSrcSets(tree)
+    expect(srcSets).toHaveLength(1)
+    expectLandscapeBreakpoints(srcSets[0])
+  })
+
+  it("imageAsPortrait with orientation='panorama' prop - renders img with panorama breakpoints", () => {
+    const tree = renderer
+      .create(
+        <ImageAsPortrait orientation="panorama">
+          <R2Image namespace="test" name="test" />
+        </ImageAsPortrait>
+      )
+      .toJSON()
+    const srcSets = findImgSrcSets(tree)
+    expect(srcSets).toHaveLength(1)
+    expectPanoramaBreakpoints(srcSets[0])
+  })
+
+  it("imageAsPortrait with orientation='portrait' prop (explicit) - renders img with portrait breakpoints", () => {
+    const tree = renderer
+      .create(
+        <ImageAsPortrait orientation="portrait">
+          <R2Image namespace="test" name="test" />
+        </ImageAsPortrait>
+      )
+      .toJSON()
+    const srcSets = findImgSrcSets(tree)
+    expect(srcSets).toHaveLength(1)
+    expectPortraitBreakpoints(srcSets[0])
   })
 })

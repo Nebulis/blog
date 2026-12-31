@@ -280,8 +280,12 @@ const imageAsPortraitStyle = css`
   ${creditStyle}
 `
 export const ImageAsPortrait: FunctionComponent<
-  HTMLAttributes<any> & { credit?: React.ReactNode; titlePosition?: TitlePosition }
-> = ({ children, className = "", credit, title, titlePosition = "bottom" }) => {
+  HTMLAttributes<any> & {
+    credit?: React.ReactNode
+    titlePosition?: TitlePosition
+    orientation?: "portrait" | "landscape" | "panorama"
+  }
+> = ({ children, className = "", credit, title, titlePosition = "bottom", orientation = "portrait" }) => {
   const { instagramInAppBrowser } = useContext(ApplicationContext)
   const [style, setStyle] = useState(css``)
   useEffect(() => {
@@ -302,7 +306,7 @@ export const ImageAsPortrait: FunctionComponent<
       <div className="flex relative image-layout-image-container">
         {React.Children.map(children, (child) => {
           if (React.isValidElement(child) && child.type === R2Image) {
-            return React.cloneElement(child, { orientation: "portrait" })
+            return React.cloneElement(child, { orientation })
           }
           return child
         })}
