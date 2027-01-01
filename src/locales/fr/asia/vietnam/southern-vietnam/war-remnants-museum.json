@@ -97,5 +97,24 @@
     "part1": "♡ Coucou les voyageurs ! ♡",
     "part2": "Retournons un instant dans le passé et apprenons l’histoire du Vietnam à travers les horreurs de la guerre."
   },
-  "pinterest": "\uD83C\uDF0F Découvrez le musée des vestiges de la guerre de Hô Chi Minh-Ville (anciennement Saigon) à travers notre visite, notre avis et apprenez-en plus sur la guerre du Vietnam. Dans cet article, on répond également à toutes vos questions : Comment y aller ? Pourquoi ? Quand ? Combien de temps et à quelle période ? Récit de voyage avec photos, conseils et astuces. Cliquez sur l'image pour le guide complet ... \uD83C\uDF0F"
+  "pinterest": "\uD83C\uDF0F Découvrez le musée des vestiges de la guerre de Hô Chi Minh-Ville (anciennement Saigon) à travers notre visite, notre avis et apprenez-en plus sur la guerre du Vietnam. Dans cet article, on répond également à toutes vos questions : Comment y aller ? Pourquoi ? Quand ? Combien de temps et à quelle période ? Récit de voyage avec photos, conseils et astuces. Cliquez sur l'image pour le guide complet ... \uD83C\uDF0F",
+  "photos": {
+    "war-remnants-artillery-cannon-vehicle": "Canon automoteur lourd à très long fût exposé à l'extérieur du musée des vestiges de guerre à Hô Chi Minh-Ville.",
+    "war-remnants-chinook-cargo-helicopter": "Hélicoptère militaire de transport lourd Boeing CH-47 Chinook exposé en extérieur au musée des vestiges de guerre au Vietnam.",
+    "war-remnants-fighter-jet-display": "Chasseur supersonique camouflé de l'armée américaine exposé dans la cour du musée des vestiges de guerre à Hô Chi Minh-Ville.",
+    "war-remnants-gas-mask-exhibit": "Masques à gaz militaires d'époque exposés sous une vitrine thématique au musée des vestiges de guerre à Hô Chi Minh-Ville.",
+    "war-remnants-helicopter-machine-gun": "Vue rapprochée d'un hélicoptère militaire équipé d'une mitrailleuse de bord au musée des vestiges de guerre au Vietnam.",
+    "war-remnants-memorial-wall-names": "Mur commémoratif en granit noir gravé de milliers de noms de soldats disparus au musée des vestiges de guerre.",
+    "war-remnants-museum-child-soldier": "Une photographie historique d'un enfant soldat en uniforme parmi les décombres, exposée au musée des vestiges de la guerre.",
+    "war-remnants-museum-guillotine-basket": "Une guillotine française historique exposée devant un mur de pierre au musée des vestiges de la guerre à Ho Chi Minh-Ville.",
+    "war-remnants-museum-panel-cages": "Un panneau d'information exposant l'histoire des cages de tigre en fil de fer barbelé au musée des vestiges de la guerre.",
+    "war-remnants-museum-prisoner-shackles": "Un mannequin de prisonnier émacié aux fers exposé dans une cellule reconstituée au musée des vestiges de la guerre au Vietnam.",
+    "war-remnants-museum-soldier-uniform": "Un mannequin en tenue militaire américaine tenant un fusil devant un fond enflammé au musée des vestiges de la guerre.",
+    "war-remnants-museum-weapons-display": "Des mitrailleuses lourdes et un lance-roquettes présentés dans une vitrine au musée des vestiges de la guerre au Vietnam.",
+    "war-remnants-propeller-plane-display": "Avion militaire léger à hélice exposé dans la cour ensoleillée du musée des vestiges de guerre à Hô Chi Minh-Ville.",
+    "war-remnants-skyraider-attack-aircraft": "Avion d'attaque Douglas A-1 Skyraider camouflé exposé dans la cour du musée des vestiges de guerre à Hô Chi Minh-Ville.",
+    "war-remnants-tank-chinook-helicopter": "Char de combat blindé et hélicoptère militaire exposés dans la cour arborée du musée des vestiges de guerre au Vietnam.",
+    "war-remnants-tiger-cage-prison": "Reconstitution d'une cage de tigre en fil de fer barbelé au musée des vestiges de guerre à Hô Chi Minh-Ville.",
+    "war-remnants-museum-soldier-silhouette": "Silhouette noire d'un soldat coiffé d'un casque orné d'un symbole de paix au musée des vestiges de guerre."
+  }
 }
