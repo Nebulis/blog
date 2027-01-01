@@ -76,12 +76,16 @@ export const MyThoCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio, card
   )
 }
 
-export const PrepareVietnamCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const PrepareVietnamCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <VietnamCard title={common.country.vietnam.card.prepare} to="prepare-vietnam" {...card}>
-      <SharedCardVietnamImages image="prepareMain" fluidObject={fluidObject} />
+      <R2Image
+        namespace="asia/vietnam/prepare"
+        name="vietnam-travel-accessories-hats-2"
+        aspectRatio={aspectRatio || 3 / 2}
+      />
     </VietnamCard>
   )
 }

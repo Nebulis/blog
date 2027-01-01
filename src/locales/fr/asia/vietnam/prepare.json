@@ -226,10 +226,25 @@
     "part1": "En espérant que tous ces conseils vous ont été utiles. Avez-vous d’autres informations ou conseils à rajouter ?",
     "part2": "N’hésitez pas à nous partager vos aventures au Vietnam dans les commentaires."
   },
-  "pinterest": "\uD83C\uDF0F Vous trouverez dans cet article nos informations et conseils qui vous permettront de préparer votre voyage au Vietnam. Quand partir ? Combien de jours ou semaines ? Combien d’argent prévoir ? Quelles sont les formalités ? On vous parle également des logements, des incontournables à faire tout en vous donnant notre avis. Cliquez sur l'image pour le guide complet ... \uD83C\uDF0F",
+  "pinterest": "🌏 Vous trouverez dans cet article nos informations et conseils qui vous permettront de préparer votre voyage au Vietnam. Quand partir ? Combien de jours ou semaines ? Combien d’argent prévoir ? Quelles sont les formalités ? On vous parle également des logements, des incontournables à faire tout en vous donnant notre avis. Cliquez sur l'image pour le guide complet ... 🌏",
   "facebook": {
     "part1": "♡ Coucou les voyageurs ! ♡",
     "part2": "Envie de voyager au Vietnam ?",
     "part3": "Pour vous y préparer on vous a listé dans cet article tout ce dont vous avez besoin et ce qu’il faut faire pour partir au Vietnam dans les meilleures conditions."
+  },
+  "photos": {
+    "hanoi-street-market-scooter-vendors": "Une femme à scooter traverse une ruelle commerçante animée de Hanoï, entourée d'échoppes de fruits et de motos garées.",
+    "vietnam-currency-converter-application": "Capture d'écran d'une application mobile de conversion de devises affichant le taux du dông vietnamien et de l'euro.",
+    "vietnam-dong-banknotes-wallet": "Des billets de cent mille dôngs vietnamiens dépassent d'un portefeuille en cuir noir posé sur une table en bois.",
+    "vietnam-farmers-conical-hats-field": "Un homme et une femme âgés arborant le chapeau conique traditionnel s'interrompent en souriant dans leur champ de maïs au Viêt Nam.",
+    "vietnam-flight-toy-plane": "Un avion miniature en plastique repose près de lettres en bois formant le mot Vietnam sur un meuble sombre.",
+    "vietnam-map-magnifying-glass": "Une loupe tenue à la main zoome sur la carte de l'Asie du Sud-Est ciblant le Vietnam et le Cambodge.",
+    "vietnam-medical-vaccine-bear": "Un ours en peluche entouré d'une seringue médicale, de pansements et d'un flacon pour évoquer la santé en voyage.",
+    "vietnam-mekong-hammock-boat": "Une personne se repose dans un hamac suspendu sous le toit d'un bateau naviguant au milieu d'une végétation tropicale.",
+    "vietnam-packing-cat-suitcase": "Un chat gris et blanc s'installe confortablement dans une valise ouverte remplie de vêtements prêts pour le voyage.",
+    "vietnam-souvenir-magnets-table": "Des magnets de réfrigérateur représentant divers monuments du Vietnam sont disposés au-dessus du mot Vietnam en bois.",
+    "vietnam-terraced-rice-fields": "Un cultivateur portant un chapeau conique se tient au milieu de rizières en terrasses verdoyantes au Vietnam",
+    "vietnam-travel-accessories-hats-2": "Des chapeaux coniques traditionnels, des petites valises et un globe terrestre sont disposés avec soin pour préparer un voyage.",
+    "vietnam-travel-passports-airplane-notebook": "Deux passeports français et une miniature d'avion reposent sur un carnet de notes posé sur une table en bois."
   }
 }

@@ -30,11 +30,9 @@ import {
 } from "../../../components/core/section"
 import { ApplicationContext } from "../../../components/application"
 import { css } from "@emotion/react"
-import { PrepareVietnamImages } from "../../../components/images/asia/vietnam/prepare-vietnam-images"
 import { Comments } from "../../../components/core/comments"
 import { Conclusion } from "../../../components/core/conclusion"
 import { Divider } from "../../../components/core/divider"
-import { SharedCardVietnamImages } from "../../../components/images/asia/vietnam/shared-card-vietnam-images"
 import {
   BelarusWithFlag,
   BruneiWithFlag,
@@ -63,7 +61,6 @@ import {
 } from "../../../components/icon/flags"
 import { smallEnd } from "../../../components/core/variables"
 import { getLink } from "../../../components/core/links/links.utils"
-import HomeImgUrl from "../../../images/asia/vietnam/prepare/prepare-vietnam-main.jpg"
 import SouthernVietnamMapTransport from "../../../images/asia/vietnam/southern-vietnam-map-transport.png"
 import { FakeList, PrepareSubTitle, Title } from "../../../components/core/title"
 import { Quote } from "../../../components/core/quote"
@@ -71,6 +68,7 @@ import { MapContainer, PetitCarreColore, Table } from "../../../components/layou
 import { Weather } from "../../../components/core/weather"
 import { Tornado } from "../../../components/icon/tornado"
 import { Hurricane } from "../../../components/icon/hurricane"
+import { buildR2ImageUrl } from "../../../components/images/r2-image"
 
 const Flood: React.FunctionComponent = () => (
   <svg className="mr2" height="64" viewBox="0 0 512 512" width="64">
@@ -506,7 +504,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
         location={location}
-        image={HomeImgUrl}
+        namespace={namespace}
+        r2ImageName="vietnam-travel-accessories-hats-2"
       />
       <VietnamBlogLayout
         page="prepare-vietnam"
@@ -520,7 +519,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
       >
         <Title title={title} linkId="prepare-vietnam" />
         <ImageAsLandscape>
-          <SharedCardVietnamImages image="prepareMain" />
+          <R2Image namespace={namespace} name="vietnam-travel-accessories-hats-2" aspectRatio={3 / 2} loading="eager" />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />
@@ -576,7 +575,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <Divider />
         <Visa id="visa">
           <ImageAsLandscape>
-            <PrepareVietnamImages image="visa" />
+            <R2Image namespace={namespace} name="vietnam-travel-passports-airplane-notebook" aspectRatio={4 / 3} />
           </ImageAsLandscape>
           <p>{t("section1.part2")}</p>
           <FakeList>{t("section1.part3")}</FakeList>
@@ -794,7 +793,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <Divider />
         <Health id="health">
           <ImageAsLandscape>
-            <PrepareVietnamImages image="health" />
+            <R2Image namespace={namespace} name="vietnam-medical-vaccine-bear" aspectRatio={3 / 2} />
           </ImageAsLandscape>
           <p>{t("section2.part1")}</p>
           <PetitCarreColore>
@@ -827,7 +826,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <HowLong title={t("section4.title")} id="how-long">
           <PrepareSubTitle>{t("section4.part1")}</PrepareSubTitle>
           <ImageAsLandscape>
-            <PrepareVietnamImages image="duration" />
+            <R2Image namespace={namespace} name="vietnam-map-magnifying-glass" aspectRatio={4 / 3} />
           </ImageAsLandscape>
           <p>{t("section4.part2")}</p>
           <p>{t("section4.part3")}</p>
@@ -844,7 +843,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <Divider />
         <Visit title={t("section5.title")} id="activities">
           <ImageAsLandscape>
-            <PrepareVietnamImages image="activities" imgStyle={{ objectFit: "contain" }} />
+            <R2Image namespace={namespace} name="vietnam-souvenir-magnets-table" aspectRatio={4 / 3} />
           </ImageAsLandscape>
           <p>{t("section5.part1")}</p>
           <p>{t("section5.part2")}</p>
@@ -896,14 +895,14 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           </PetitCarreColore>
           <p>{t("section7.part7")}</p>
           <ImageAsLandscape>
-            <PrepareVietnamImages image="hammock" />
+            <R2Image namespace={namespace} name="vietnam-mekong-hammock-boat" aspectRatio={3 / 2} />
           </ImageAsLandscape>
           <ImageDescription>{t("section7.part8")}</ImageDescription>
         </WhereToStay>
         <Divider />
         <HowMuch title={t("section8.title")} id="money">
           <ImageAsLandscape>
-            <PrepareVietnamImages image="currency" />
+            <R2Image namespace={namespace} name="vietnam-dong-banknotes-wallet" aspectRatio={4 / 3} />
           </ImageAsLandscape>
           <p>{t("section8.part1")}</p>
           <p>{t("section8.part2")}</p>
@@ -941,7 +940,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <p>{t("section10.part2")}</p>
           <p>{t("section10.part3")}</p>
           <ImageAsPortrait>
-            <PrepareVietnamImages image="currencyApplication" />
+            <R2Image namespace={namespace} name="vietnam-currency-converter-application" aspectRatio={3.62} />
           </ImageAsPortrait>
           <p>{t("section10.part4")}</p>
           <p>{t("section10.part5")}</p>
@@ -1009,7 +1008,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         <Divider />
         <Baggage id="baggage">
           <ImageAsPortrait className="mb1">
-            <PrepareVietnamImages image="baggage" />
+            <R2Image namespace={namespace} name="vietnam-packing-cat-suitcase" aspectRatio={1} />
           </ImageAsPortrait>
           <p className="tc i mt2">{t("section12.part1")}</p>
           <p className="tc b">{t("section12.part2")}</p>
@@ -1074,7 +1073,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           </p>
           <p>{t("section13.part3")}</p>
           <ImageAsLandscape>
-            <PrepareVietnamImages image="landscape" />
+            <R2Image namespace={namespace} name="vietnam-terraced-rice-fields" aspectRatio={1.87} />
           </ImageAsLandscape>
           <p>
             ➵ <span className="underline">{t("section13.part4")}</span>
@@ -1090,7 +1089,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           </p>
           <p>{t("section13.part10")}</p>
           <ImageAsLandscape>
-            <PrepareVietnamImages image="people" />
+            <R2Image namespace={namespace} name="vietnam-farmers-conical-hats-field" aspectRatio={3 / 2} />
           </ImageAsLandscape>
           <p className="list-item ml3">{t("section13.part11")}</p>
           <p>
@@ -1102,7 +1101,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           </p>
           <p>{t("section13.part15")}</p>
           <ImageAsLandscape>
-            <PrepareVietnamImages image="scooter" />
+            <R2Image namespace={namespace} name="hanoi-street-market-scooter-vendors" aspectRatio={3 / 2} />
           </ImageAsLandscape>
         </Opinion>
         <Divider />
@@ -1119,7 +1118,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
           <p>{t("section14.part8")}</p>
           <p>{t("section14.part9")}</p>
           <ImageAsPortrait>
-            <PrepareVietnamImages image="currency2" />
+            <R2Image namespace={namespace} name="vietnam-flight-toy-plane" aspectRatio={4 / 3} />
           </ImageAsPortrait>
         </LocalCurrency>
         <Divider />
@@ -1147,12 +1146,28 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             nodes:
               i18n.languageCode === "fr"
                 ? [
-                    <PrepareVietnamImages image="cardFr1" key="cardFr1" />,
-                    <PrepareVietnamImages image="cardFr2" key="cardFr1" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Préparer son voyage au Vietnam"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Préparer son voyage au Vietnam"
+                    />,
                   ]
                 : [
-                    <PrepareVietnamImages image="cardEn1" key="cardEn1" />,
-                    <PrepareVietnamImages image="cardEn2" key="cardEn1" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: Prepare your travel in Vietnam"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: Prepare your travel in Vietnam"
+                    />,
                   ],
           }}
         />

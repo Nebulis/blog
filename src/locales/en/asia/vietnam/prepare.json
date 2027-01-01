@@ -226,10 +226,25 @@
     "part1": "We hope that all those advice were useful, Do you have other information or advice to share?",
     "part2": "Feel free to share about your adventures in Vietnam in the comments section below."
   },
-  "pinterest": "\uD83C\uDF0F In this article, you will find information and advice that will help you to prepare your trip to Vietnam. Why go to Vietnam? When to go? How many days or weeks? How much to budget? What are the procedures to follow ? We also share with you about accommodations, what you need to bring, the dangers you may face, and our opinion about Vietnam. Click on the image for the full guide... \uD83C\uDF0F",
+  "pinterest": "🌏 In this article, you will find information and advice that will help you to prepare your trip to Vietnam. Why go to Vietnam? When to go? How many days or weeks? How much to budget? What are the procedures to follow ? We also share with you about accommodations, what you need to bring, the dangers you may face, and our opinion about Vietnam. Click on the image for the full guide... 🌏",
   "facebook": {
     "part1": "♡ Hello travellers! ♡",
     "part2": "Do you want to travel to Vietnam?",
     "part3": "To prepare for it, we have listed in this article everything you need to get ready and what you need to do, to go to Vietnam."
+  },
+  "photos": {
+    "hanoi-street-market-scooter-vendors": "A woman riding a red scooter navigates a bustling Vietnamese street market surrounded by fruit stalls.",
+    "vietnam-currency-converter-application": "Screenshots of a mobile currency conversion application showing exchange rates for the Vietnamese Dong and Euro.",
+    "vietnam-dong-banknotes-wallet": "Green one hundred thousand Vietnamese Dong banknotes fanning out from an open black leather wallet on wood.",
+    "vietnam-farmers-conical-hats-field": "Two smiling Vietnamese farmers wearing traditional conical hats stand together in a lush green cornfield.",
+    "vietnam-flight-toy-plane": "A miniature toy airplane next to wooden letters spelling Vietnam on a dark surface against a white background.",
+    "vietnam-map-magnifying-glass": "A hand holding a magnifying glass over Southeast Asia on a brown and white scratch-off world map.",
+    "vietnam-medical-vaccine-bear": "A teddy bear sitting with a medical syringe, adhesive bandage, and glass vial representing travel health and vaccination.",
+    "vietnam-mekong-hammock-boat": "A person resting inside a plaid hammock strung beneath a covered wooden boat roof in lush Vietnamese vegetation.",
+    "vietnam-packing-cat-suitcase": "A grey and white cat sitting inside an open luggage filled with packed clothes on a bed.",
+    "vietnam-souvenir-magnets-table": "Colorful souvenir fridge magnets featuring Vietnamese landmarks arranged above wooden letters spelling Vietnam on a table.",
+    "vietnam-terraced-rice-fields": "A farmer wearing a conical hat standing among vibrant green terraced rice fields in Vietnam",
+    "vietnam-travel-accessories-hats-2": "Conical non la hats, miniature suitcases, a globe, and a camera arranged on a table for travel planning.",
+    "vietnam-travel-passports-airplane-notebook": "Two French passports and a small toy airplane rest on a notebook atop a wooden table."
   }
 }
