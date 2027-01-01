@@ -21,12 +21,16 @@ export const VietnamCard = styled(Card)`
   }
 `
 
-export const CuChiTunnelsCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const CuChiTunnelsCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <VietnamCard title={common.country.vietnam.card["cu-chi-tunnels"]} to="cu-chi-tunnels" {...card}>
-      <SharedCardVietnamImages image="cuChiTunnelsMain" fluidObject={fluidObject} />
+      <R2Image
+        namespace="asia/vietnam/southern-vietnam/cu-chi-tunnels"
+        name="cuchi-tunnels-underground-bunker-entrance"
+        aspectRatio={aspectRatio || 1.44}
+      />
     </VietnamCard>
   )
 }
