@@ -5,7 +5,6 @@ import { ExtraImageProps } from "../../../../types/shared"
 
 export const alt = {
   discoverSouthernVietnam: "Discover Southern Vietnam",
-  prepareMain: "Prepare Travel Vietnam",
   foodMain: "Vietnam Food",
 }
 export const SharedCardVietnamImages: React.FunctionComponent<ExtraImageProps & { image: keyof typeof alt }> = ({
@@ -21,13 +20,6 @@ export const SharedCardVietnamImages: React.FunctionComponent<ExtraImageProps & 
       discoverSouthernVietnam: file(relativePath: { eq: "asia/vietnam/home-vietnam.jpg" }) {
         childImageSharp {
           fluid(maxWidth: 1200, quality: 75, srcSetBreakpoints: [600]) {
-            ...GatsbyImageSharpFluid_withWebp
-          }
-        }
-      }
-      prepareMain: file(relativePath: { eq: "asia/vietnam/prepare/prepare-vietnam-main.jpg" }) {
-        childImageSharp {
-          fluid(maxWidth: 1200, quality: 70, srcSetBreakpoints: [600]) {
             ...GatsbyImageSharpFluid_withWebp
           }
         }
