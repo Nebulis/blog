@@ -5,6 +5,7 @@ import {
   GroupOfImages,
   ImageAsLandscape,
   ImageAsPortrait,
+  R2Image,
   TwoImagesRightBigger,
   TwoImagesSameSizeOrToGroup,
 } from "../../../../components/images/layout"
@@ -22,13 +23,10 @@ import {
 import { Conclusion } from "../../../../components/core/conclusion"
 import { PageProps } from "gatsby"
 import { useCustomTranslation } from "../../../../i18n-hook"
-import HomeImgUrl from "../../../../images/asia/vietnam/southern-vietnam/cu-chi-tunnels/cu-chi-tunnels-main.jpg"
 import { Comments } from "../../../../components/core/comments"
 import translationFr from "../../../../locales/fr/asia/vietnam/southern-vietnam/cu-chi-tunnels.json"
 import translationEn from "../../../../locales/en/asia/vietnam/southern-vietnam/cu-chi-tunnels.json"
 import i18n from "i18next"
-import { CuChiTunnelsImages } from "../../../../components/images/asia/vietnam/southern-vietnam/cu-chi-tunnels"
-import { SharedCardVietnamImages } from "../../../../components/images/asia/vietnam/shared-card-vietnam-images"
 import { Divider } from "../../../../components/core/divider"
 import { Title } from "../../../../components/core/title"
 import { Quote } from "../../../../components/core/quote"
@@ -39,20 +37,12 @@ import pragueHotel from "../../../../images/asia/vietnam/southern-vietnam/war-re
 import naNueHotel from "../../../../images/asia/vietnam/southern-vietnam/war-remnants-museum/na-nue-hotel.jpg"
 import yenTrangHotel from "../../../../images/asia/vietnam/southern-vietnam/war-remnants-museum/yen-trang-hotel.jpg"
 import { css } from "@emotion/react"
+import { buildR2ImageUrl } from "../../../../components/images/r2-image"
 
 const namespace = "asia/vietnam/southern-vietnam/cu-chi-tunnels"
 const id = "cu-chi-tunnels"
 i18n.addResourceBundle("fr", namespace, translationFr)
 i18n.addResourceBundle("en", namespace, translationEn)
-/*
-the image at the end have sizing problem which look caused by the size of the original image and gatsby not handling properly. Some resources:
-- https://github.com/gatsbyjs/gatsby/issues/15669
-- https://github.com/gatsbyjs/gatsby/issues/10029
-- https://github.com/gatsbyjs/gatsby/issues/11851
-TLDR the problem is caused by having the 4032w original image size in the src set
-Manually setting the srcset dont get rid of the original img size (maybe in the future ??)
-the fastest way to fix it is to resize a bit the images to
- */
 
 const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
   const { t, i18n } = useCustomTranslation([namespace, "common"])
@@ -65,13 +55,19 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         fullTitle={t("full-title")}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
-        image={HomeImgUrl}
+        namespace={namespace}
+        r2ImageName="cuchi-tunnels-underground-bunker-entrance"
         location={location}
       />
       <VietnamBlogLayout page={id} location={location}>
         <Title title={title} linkId={id} />
         <ImageAsLandscape>
-          <SharedCardVietnamImages image="cuChiTunnelsMain" />
+          <R2Image
+            namespace={namespace}
+            name="cuchi-tunnels-underground-bunker-entrance"
+            aspectRatio={1.44}
+            loading="eager"
+          />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />
@@ -199,27 +195,45 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             <VietnamHeadline>{t("visit2.title")}</VietnamHeadline>
             <Divider />
             <SectionContent>
-              <TwoImagesSameSizeOrToGroup>
-                <CuChiTunnelsImages image="entrance1" />
-                <CuChiTunnelsImages image="entrance2" />
+              <TwoImagesSameSizeOrToGroup orientation="landscape">
+                <R2Image namespace={namespace} name="cuchi-tunnels-military-airplane-display" aspectRatio={4 / 3} />
+                <R2Image namespace={namespace} name="cuchi-tunnels-military-helicopter-wreckage" aspectRatio={4 / 3} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit2.part1")}</p>
               <p>{t("visit2.part2")}</p>
               <p>{t("visit2.part3")}</p>
               <GroupOfImages>
                 <TwoImagesRightBigger>
-                  <CuChiTunnelsImages image="expo1" />
-                  <CuChiTunnelsImages image="expo2" />
+                  <R2Image
+                    namespace={namespace}
+                    name="cuchi-tunnels-soldier-mannequin-camouflage"
+                    aspectRatio={3 / 4}
+                  />
+                  <R2Image
+                    namespace={namespace}
+                    name="cuchi-tunnels-mannequins-soldier-hammock"
+                    aspectRatio={4 / 3}
+                    orientation="landscape"
+                  />
                 </TwoImagesRightBigger>
                 <ImageAsLandscape>
-                  <CuChiTunnelsImages image="expo3" />
+                  <R2Image
+                    namespace={namespace}
+                    name="cuchi-tunnels-mannequins-vietcong-soldiers"
+                    aspectRatio={4 / 3}
+                  />
                 </ImageAsLandscape>
                 <TwoImagesSameSizeOrToGroup>
-                  <CuChiTunnelsImages image="expo4" />
-                  <CuChiTunnelsImages image="expo5" />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-artillery-shells-display" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-rocket-launchers-display" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsPortrait>
-                  <CuChiTunnelsImages image="expo6" />
+                  <R2Image
+                    namespace={namespace}
+                    name="cuchi-tunnels-bamboo-rocket-launchers"
+                    aspectRatio={4 / 3}
+                    orientation="landscape"
+                  />
                 </ImageAsPortrait>
               </GroupOfImages>
             </SectionContent>
@@ -234,24 +248,33 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part3")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <SharedCardVietnamImages image="cuChiTunnelsMain" />
-                  <CuChiTunnelsImages image="tunnels1" />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-underground-bunker-entrance" aspectRatio={1.44} />
+                  <R2Image
+                    namespace={namespace}
+                    name="cuchi-tunnels-underground-bunker-entrance-2"
+                    aspectRatio={3 / 4}
+                  />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <CuChiTunnelsImages image="tunnels2" />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-staircase-tunnel-entrance" aspectRatio={4 / 3} />
                 </ImageAsLandscape>
                 <ImageAsPortrait>
-                  <CuChiTunnelsImages image="tunnels4" />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-thatched-roof-shelter" aspectRatio={9 / 16} />
                 </ImageAsPortrait>
                 <ImageAsPortrait>
-                  <CuChiTunnelsImages image="tunnels3" />
+                  <R2Image
+                    namespace={namespace}
+                    name="cuchi-tunnels-tourist-crawling-entrance"
+                    aspectRatio={4 / 3}
+                    orientation="landscape"
+                  />
                 </ImageAsPortrait>
               </GroupOfImages>
               <p>{t("visit3.part4")}</p>
               <p>{t("visit3.part5")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <CuChiTunnelsImages image="inside1" />
-                <CuChiTunnelsImages image="inside2" />
+                <R2Image namespace={namespace} name="cuchi-tunnels-underground-passage-arch" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="cuchi-tunnels-underground-hatch-grate" aspectRatio={3 / 4} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit3.part6")}</p>
               <p>{t("visit3.part7")}</p>
@@ -260,8 +283,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part10")}</p>
               <p>{t("visit3.part11")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <CuChiTunnelsImages image="inside3" />
-                <CuChiTunnelsImages image="inside4" />
+                <R2Image namespace={namespace} name="cuchi-tunnels-illuminated-arch-passageway" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="cuchi-tunnels-narrow-dirt-corridor" aspectRatio={3 / 4} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit3.part12")}</p>
               <p>{t("visit3.part13")}</p>
@@ -285,11 +308,11 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit4.part7")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <CuChiTunnelsImages image="trap1" />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-rolling-trap-spikes" aspectRatio={4 / 3} />
                 </ImageAsLandscape>
                 <TwoImagesSameSizeOrToGroup>
-                  <CuChiTunnelsImages image="trap2" />
-                  <CuChiTunnelsImages image="trap3" />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-punji-spike-trap" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-bamboo-stake-pit" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
               </GroupOfImages>
             </SectionContent>
@@ -304,8 +327,8 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit5.part3")}</p>
               <p>{t("visit5.part4")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <CuChiTunnelsImages image="rest1" />
-                <CuChiTunnelsImages image="rest2" />
+                <R2Image namespace={namespace} name="cuchi-tunnels-coconut-drink-table" aspectRatio={0.87} />
+                <R2Image namespace={namespace} name="cuchi-tunnels-fresh-coconut-straw" aspectRatio={3 / 4} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit5.part5")}</p>
             </SectionContent>
@@ -320,11 +343,15 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit6.part3")}</p>
               <GroupOfImages>
                 <ImageAsPortrait>
-                  <CuChiTunnelsImages image="trap4" />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-hidden-entrance-leaves" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
                 <TwoImagesSameSizeOrToGroup>
-                  <CuChiTunnelsImages image="bonus1" />
-                  <CuChiTunnelsImages image="bonus2" />
+                  <R2Image
+                    namespace={namespace}
+                    name="cuchi-tunnels-workshop-mannequins-assembly"
+                    aspectRatio={3 / 4}
+                  />
+                  <R2Image namespace={namespace} name="cuchi-tunnels-mannequin-crafting-tool" aspectRatio={3 / 4} />
                 </TwoImagesSameSizeOrToGroup>
               </GroupOfImages>
             </SectionContent>
@@ -348,12 +375,28 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             nodes:
               i18n.languageCode === "fr"
                 ? [
-                    <CuChiTunnelsImages image="cardFr1" key="cardFr1" />,
-                    <CuChiTunnelsImages image="cardFr2" key="cardFr2" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Les tunnels de Cu Chi"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Les tunnels de Cu Chi"
+                    />,
                   ]
                 : [
-                    <CuChiTunnelsImages image="cardEn1" key="cardEn1" />,
-                    <CuChiTunnelsImages image="cardEn2" key="cardEn2" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: Cu Chi Tunnels"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: Cu Chi Tunnels"
+                    />,
                   ],
           }}
         />

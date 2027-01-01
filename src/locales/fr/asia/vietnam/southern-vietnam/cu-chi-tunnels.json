@@ -106,5 +106,32 @@
     "part1": "♡ Coucou les voyageurs ! ♡",
     "part2": "Est-ce que vous vous imaginez passer le plus clair de votre temps dans ces tunnels si sombre, froid et humide ? On a testé une journée et on vous raconte notre expérience."
   },
-  "pinterest": "\uD83C\uDF0F Découvrez les tunnels de Cu Chi à travers notre visite, notre avis et apprenez-en plus sur la guerre du Vietnam. Dans cet article, on répond également à toutes vos questions : Comment y aller ? Pourquoi ? Quand ? Combien de temps et à quelle période ? Récit de voyage avec photos, conseils et astuces. Cliquez sur l'image pour le guide complet ... \uD83C\uDF0F"
+  "pinterest": "🌏 Découvrez les tunnels de Cu Chi à travers notre visite, notre avis et apprenez-en plus sur la guerre du Vietnam. Dans cet article, on répond également à toutes vos questions : Comment y aller ? Pourquoi ? Quand ? Combien de temps et à quelle période ? Récit de voyage avec photos, conseils et astuces. Cliquez sur l'image pour le guide complet ... 🌏",
+  "photos": {
+    "cuchi-tunnels-artillery-shells-display": "Une collection d'obus d'artillerie et de douilles désamorcées de différentes tailles est exposée sous un toit en chaume.",
+    "cuchi-tunnels-bamboo-rocket-launchers": "Une collection de lance-roquettes artisanaux en bambou exposée sous un préau en paille sur le site de Cu Chi.",
+    "cuchi-tunnels-bamboo-stake-pit": "Des pieux en bois tranchants dressés au fond d'une fosse piégée lors d'une visite aux tunnels de Cu Chi.",
+    "cuchi-tunnels-coconut-drink-table": "Une noix de coco fraîche munie d'une paille repose sur une table en bois dans une aire de repos.",
+    "cuchi-tunnels-fresh-coconut-straw": "Une personne tient une noix de coco fraîche avec une paille bleue dans une aire de repos à Cu Chi.",
+    "cuchi-tunnels-hidden-entrance-leaves": "Une trappe d'accès secrète dissimulée parmi un tapis de feuilles mortes au sol aux tunnels de Cu Chi.",
+    "cuchi-tunnels-illuminated-arch-passageway": "Une petite lumière éclaire une porte voûtée taillée dans la terre au cœur du réseau souterrain de Cu Chi.",
+    "cuchi-tunnels-mannequin-crafting-tool": "Un mannequin vêtu d'un uniforme et d'un chapeau de brousse taille du métal dans les tunnels de Cu Chi.",
+    "cuchi-tunnels-mannequins-soldier-hammock": "Des mannequins représentant des combattants du Viêt Cong transportant un blessé dans un hamac au milieu de la forêt.",
+    "cuchi-tunnels-mannequins-vietcong-soldiers": "Des mannequins grandeur nature vêtus de tenues de guerriers Viêt Cong sous un abri en paille aux tunnels de Cu Chi.",
+    "cuchi-tunnels-military-airplane-display": "Un imposant avion de transport militaire américain exposé en plein air sur le site historique des tunnels de Cu Chi.",
+    "cuchi-tunnels-military-helicopter-wreckage": "L'épave d'un hélicoptère militaire américain exposée à l'ombre des grands arbres sur le site des tunnels de Cu Chi.",
+    "cuchi-tunnels-narrow-dirt-corridor": "Ce long couloir étroit en terre cuite s'enfonce dans l'obscurité des galeries souterraines des tunnels de Cu Chi.",
+    "cuchi-tunnels-punji-spike-trap": "Un piège historique dissimulé sous un faux gazon dévoile des pointes en bois aiguisées aux tunnels de Cu Chi.",
+    "cuchi-tunnels-rocket-launchers-display": "Des tubes de lance-roquettes en bois empilés sont présentés lors d'une exposition historique à Cu Chi au Viêt Nam.",
+    "cuchi-tunnels-rolling-trap-spikes": "Le mécanisme d'un piège à baïonnettes pivotantes exposé dans une fosse sur le site mémoriel des tunnels de Cu Chi.",
+    "cuchi-tunnels-soldier-mannequin-camouflage": "Un mannequin grandeur nature vêtu d'une tenue militaire et d'une cape de camouflage est exposé sous un abri.",
+    "cuchi-tunnels-staircase-tunnel-entrance": "Un escalier étroit en pierre descend vers l'entrée sombre d'une galerie souterraine aux tunnels de Cu Chi.",
+    "cuchi-tunnels-thatched-roof-shelter": "Un abri en bois couvert de feuilles de palmier séchées dans une clairière aux tunnels de Cu Chi.",
+    "cuchi-tunnels-tourist-crawling-entrance": "Un touriste en t-shirt rouge se glisse attentivement dans l'ouverture étroite d'un tunnel souterrain à Cu Chi.",
+    "cuchi-tunnels-underground-bunker-entrance": "Un abri en chaume protégeant l'entrée d'un bunker souterrain historique au cœur du réseau des tunnels de Cu Chi.",
+    "cuchi-tunnels-underground-bunker-entrance-2": "Des marches en béton descendant vers une ouverture étroite de tunnel souterrain abritée sous un toit en chaume.",
+    "cuchi-tunnels-underground-hatch-grate": "Une grille métallique carrée protège une ouverture s'enfonçant dans le sol d'une pièce souterraine des tunnels de Cu Chi.",
+    "cuchi-tunnels-underground-passage-arch": "Un étroit passage voûté creusé à même la terre mène dans les profondeurs du réseau souterrain de Cu Chi.",
+    "cuchi-tunnels-workshop-mannequins-assembly": "Des mannequins représentent des soldats fabriquant des munitions dans un atelier souterrain historique du site de Cu Chi."
+  }
 }
