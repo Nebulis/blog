@@ -5,7 +5,6 @@ import { ExtraImageProps } from "../../../../types/shared"
 
 export const alt = {
   discoverSouthernVietnam: "Discover Southern Vietnam",
-  warMuseumMain: "War Remnants Museum Tank",
   prepareMain: "Prepare Travel Vietnam",
   foodMain: "Vietnam Food",
 }
@@ -20,15 +19,6 @@ export const SharedCardVietnamImages: React.FunctionComponent<ExtraImageProps & 
   const data = useStaticQuery(graphql`
     query {
       discoverSouthernVietnam: file(relativePath: { eq: "asia/vietnam/home-vietnam.jpg" }) {
-        childImageSharp {
-          fluid(maxWidth: 1200, quality: 75, srcSetBreakpoints: [600]) {
-            ...GatsbyImageSharpFluid_withWebp
-          }
-        }
-      }
-      warMuseumMain: file(
-        relativePath: { eq: "asia/vietnam/southern-vietnam/war-remnants-museum/war-museum-main.jpg" }
-      ) {
         childImageSharp {
           fluid(maxWidth: 1200, quality: 75, srcSetBreakpoints: [600]) {
             ...GatsbyImageSharpFluid_withWebp

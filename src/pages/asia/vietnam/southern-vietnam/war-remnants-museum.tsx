@@ -13,9 +13,9 @@ import {
   ImageAsLandscapeOnTheLeft,
   ImageAsLandscapeOnTheRight,
   ImageAsPortrait,
+  R2Image,
   TwoImagesSameSizeOrToGroup,
 } from "../../../../components/images/layout"
-import HomeImgUrl from "../../../../images/asia/vietnam/southern-vietnam/war-remnants-museum/war-museum-main.jpg"
 import {
   How,
   HowLong,
@@ -29,9 +29,7 @@ import {
   WhereToStay,
 } from "../../../../components/core/section"
 import { Conclusion } from "../../../../components/core/conclusion"
-import { HoChiMinWarMuseum } from "../../../../components/images/asia/vietnam/southern-vietnam/ho-chi-min-war-museum"
 import { css } from "@emotion/react"
-import { SharedCardVietnamImages } from "../../../../components/images/asia/vietnam/shared-card-vietnam-images"
 import { ExternalLinkNotUnderlined } from "../../../../components/core/links/link"
 import { Divider } from "../../../../components/core/divider"
 import { Title } from "../../../../components/core/title"
@@ -41,6 +39,7 @@ import { BookingCard, BookingWarning } from "../../../../components/core/booking
 import pragueHotel from "../../../../images/asia/vietnam/southern-vietnam/war-remnants-museum/prague-hotel.jpg"
 import naNueHotel from "../../../../images/asia/vietnam/southern-vietnam/war-remnants-museum/na-nue-hotel.jpg"
 import yenTrangHotel from "../../../../images/asia/vietnam/southern-vietnam/war-remnants-museum/yen-trang-hotel.jpg"
+import { buildR2ImageUrl } from "../../../../components/images/r2-image"
 
 const namespace = "asia/vietnam/southern-vietnam/ho-chi-minh-war-museum"
 const id = "ho-chi-minh-war-museum"
@@ -58,13 +57,19 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
         fullTitle={t("full-title")}
         socialNetworkDescription={t("social-network-description")}
         googleDescription={t("google-description")}
-        image={HomeImgUrl}
+        namespace={namespace}
+        r2ImageName="war-remnants-tank-chinook-helicopter"
         location={location}
       />
       <VietnamBlogLayout page={id} location={location}>
         <Title title={title} linkId={id} />
         <ImageAsLandscape>
-          <SharedCardVietnamImages image="warMuseumMain" />
+          <R2Image
+            namespace={namespace}
+            name="war-remnants-tank-chinook-helicopter"
+            aspectRatio={4 / 3}
+            loading="eager"
+          />
         </ImageAsLandscape>
         <Quote>{t("quote")}</Quote>
         <Divider />
@@ -153,8 +158,9 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                     Saildancer
                   </ExternalLinkNotUnderlined>
                 }
+                orientation="landscape"
               >
-                <HoChiMinWarMuseum image="memorial" />
+                <R2Image namespace={namespace} name="war-remnants-memorial-wall-names" aspectRatio={4 / 3} />
               </ImageAsPortrait>
             </SectionContent>
           </section>
@@ -168,41 +174,41 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit2.part3")}</p>
               <GroupOfImages>
                 <ImageAsLandscapeOnTheLeft title="U-17 Plane">
-                  <HoChiMinWarMuseum image="u17" />
+                  <R2Image namespace={namespace} name="war-remnants-propeller-plane-display" aspectRatio={4 / 3} />
                 </ImageAsLandscapeOnTheLeft>
                 <ImageAsLandscapeOnTheRight title="A-1 Skyraider">
-                  <HoChiMinWarMuseum image="a1" />
+                  <R2Image namespace={namespace} name="war-remnants-skyraider-attack-aircraft" aspectRatio={4 / 3} />
                 </ImageAsLandscapeOnTheRight>
                 <ImageAsLandscapeOnTheLeft title="F-5A Jet Fighter">
-                  <HoChiMinWarMuseum image="f5a" />
+                  <R2Image namespace={namespace} name="war-remnants-fighter-jet-display" aspectRatio={4 / 3} />
                 </ImageAsLandscapeOnTheLeft>
                 <ImageAsLandscapeOnTheRight title="M48 Tank">
-                  <HoChiMinWarMuseum image="m48" />
+                  <R2Image namespace={namespace} name="war-remnants-artillery-cannon-vehicle" aspectRatio={4 / 3} />
                 </ImageAsLandscapeOnTheRight>
                 <ImageAsLandscapeOnTheLeft title="CH-47 Chinook">
-                  <HoChiMinWarMuseum image="ch47" />
+                  <R2Image namespace={namespace} name="war-remnants-chinook-cargo-helicopter" aspectRatio={4 / 3} />
                 </ImageAsLandscapeOnTheLeft>
                 <ImageAsLandscapeOnTheRight title="M107 Gun">
-                  <SharedCardVietnamImages image="warMuseumMain" />
+                  <R2Image namespace={namespace} name="war-remnants-tank-chinook-helicopter" aspectRatio={4 / 3} />
                 </ImageAsLandscapeOnTheRight>
                 <ImageAsLandscapeOnTheLeft>
-                  <HoChiMinWarMuseum image="helicopter" />
+                  <R2Image namespace={namespace} name="war-remnants-helicopter-machine-gun" aspectRatio={4 / 3} />
                 </ImageAsLandscapeOnTheLeft>
               </GroupOfImages>
               <p>{t("visit2.part4")}</p>
               <p>{t("visit2.part5")}</p>
               <TwoImagesSameSizeOrToGroup>
-                <HoChiMinWarMuseum image="guillotine" />
-                <HoChiMinWarMuseum image="jail" />
+                <R2Image namespace={namespace} name="war-remnants-museum-guillotine-basket" aspectRatio={3 / 4} />
+                <R2Image namespace={namespace} name="war-remnants-museum-prisoner-shackles" aspectRatio={1} />
               </TwoImagesSameSizeOrToGroup>
               <p>{t("visit2.part6")}</p>
               <p>{t("visit2.part7")}</p>
               <GroupOfImages>
                 <ImageAsLandscape>
-                  <HoChiMinWarMuseum image="tigerCage" />
+                  <R2Image namespace={namespace} name="war-remnants-tiger-cage-prison" aspectRatio={4 / 3} />
                 </ImageAsLandscape>
                 <ImageAsPortrait>
-                  <HoChiMinWarMuseum image="panelTigerCage" />
+                  <R2Image namespace={namespace} name="war-remnants-museum-panel-cages" aspectRatio={3 / 4} />
                 </ImageAsPortrait>
               </GroupOfImages>
               {t("visit2.part8") && <Quote className="b">{t("visit2.part8")}</Quote>}
@@ -220,11 +226,11 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               <p>{t("visit3.part2")}</p>
               <GroupOfImages>
                 <TwoImagesSameSizeOrToGroup>
-                  <HoChiMinWarMuseum image="museum1" />
-                  <HoChiMinWarMuseum image="museum2" imgStyle={{ objectFit: "contain" }} />
+                  <R2Image namespace={namespace} name="war-remnants-museum-soldier-uniform" aspectRatio={3 / 4} />
+                  <R2Image namespace={namespace} name="war-remnants-museum-weapons-display" aspectRatio={1} />
                 </TwoImagesSameSizeOrToGroup>
                 <ImageAsLandscape>
-                  <HoChiMinWarMuseum image="museum3" />
+                  <R2Image namespace={namespace} name="war-remnants-gas-mask-exhibit" aspectRatio={1} />
                 </ImageAsLandscape>
               </GroupOfImages>
               <p>{t("visit3.part3")}</p>
@@ -244,7 +250,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
                   </ExternalLinkNotUnderlined>
                 }
               >
-                <HoChiMinWarMuseum image="youngChild" />
+                <R2Image namespace={namespace} name="war-remnants-museum-child-soldier" aspectRatio={0.81} />
               </ImageAsPortrait>
             </SectionContent>
           </section>
@@ -267,7 +273,7 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
               `}
               className="no-reset-image"
             >
-              <HoChiMinWarMuseum image="soldierHelmet" />
+              <R2Image namespace={namespace} name="war-remnants-museum-soldier-silhouette" aspectRatio={0.82} />
             </ImageAsPortrait>
           </section>
         </Visit>
@@ -289,12 +295,28 @@ const IndexPage: React.FunctionComponent<PageProps> = ({ location }) => {
             nodes:
               i18n.languageCode === "fr"
                 ? [
-                    <HoChiMinWarMuseum image="cardFr1" key="cardFr1" />,
-                    <HoChiMinWarMuseum image="cardFr2" key="cardFr2" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr1")}
+                      key="cardFr1"
+                      alt="Carte Pinterest : Musée des Vestiges de Guerre"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-fr2")}
+                      key="cardFr2"
+                      alt="Carte Pinterest : Musée des Vestiges de Guerre"
+                    />,
                   ]
                 : [
-                    <HoChiMinWarMuseum image="cardEn1" key="cardEn1" />,
-                    <HoChiMinWarMuseum image="cardEn2" key="cardEn2" />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en1")}
+                      key="cardEn1"
+                      alt="Pinterest Card: War Remnants Museum"
+                    />,
+                    <img
+                      src={buildR2ImageUrl(namespace, "pinterest-card-en2")}
+                      key="cardEn2"
+                      alt="Pinterest Card: War Remnants Museum"
+                    />,
                   ],
           }}
         />

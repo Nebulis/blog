@@ -35,12 +35,16 @@ export const CuChiTunnelsCard: FunctionComponent<ExtraCardProps> = ({ aspectRati
   )
 }
 
-export const WarMuseumCard: FunctionComponent<ExtraCardProps> = ({ fluidObject, card = {} }) => {
+export const WarMuseumCard: FunctionComponent<ExtraCardProps> = ({ aspectRatio, card = {} }) => {
   const { i18n } = useCustomTranslation()
   const common = i18n.languageCode === "fr" ? commonFr : commonEn
   return (
     <VietnamCard title={common.country.vietnam.card["ho-chi-minh-war-museum"]} to="ho-chi-minh-war-museum" {...card}>
-      <SharedCardVietnamImages image="warMuseumMain" fluidObject={fluidObject} />
+      <R2Image
+        namespace="asia/vietnam/southern-vietnam/ho-chi-minh-war-museum"
+        name="war-remnants-tank-chinook-helicopter"
+        aspectRatio={aspectRatio || 4 / 3}
+      />
     </VietnamCard>
   )
 }
